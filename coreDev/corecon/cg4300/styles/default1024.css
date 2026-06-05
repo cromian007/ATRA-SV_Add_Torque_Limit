@@ -1,0 +1,957 @@
+#MainWindow2 {
+    background-color: #F8F9FA;
+}
+
+QLabel {
+    font: 18px;
+}
+
+CxLineNumber {
+    font: 18px;
+    padding: 0px 12px 0px 12px;
+}
+
+QLineEdit {
+    border: none;
+    border-bottom: 2px solid #839EA5;
+    background-color: #F8F9FA;
+    font: 18px;
+    padding: 0px 12px 0px 12px;
+}
+
+QTextEdit { /* output */
+    border: none;
+    border-bottom: 2px solid #839EA5;
+    background-color: #F8F9FA;
+}
+
+QPlainTextEdit {
+    border: none;
+    border-left: 4px solid #839EA5;
+    background: #e7eaec;
+    font: 18px;
+}
+
+QDialogButtonBox::No {
+    background: #F8F9FA;
+    border: 1px solid #54B59E;
+    color: #54B59E;
+}
+
+QToolTip {
+    font: 20px;
+}
+
+/* ----------------------------------------------- */
+/* STATUS */
+
+QToolButton {
+    background: #fff;
+    border: 1px solid #54B59E;
+    color: #54B59E;
+}
+
+QToolButton::checked {
+    color: #fff;
+    background: #54B59E;
+}
+
+/* ----------------------------------------------- */
+/* MENU, BUTTON */
+
+/* default button style */
+CxButton {
+    color: #F8F9FA;
+    background-color: #54B59E;
+    border : none;
+    font: 20pt;
+    padding: 0px;
+}
+
+CxButton:pressed {
+    background-color: #3F8877;
+}
+
+CxButton[selected="true"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(191, 216, 239);
+}
+
+CxButton::checked{
+    color: rgb(255, 255, 255);
+    background-color: #3F8877;
+}
+
+CxButton::disabled{
+    color: rgb(255, 255, 255);
+    background-color: rgb(200, 200, 200);
+}
+
+/*
+CxMenu::item:disabled{
+    background: #ffffff;
+    color: #000000;
+}
+
+CxButton[selected!="true"][buttonStyle="0"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 114, 197);
+    border-style: none;
+    font: bold 20px;
+    padding: 0px;
+}
+*/
+
+/* OK style */
+CxButton[buttonStyle="1"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(92, 184, 92);
+}
+
+/* Cancel style */
+CxButton[buttonStyle="2"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(217, 83, 79);
+}
+
+/* Image button style : transparent */
+CxButton[buttonStyle="3"]{
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border: none;
+    font: 8px;
+    padding: 0px;
+}
+
+CxButton[buttonStyle="4"]{
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border: none;
+    font: 8px;
+    padding: 0px;
+}
+
+CxMenu {
+    font: 18pt;
+    width: 200px;
+    color: #fff;
+    background-color: #3F8877;
+    padding: 8px;
+}
+
+CxMenu::item {
+    padding: 14px 28px 14px 28px;
+}
+
+CxMenu::item:selected, CxMenu::item:checked {
+    font: bold;
+    padding-left: 24px;
+}
+
+/* ----------------------------------------------- */
+/* combobox */
+
+QComboBox {
+    border-radius: 3px;
+    background: #dddddd;
+    border: 1px solid #839EA5;
+    padding-left: 12px;
+    min-width: 2em;
+    color: #000;
+    font: 18px;
+}
+
+QComboBox:editable {
+    background: #839EA5;
+    font: 18px;
+}
+
+/* QComboBox gets the "on" state when the popup is open */
+QComboBox:!editable:on, QComboBox::drop-down:editable:on {
+    background: #dce0e2;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 28px;
+    border-top-right-radius: 3px; /* same radius as the QComboBox */
+    border-bottom-right-radius: 3px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/icon/down_arrow.png);
+}
+
+QComboBox QAbstractView { /* program command */
+    background-color: #4f4f4f;
+    color: #999999;
+    selection-background-color: #999999;
+    selection-color: #4f4f4f;
+    font: 18px;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 40px;
+    font-size: 18px;
+}
+
+QListView {
+    border: 1px solid #839EA5;
+    background-color: #F8F9FA;
+    selection-background-color: #567079;
+    show-decoration-selected: 2;
+    font: 18px;
+}
+
+/* ----------------------------------------------- */
+
+/* tab - JOG, RUN, RobotType, ECAT */
+QTabWidget::pane { /* The tab widget frame */
+    border: none;
+    border-top: 4px solid #54B59E;
+    background: #F8F9FA;
+}
+
+QTabBar::tab {
+    height: 50px;
+    font: bold 20pt;
+    background: #54B59E;
+    color: #fff;
+    border: none;
+    padding: 0px 16px 0px 16px;
+}
+
+QTabBar::tab:!selected {
+    background: #ffffff;
+    color:#54B59E;
+    font: normal;
+}
+
+QTabBar::scroller{
+    width: 40px;
+    border: 1px solid #54B59E;
+}
+
+/* tab - DATA */
+#pageCoord QTabBar::tab {
+    min-width: 100px;
+}
+
+#tabTool QTabBar::tab,
+#tabBase QTabBar::tab,
+#tabFTool QTabBar::tab {
+    font-size: 18px;
+    background: #3F8877;
+    min-width: none;
+}
+
+#tabTool QTabBar::tab:!selected,
+#tabBase QTabBar::tab:!selected,
+#tabFTool QTabBar::tab:!selected {
+    background: #fff;
+    color: #3F8877;
+}
+
+#tabTool::pane, #Coordframe #tabWidget::pane, #tabFTool::pane {
+    border-color: #3F8877;
+}
+
+#FormData #Dataframe #stackedWidget #pageProgramStatus QTabBar::tab {
+    width: 360px;
+}
+
+#tabVariable QTabBar::tab,
+#FormData #Dataframe #stackedWidget #pageProgramStatus #tabVariable QTabBar::tab {
+    width: 163px;
+    background: #567076;
+    border-right: 1px solid #6c868c;
+    color: #ffc107;
+    font: bold 20px;
+}
+
+#tabVariable QTabBar::tab:!selected,
+#FormData #Dataframe #stackedWidget #pageProgramStatus #tabVariable QTabBar::tab:!selected {
+    color: #fff;
+    font: normal;
+}
+
+#tabVariable::pane,
+#FormData #Dataframe #stackedWidget #pageProgramStatus #tabVariable::pane {
+    border: none;
+}
+
+/* tab - IO */
+#SystemSignal QTabBar::tab {
+    width: 164px;
+    font-size: 19pt;
+}
+
+/* tab - Log, Conveyor, coreCon, FTSensor, Tuning */
+#Logframe #tabWidget QTabBar::tab {
+    width: 164px;
+}
+
+#SettingConvFrame #tabWidget QTabBar::tab {
+    width: 267px;
+}
+
+#coreConFrame #tabWidget QTabBar::tab {
+    width: 264px;
+}
+
+#Ecat_FTSensor #tabTool QTabBar::tab {
+    width: 217px;
+    font-size: 20px;
+}
+
+#pageTuning QTabBar::tab {
+    width: 357px;
+}
+
+/* ----------------------------------------------- */
+/* table */
+
+QTableWidget {
+    border:none;
+	background-color: #ffffff;
+	alternate-background-color: #f5f5f5;
+	font: 18px;
+}
+
+QTableView {
+    border:none;
+}
+
+/* ----------------------------------------------- */
+/* checkbox */
+
+QCheckBox, QRadioButton {
+    font: 20px;
+}
+
+QCheckBox::indicator:unchecked {
+    image: url(/home/app/icon/1024x600/check_off.png);
+}
+
+QCheckBox::indicator:checked {
+    image: url(/home/app/icon/1024x600/check_on.png);
+}
+
+QRadioButton::indicator:unchecked {
+    image: url(/home/app/icon/1024x600/radio_off.png);
+}
+
+QRadioButton::indicator:checked {
+    image: url(/home/app/icon/1024x600/radio_on.png);
+}
+
+QHeaderView::section {
+    background-color: #eca928;
+    color: white;
+    border: 1px solid white;
+	font: 20px;
+}
+
+QTableCornerButton::section {
+    background-color:#eca928;
+    color: white;
+    border: 1px solid white;
+}
+
+/* ----------------------------------------------- */
+/* scroll */
+
+QScrollBar:vertical {
+    border: none;
+    width: 48px;
+    margin: 48px 0px 48px 0px;
+}
+
+QScrollBar::add-line:vertical { /* down */
+    background: #eeeeee;
+    height: 48px;
+    subcontrol-position: bottom;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::down-arrow:vertical {
+    image: url(/home/app/icon/1024x600/down.png);
+    width: 48px;
+    height: 48px;
+    border-top: 1px solid #dddddd; 
+}
+
+QScrollBar::sub-line:vertical { /* up */
+    background: #eeeeee;
+    height: 48px;
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:vertical {
+    image: url(/home/app/icon/1024x600/up.png);
+    width: 48px;
+    height: 48px;
+    border-bottom: 2px solid #dddddd; 
+}
+
+QScrollBar:horizontal {
+    border: none;
+    height: 48px;
+    margin: 0px 48px 0px 48px;
+}
+
+QScrollBar::sub-page, QScrollBar::add-page {
+    background: #eeeeee;
+}
+
+QScrollBar::add-line:horizontal { /* right */
+    background: #eeeeee;
+    width: 48px;
+    subcontrol-position: right;
+    subcontrol-origin: margin;  
+}
+
+QScrollBar::right-arrow:horizontal {
+    image: url(/home/app/icon/1024x600/right.png);
+    width: 48px;
+    height: 48px;
+    background: #eeeeee;
+    border-left: 1px solid #dddddd;
+}
+
+QScrollBar::sub-line:horizontal { /* left */
+    background: #eeeeee;
+    width: 48px;
+    subcontrol-position: left;
+    subcontrol-origin: margin;
+}
+
+QScrollBar::left-arrow:horizontal {
+    image: url(/home/app/icon/1024x600/left.png);
+    width: 48px;
+    height: 48px;
+    background: #eeeeee;
+    border-right: 2px solid #dddddd; 
+}
+
+QScrollBar::handle:vertical { /* handle */
+    min-height: 48px;
+    background: #dddddd;
+    image: url(/home/app/icon/1024x600/handle_v.png);
+    margin: 0px 2px 0px 2px;
+}
+
+QScrollBar::handle:horizontal {
+    min-width: 48px;
+    background: #dddddd;
+    image: url(/home/app/icon/1024x600/handle_h.png);
+    margin: 2px 0px 2px 0px;
+}
+
+/* ----------------------------------------------- */
+/* OUTPUT */
+
+#txtOutput, #txtOutput2 {
+    font: 18px;
+}
+
+#txtOutput QScrollBar:vertical {
+    border-style: solid;
+    width: 48px;
+    margin: 24px 0px 24px 0px;
+}
+
+#txtOutput QScrollBar::add-line:vertical {
+    background: #eeeeee;
+    height: 28px;
+    subcontrol-position: bottom;
+    subcontrol-origin: margin;
+}
+
+#txtOutput QScrollBar::sub-line:vertical {
+    background: #eeeeee;
+    height: 28px;
+    subcontrol-position: top;
+    subcontrol-origin: margin;
+}
+
+#txtOutput QScrollBar::up-arrow:vertical {
+    image: url(:/icon/up_arrow.png);
+    width: 40px;
+    height: 40px;
+    background: #eeeeee;
+}
+
+#txtOutput QScrollBar::down-arrow:vertical {
+    image: url(:/icon/down_arrow.png);
+    width: 40px;
+    height: 40px;
+    background: #eeeeee;
+}
+
+/* ----------------------------------------------- */
+/* JOG */
+
+#FormJog{
+    background-color: #E6E6E6;
+}
+
+#Jogframe {
+    background-color: #567076;
+    border: none;
+}
+
+#txtTool,#txtBase,#txtCheck,#txtMaster,#txtCoordinate, #lblInching, #txtInching, #lblCheckMode, #lblCoordinate, #lblCurBase, #lblCurTool, #lblMaster,#lblTeachSpeed,#chkInching,#txtTeachSpeed {
+    padding-left: 2px;
+    font: 17px;
+    background-color: #6D878E;
+    color : #F8F9FA;
+}
+
+#stackedWidget{
+    border: none;
+}
+
+/* Inching */
+#lblLinear, #lblAngular {
+    font: bold;
+}
+
+#lblLow, #lblMid, #lblHigh {
+    margin-left: 13px;
+    min-width: 40px;
+}
+
+#lblLinearSpec, #lblAngularSpec {
+    font: 13px;
+}
+
+/* ----------------------------------------------- */
+/* PROGRAM */
+
+#tblSteps {
+    border: 1px solid #b0bcc1;
+    background: #fff;
+}
+
+#cmbCmdGroup {
+    font: bold 18px;
+    height: 36px;
+}
+
+#lstCmdSet {
+    padding: 1px;
+    font: 18pt;
+}
+
+/* ----------------------------------------------- */
+/* DATA */
+
+#btnLineUp, #btnLineDown, #btnCopy, #btnCut, #btnPaste,
+#FormEdit #Editframe #frame #btnDelete, #btnUndo, #btnRedo {
+    min-width: 54px;
+    max-width: 54px;
+}
+
+#btnFilter,
+#FormData #Dataframe #stackedWidget #VariableFrame #frame #btnClear,
+#FormData #Dataframe #stackedWidget #VariableFrame #frame #btnCopy,
+#FormData #Dataframe #stackedWidget #VariableFrame #frame #btnPaste,
+#FormData #Dataframe #stackedWidget #VariableFrame #frame #btnDelete {
+    min-width: 80px;
+    margin-top: 8px;
+}
+
+#FormEdit #Editframe #frame #txtProgName {
+    /* QLineEdit */
+    margin: 1px 0px 0px 0px;
+    padding: 0px 4px 0px 4px;
+}
+
+#txtVarName {
+    margin: 8px 0px 0px 5px;
+    padding: 0px 4px 0px 4px;
+}
+
+/* Data - Coordinate */
+#txtX, #txtY, #txtZ, #txtRY,
+#txtX6, #txtY6, #txtZ6, #txtRX6, #txtRY6, #txtRZ6,
+#txtRX, #txtRZ {
+    min-width: 100px;
+    font: normal 18px;
+    qproperty-alignment: AlignRight;
+}
+
+#chk321_P1, #chk321_P2, #chk321_P3, #chk321_Start, #chk321_End {
+    font: 18px;
+}
+
+#chk321_Origin {
+    min-width: 230px;
+    font: 18px;
+}
+
+#btnCalcul {
+    background: #5F9BDE;
+    border-color: #5F9BDE;
+    color: #fff;
+    margin: 0px 16px 0px 16px;
+}
+
+#txtSetToolResult, #txtSetFToolResult {
+    background: #eeeeee;
+    border: none;
+    font: 16px;
+    margin: 0px 16px 0px 16px;
+    padding: 12px;
+}
+
+#txtMapTableIndex {
+    background: #eeeeee;
+    border-radius: 4px;
+    border: 1px solid #dddddd;
+    margin: 6px 4px 4px 0px;
+}
+
+#cmbMapType {
+    font: 18px;
+    min-height: 45px;
+    max-height: 45px;
+    padding: 0px 0px 0px 4px;
+    margin-top: 6px;
+}
+
+#btnMap {
+    background: #839EA5;
+    max-height: 45px;
+    font: 18px;
+    margin: 6px 4px 4px 4px;
+    color: #fff;
+}
+
+/* ----------------------------------------------- */
+/* IO */
+
+#btnDin_1, #btnAin, #btnAout {
+    font: 20px;
+}
+
+/* ----------------------------------------------- */
+/* RUN */
+
+#txtCycles, #txtCurCycle {
+    background: #e7eaec;
+    font: 20px;
+    border: none;
+}
+
+#btnSpeedUp, #btnSpeedDown {
+    background: #839EA5;
+    font: 20px normal;
+}
+
+/* Watch View */
+#watchView #btnAdd, #watchView #btnDelete, #watchView #btnEdit {
+    background: #5F9BDE;
+}
+
+/* ----------------------------------------------- */
+/*SETTINGS*/
+
+#Settingsframe {
+    background: none;
+}
+
+#tblSettingList {
+    border-top: 4px solid #839EA5;
+    background: #F8F9FA;
+    font: 20pt;
+}
+
+#lblAccess {
+    margin-left: 12px;
+}
+
+/* LOG */
+#btnPrev {
+    background: #839EA5;
+    border: none;
+    color: #fff;
+    margin: 2px;
+    height: 40px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+#btnNext {
+    background: #839EA5;
+    border: none;
+    color: #fff;
+    margin: 2px;
+    height: 40px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+#cmbVendor {
+    font: 20px;
+}
+
+/* User Level */
+#lblLevel {
+    margin-top: 16px;
+    font: bold 22px;
+}
+
+#btnUser, #btnManager, #btnVendor, #btnDeveloper {
+    margin: 0px 0px 4px 0px;
+    background: #e7eaec;
+    padding: 12px;
+}
+
+/* About Corecon */
+#lblCoreRobot {
+    margin-top: 24px;
+}
+
+#DlgAboutCorecon #AboutFrame #lblVersion {
+    padding: 0px;
+    margin: 0px;
+    font: 12px;
+}
+
+/* Conveyor */
+#cmbIndex, #cmbEnable {
+    margin-top: 8px;
+    max-height: 36px;
+}
+
+#FormSettingConveyor #SettingConvFrame #tabWidget #tab_Sync #SyncFrame #lblImage {
+    min-width: none;
+    max-width: 400px;
+    min-height: none;
+    max-height: 250px;
+    width: 400px;
+    height: 250px;
+}
+
+#lblMinRobotPos, #lblMaxRobotPos, #lblTrigPos, #lblUpstreamPos, #lblWindowSize {
+    margin-right: 20px;
+}
+
+#txtConveyorRange1, #txtConveyorRange2, #txtTriggerPos, #txtUpstreamPos, #txtWindowSize {
+    min-width: 160px;
+    padding-right: 12px;
+    min-height: 77px;
+}
+
+#btnSetRangePos1, #btnSetRangePos2, #btnTriggerPos, #tbUpstreamPos, #tbWindowSize {
+    margin: 0px 0px 0px 100px;
+    max-width: 100px;
+}
+
+#lblConvPos, #lblConvEnc, #lblLatch, #lblScale, #lblLatchMode, #lblSigNum {
+    margin-right: 10px;
+}
+
+#chkObjFrame {
+    font: 18px;
+}
+
+/* IP Setting */
+#lblIP {
+    margin: 12px;
+    font: bold 22px;
+}
+
+#txtIP1, #txtIP2, #txtIP3, #txtIP4 {
+    margin: 6px;
+    margin-right: 20px;
+}
+
+#lblCurrentIP {
+    font: 22px;
+}
+
+/* IO Mapping, System Info, Parameters, Subtask */
+#lblIOMap,
+#FormSettingInfo #SettingInfoFrame #label,
+#FormSettingInfo #SettingInfoFrame #label_2,
+#FormSettingSubAutoStart #SettingAutoStartframe #label,
+#FormParameters #ParameterFrame #lblTitle {
+    font: bold 22px;
+    margin-left: 12px;
+}
+
+/* Zeroing, Home, User Limit, Jog Speed, Protocol */
+#lblZeroing, #lblZeroingCounter, #lblZeroingPosition,
+#lblHome1, #lblHome2,
+#FormSettingLimit #SettingLimitFrame #label,
+#FormSettingJogSpeed #SettingJogSpeedFrame #lblLow,
+#FormSettingJogSpeed #SettingJogSpeedFrame #lblMid,
+#FormSettingJogSpeed #SettingJogSpeedFrame #lblHigh,
+#lblTitleMC, #lblTitleCC
+{
+    font: bold 22px;
+}
+
+/* Screen Saver */
+#lblTime, #lblPasswd {
+    margin-left: 32px;
+    font: 20px;
+}
+
+/* CORECON */
+#cmbServoonMode, #cmbEMStopMode {
+    max-width: 160px;
+}
+
+/* Robot Type */
+/* Devices */
+#txtSelected {
+    border: 1px solid #839ea5;
+    border-radius: 3px;
+    background: #fff;
+    background-image: url(/home/app/icon/1024x600/selection_filter.png);
+    background-repeat: no-repeat;
+    background-position: center left;
+    padding-left: 36px;
+}
+
+/* Collision */
+#FormSettingCollisionDetect #SettingCollisionDetectframe #label, #FormSettingCollisionDetect #SettingCollisionDetectframe #label_2, #FormSettingCollisionDetect #SettingCollisionDetectframe #label_ft_threshold {
+    font: bold;
+}
+
+
+/* ----------------------------------------------- */
+/* ECAT */
+
+/* Graph */
+#lblYmin, #lblYmax, #lblXmin, #lblXmax {
+    margin-left: 6px;
+    font: bold 14px;
+    min-height: 36px;
+}
+
+#txtYMin, #txtYMax, #txtXMin, #txtXMax {
+    font: 14px;
+    min-height: 36px;
+    border-radius: 3px;
+    background: #dddddd;
+    border: 1px solid #839EA5;
+    padding-left: 4px;
+}
+
+/* SDO */
+#FormECAT_SDO #verticalLayout #gridLayout #label_5,
+#FormECAT_SDO #verticalLayout #gridLayout #label_9,
+#FormECAT_SDO #verticalLayout #gridLayout #label_2,
+#FormECAT_SDO #verticalLayout #gridLayout #label_3 {
+    font: bold;
+}
+
+#btnWrite {
+    margin-right: 4px;
+    margin-bottom: 2px;
+}
+
+#txtDataWrite {
+    height: 32px;
+}
+
+/* Home */
+#chkHSEnabled {
+    font: 18px;
+}
+
+/* DC */
+#btnRegAdd, #btnRegRemove, #btnRegClear, #btnResetItems {
+    font: 16px;
+    background: #6D878E;
+    color: #fff; 
+    margin: 1px;
+}
+
+#btnResetItems {
+    background: #567079;
+}
+
+/* FTSensor */
+#lblLowscale_3, #lblLowscale_4, #lblthreshold {
+    font: bold 18px;
+}
+
+#lblLowscale, #lblLowscale_2, #lblLowscale_6, #lblLowscale_7, #lblfx, #lblfy, #lblfz, #lbltx, #lblty, #lbltz,
+#lblLowscale_8, #lblLowscale_9, #lblLowscale_25, #lblLowscale_10, #lblLowscale_11, #lblLowscale_12, #lblfx_2, #lblfy_2, #lblfz_2, #lbltx_2, #lblty_2, #lbltz_2 {
+    font: 18px;
+}
+
+#btninit, #btnJTInit {
+    background: #5F9BDE;
+    font: 18px;
+    color: #fff;
+}
+
+/* ----------------------------------------------- */
+/* Tuning */
+
+/* Chart */
+#txtAxis {
+    width: 32px;
+}
+
+#chkUAxis {
+    font: 18px;
+}
+
+/* ----------------------------------------------- */
+/* DIGLOG */
+
+CxDialog {
+    border : 1px solid #eca928;
+}
+
+CxDialog::title {
+    height: 48px;
+    font-weight: bold;
+    color: #ffffff;
+    background: #eca928;
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #eca928,stop: 1 #eca928);
+    border : 1px solid #eca928;
+}
+#lblSystemInfo, #lblSystemInfo2  {
+    border:none;
+    border-left:4px solid #839EA5;
+    background-color: #F8F9FA;
+}
+#MessageBoxFrame{
+    border:1px solid #5F9BDE;
+    border-top:3px solid #5F9BDE;
+    background-color: #F8F9FA;
+}
+
+#Inchingframe, #Numberframe, #AboutFrame, #AddIOMapFrame, #CheckSaveDataFrame, #EcatRegisterframe,#AxisConfigFrame, #FindHomeframe,
+#FunctionFrame, #Hintframe,#IPsettingFrame,#MsgDocFrame,#Num2frame,#RequstLicense,#AccesslevelFrame,#SetIOFrame,
+#ScreenFrame, #Timeframe,#TuningSelect,#LTPFrame,#DlgProgramframe,#SelSysOPFrame,#MovetoPosFrame
+{
+    border: 1px solid #eca928;
+    border-top:5px solid #eca928;
+    background-color: #F8F9FA;
+
+}
+
+#DlgIpSetting, #DlgAboutCorecon, #dlgSelectAccessLevel, #DlgTimeSet, #DlgSetScreenSaver, #dlgRequestLicenseInfo, #DlgSetInchingStep,
+#DlgSetIOAlias, #DlgFindHome, #DlgProgram, #DlgAddIOMapItem, #DlgEditConfigAxis, #DlgFunction, #DlgVariable, #DlgCheckSaveData,
+#DlgZeroingEditCounter, #DlgSetEtherCATGraphIO, #DlgNumber, #DlgNumber2, #DlgRemote, #DlgHint
+{
+/*    Background-image:url('img/titlebar bg.png');
+    font-size:12px;
+    color: black;*/
+    border: 1px solid #eca928;
+    border-top:3px solid #eca928;
+    background-color: #F8F9FA;
+
+}

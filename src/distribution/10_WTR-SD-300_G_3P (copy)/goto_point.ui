@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>goto_point</class>
+ <widget class="QWidget" name="goto_point">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>787</width>
+    <height>387</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>64</x>
+     <y>12</y>
+     <width>179</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Current</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_getcurloca">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>125</y>
+     <width>332</width>
+     <height>125</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>GET</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_coordi">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>50</y>
+     <width>332</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>coordi</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>50</y>
+     <width>64</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_job_jointcoordi_Zaxis_mm_3">
+    <property name="geometry">
+     <rect>
+      <x>76</x>
+      <y>162</y>
+      <width>90</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>12</y>
+     <width>179</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Destination</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_start_n_pause">
+   <property name="geometry">
+    <rect>
+     <x>563</x>
+     <y>262</y>
+     <width>204</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_cur">
+   <property name="geometry">
+    <rect>
+     <x>64</x>
+     <y>50</y>
+     <width>179</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_destination">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>50</y>
+     <width>179</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_stop">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>262</y>
+     <width>115</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>12</y>
+     <width>230</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>COORDINATE</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

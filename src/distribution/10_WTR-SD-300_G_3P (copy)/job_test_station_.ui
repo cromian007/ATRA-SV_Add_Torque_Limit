@@ -1,0 +1,1443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>job_test_station</class>
+ <widget class="QWidget" name="job_test_station">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>731</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLCDNumber" name="lcdNumber_job_station_stationNO">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>12</y>
+     <width>128</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="digitCount">
+    <number>4</number>
+   </property>
+   <property name="segmentStyle">
+    <enum>QLCDNumber::Flat</enum>
+   </property>
+   <property name="intValue" stdset="0">
+    <number>1</number>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_job_station_stationNO">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>25</y>
+     <width>140</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>STATION NO :</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line_job_station">
+   <property name="geometry">
+    <rect>
+     <x>550</x>
+     <y>0</y>
+     <width>3</width>
+     <height>400</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Vertical</enum>
+   </property>
+  </widget>
+  <widget class="QTabWidget" name="tabWidget">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>75</y>
+     <width>448</width>
+     <height>300</height>
+    </rect>
+   </property>
+   <property name="tabPosition">
+    <enum>QTabWidget::North</enum>
+   </property>
+   <property name="tabShape">
+    <enum>QTabWidget::Rounded</enum>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="tab_1">
+    <attribute name="title">
+     <string>Param1</string>
+    </attribute>
+    <widget class="QLabel" name="label_job_station_stationNO_2">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>60</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>SPEED</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_di">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>210</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>60</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>%</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_speed">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>60</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_numslot">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>10</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>10</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>EA</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>110</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_pitch">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>110</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationNO_4">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>110</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>PITCH</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationNO_6">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>210</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>DOOR INPUT NO</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationNO_3">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>NUMBER OF SLOT</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_5">
+    <attribute name="title">
+     <string>Param2</string>
+    </attribute>
+    <widget class="QLabel" name="label_job_station_stationNO_8">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>UP STROKE</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_up_speed">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>110</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>UP SPEED</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_upspeed">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>110</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_do">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>210</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationNO_9">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>210</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>DOOR OUTPUT NO</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>110</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm/s</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_8">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>160</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm/s</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationNO_5">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>60</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>DOWN STROKE</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>10</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_down_speed">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>160</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>DOWN SPEED</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_downstr">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>60</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>60</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_downspeed">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>160</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_upstr">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>10</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_6">
+    <attribute name="title">
+     <string>Param3</string>
+    </attribute>
+    <widget class="QPushButton" name="btn_aligner_stage">
+     <property name="geometry">
+      <rect>
+       <x>300</x>
+       <y>50</y>
+       <width>126</width>
+       <height>63</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>ALIGNER</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_transfer_stage">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>50</y>
+       <width>126</width>
+       <height>63</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>TRANSFER</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_job_station_stationType">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>STATION TYPE</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_cassette_stage">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>50</y>
+       <width>126</width>
+       <height>63</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>CASSETTE</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_37">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>129</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Grip Extend Offset</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_38">
+     <property name="geometry">
+      <rect>
+       <x>363</x>
+       <y>129</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_grip_ext_offset">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>130</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab">
+    <attribute name="title">
+     <string>Param4</string>
+    </attribute>
+    <widget class="QLabel" name="label_intermediate_enable">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>110</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Intermediate Enable</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_12">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>130</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Retract Distance</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_36">
+     <property name="geometry">
+      <rect>
+       <x>363</x>
+       <y>59</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Degree</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_23">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>160</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Intermediat Offset X</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_intermediateOffsetX">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>160</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_30">
+     <property name="geometry">
+      <rect>
+       <x>371</x>
+       <y>210</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_intermediate_on">
+     <property name="geometry">
+      <rect>
+       <x>302</x>
+       <y>110</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Unknown</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_rtcdegree">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>60</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_24">
+     <property name="geometry">
+      <rect>
+       <x>372</x>
+       <y>160</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_35">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>59</y>
+       <width>130</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Retract Degree
+(Linear Option)</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_31">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>210</y>
+       <width>161</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Intermediat Offset Y</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_9">
+     <property name="geometry">
+      <rect>
+       <x>360</x>
+       <y>10</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>mm</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_rtcdtc">
+     <property name="geometry">
+      <rect>
+       <x>207</x>
+       <y>11</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_intermediateOffsetY">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>210</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_2">
+    <attribute name="title">
+     <string>Param5</string>
+    </attribute>
+    <widget class="QPushButton" name="btn_hint_relative">
+     <property name="geometry">
+      <rect>
+       <x>234</x>
+       <y>163</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Relative</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_16">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>60</y>
+       <width>151</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>ELBOW TYPE</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_RAxis">
+     <property name="geometry">
+      <rect>
+       <x>236</x>
+       <y>13</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>R-theta</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_negative_wrist">
+     <property name="geometry">
+      <rect>
+       <x>234</x>
+       <y>110</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Negative</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_positive_wrist">
+     <property name="geometry">
+      <rect>
+       <x>334</x>
+       <y>110</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Positive</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_20">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>110</y>
+       <width>151</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>WRIST TYPE</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_waitoffset">
+     <property name="geometry">
+      <rect>
+       <x>204</x>
+       <y>210</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_17">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>210</y>
+       <width>190</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Slave Wait offset
+(SLAVE OFFSET)</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_hint_linear">
+     <property name="geometry">
+      <rect>
+       <x>337</x>
+       <y>163</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Linear</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_13">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>160</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>MOTION METHOD
+(MASTER)</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_18">
+     <property name="geometry">
+      <rect>
+       <x>364</x>
+       <y>210</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>deg</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_linear">
+     <property name="geometry">
+      <rect>
+       <x>338</x>
+       <y>13</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Linear</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_negative_elbow">
+     <property name="geometry">
+      <rect>
+       <x>236</x>
+       <y>62</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Negative</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_positive_elbow">
+     <property name="geometry">
+      <rect>
+       <x>338</x>
+       <y>62</y>
+       <width>90</width>
+       <height>33</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Positive</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_25">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>160</y>
+       <width>151</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>ACCESS METHOD
+(SLAVE)</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_3">
+    <attribute name="title">
+     <string>Param6</string>
+    </attribute>
+    <widget class="QPushButton" name="btn_colliison_free_1st">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>10</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Unknown</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_22">
+     <property name="geometry">
+      <rect>
+       <x>371</x>
+       <y>160</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Deg</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_awc_enable">
+     <property name="geometry">
+      <rect>
+       <x>303</x>
+       <y>210</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Unknown</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_21">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>160</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd collision-free
+ Motion L/U Offset</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_33">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>60</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st collision-free
+ Motion T Offset</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_32">
+     <property name="geometry">
+      <rect>
+       <x>371</x>
+       <y>60</y>
+       <width>64</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Deg</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_19">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>110</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd collision-free
+ Motion ENABLE</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_waitRearOffset_2nd">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>160</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_colliison_free_2nd">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>110</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Unknown</string>
+     </property>
+     <property name="checkable">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_awcsenchannel_2">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>210</y>
+       <width>192</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>AWC Enable</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_34">
+     <property name="geometry">
+      <rect>
+       <x>14</x>
+       <y>10</y>
+       <width>181</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st collision-free
+ Motion ENABLE</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="line_waitRearOffset_1st">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>60</y>
+       <width>140</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::NoFocus</enum>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_station_up">
+   <property name="geometry">
+    <rect>
+     <x>371</x>
+     <y>12</y>
+     <width>76</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_station_down">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>12</y>
+     <width>76</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_function_bar">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>70</y>
+     <width>60</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>function</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QTabWidget" name="station_tab">
+   <property name="geometry">
+    <rect>
+     <x>560</x>
+     <y>10</y>
+     <width>220</width>
+     <height>360</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <property name="elideMode">
+    <enum>Qt::ElideNone</enum>
+   </property>
+   <property name="documentMode">
+    <bool>false</bool>
+   </property>
+   <widget class="QWidget" name="tab_10">
+    <attribute name="title">
+     <string>LOW T.P</string>
+    </attribute>
+    <widget class="QFrame" name="frame_stnloca_low_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>220</width>
+       <height>340</height>
+      </rect>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Raised</enum>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="tab_11">
+    <attribute name="title">
+     <string>UP T.P</string>
+    </attribute>
+    <widget class="QFrame" name="frame_stnloca_up_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>220</width>
+       <height>330</height>
+      </rect>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::NoFrame</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Raised</enum>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="btn_refresh">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>130</y>
+     <width>60</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>REFRESH</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="widget_function" native="true">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>410</y>
+     <width>450</width>
+     <height>310</height>
+    </rect>
+   </property>
+   <widget class="QPushButton" name="btn_low_get_2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>210</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LOWER GET</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_copy_ltou_2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>80</y>
+      <width>210</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>L-&gt;U COPY</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_copy_utol_2">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>80</y>
+      <width>210</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>U-&gt;L COPY</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_up_get_2">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>10</y>
+      <width>210</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>UPPER GET</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_station_save">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>252</y>
+     <width>60</width>
+     <height>120</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SAVE</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pbClear">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>10</y>
+     <width>60</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>CLEAR</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_param_copy">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>190</y>
+     <width>60</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Copy</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

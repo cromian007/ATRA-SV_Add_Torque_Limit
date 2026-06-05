@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>setup_driver_serial</class>
+ <widget class="QWidget" name="setup_driver_serial">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>782</width>
+    <height>393</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>64</x>
+     <y>12</y>
+     <width>192</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Set Driver Serial</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>12</y>
+     <width>217</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Connected Driver Serial</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_axisname">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>50</y>
+     <width>51</width>
+     <height>331</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_loadserial">
+   <property name="geometry">
+    <rect>
+     <x>64</x>
+     <y>50</y>
+     <width>166</width>
+     <height>331</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_readserial">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>50</y>
+     <width>166</width>
+     <height>331</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_read">
+   <property name="geometry">
+    <rect>
+     <x>576</x>
+     <y>50</y>
+     <width>179</width>
+     <height>150</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>READ</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_save">
+   <property name="geometry">
+    <rect>
+     <x>576</x>
+     <y>225</y>
+     <width>179</width>
+     <height>150</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SAVE</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_edit">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>50</y>
+     <width>103</width>
+     <height>326</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

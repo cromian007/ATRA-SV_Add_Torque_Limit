@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<command_help>
+    <commands>
+        <command name= ".LOCAL" argument= ".LOCAL var1, var2, var3, ..."/>
+        <command name= ".PARAM" argument= ".PARAM var1, var2, var3, ..."/>
+        <command name= "MoveL" argument= "MoveL #joint/trans, [speed_command]"/>
+        <command name= "MoveC" argument= "MoveC #joint1/trans1, #Joint2/Trans2, [speed_command]"/>
+        <command name= "MoveX" argument= "MoveX #joint/trans, input_signal_number"/>
+        <command name= "MoveXJ" argument= "MoveXJ #joint/trans, input_signal_number"/>
+        <command name= "MoveP" argument= "MoveP #joint/trans, radius"/>
+        <command name= "MovePi" argument= "MovePi #joint/trans, radius"/>
+
+        <command name= "ApproJ" argument= "ApproJ #joint1, distance1"/>
+        <command name= "ApproL" argument= "ApproL #joint1, distance1"/>
+        <command name= "DepartJ" argument= "DepartJ distance1"/>
+        <command name= "DepartL" argument= "DepartL distance1"/>
+        <command name= "Home" argument= "Home [2]"/>
+
+        <command name= "Drive" argument= "Drive axis_num, delta_command"/>
+      <!--  <command name= "EPSmode" argument= "EPSmode ON/OFF"/>-->
+        <command name= "SetAOCalib" argument= "SetAOCalib channel#, signal1, command1, signal2, command2, .. ,signalN, commandN"/>
+        <command name= "SetAICalib" argument= "SetAICalib channel#, signal1, command1, signal2, command2, .. ,signalN, commandN"/>
+
+        <command name= "SetDO" argument= "SetDO output1, output2, ..."/>
+        <command name= "SetAO" argument= "SetAO channel#, value"/>
+        <command name= "PulseDO" argument= "PulseDO output1, time1"/>
+        <command name= "DelayDO" argument= "DelayDO output1, time1"/>
+        <command name= "RunMask" argument= "RunMask startdo, count1"/>
+        <command name= "Bits" argument= "command = Bits(start,n)"/>
+        <command name= "WaitSig" argument= "WaitSig input1, input2, ..."/>
+        <command name= "WaitTime" argument= "WaitTime time_value"/>
+        <command name= "IF" argument= "IF Conditon THEN"/>
+        <command name= "ELSE" argument= "ELSE"/>
+        <command name= "END" argument= "END"/>
+        <command name= "FOR" argument= "FOR loop_variable = n to n [step n]"/>
+        <command name= "Call" argument= "Call subroutine(arg1,arg2,...)"/>
+        <command name= "Return" argument= "Return"/>
+        <command name= "Pause" argument= "Pause"/>
+        <command name= "Stop" argument= "Stop"/>
+        <command name= "Wait" argument= "Wait condition, [timeout], [result]"/>
+        <command name= "Interrupt" argument= "Interrupt signal#, interrupt_handler, [Motion Stop = TRUE]"/>
+        <command name= "ON" argument= "ON signal# interrupt_handler"/>
+        <command name= "MSig" argument= "signal, option, option_value"/>
+
+        <command name= "Speed" argument= "Speed speed_value [Fixed]"/>
+        <command name= "Accel" argument= "Accel accel_value [Fixed]"/>
+        <command name= "Accel2" argument= "Accel2 accel_value, decel_value [Fixed]"/>
+        <command name= "Decel" argument= "Decel decel_value [Fixed]"/>
+        <command name= "Accuracy" argument= "Accuracy distance1 [Fixed]"/>
+        <command name= "Delay" argument= "Delay time"/>
+
+        <command name= "SetTimer" argument= "SetTimer timer#, time"/>
+        <command name= "SetSysTimer" argument= "SetSysTimer timer#, time"/>
+        <command name= "Timer" argument= "time = Timer(timer#)"/>
+        <command name= "SysTimer" argument= "time = SysTimer(timer#, type)"/>
+
+        <command name= "TCPConnect" argument= "TCPConnect socket_var, $ip_address_str, port_number, timeout"/>
+        <command name= "TCPRead" argument= "TCPRead socket_var, $str_var, [return_code], timeout"/>
+        <command name= "TCPWrite" argument= "TCPWrite socket_var, $str_var, [return_code]"/>
+        <command name= "TCPClose" argument= "TCPClose socket_var"/>
+
+        <command name= "TCPSStart" argument= "TCPSStart soket_var, port_number"/>
+        <command name= "TCPSStop" argument= "TCPSStop soket_var"/>
+        <command name= "TCPSAccept" argument= "TCPSAccept soket_var, client_socket_var"/>
+        <command name= "TCPSWrite" argument= "TCPSWrite client_socket_var, $str_var, [return_code]"/>
+        <command name= "TCPSRead" argument= "TCPSRead client_socket_var, $str_var, [return_code], timeout"/>
+        <command name= "TCPSCClose" argument= "TCPSCClose soket_var"/>
+        <command name= "MakeStr" argument= "MakeStr $strval, &quot;data format&quot;, data"/>
+        <command name= "SplitStr" argument= "SplitStr $result_str[0], $str, $split_str"/>
+
+        <command name= "TouchEnable" argument= "TouchEnable TRUE signal_type(1,2,3,4)"/>
+        <command name= "TouchPerAxis" argument= "TouchPerAxis ON/OFF"/>
+        <command name= "TouchReadSDO" argument= "TouchReadSDO ON/OFF"/>
+        <command name= "TouchSetExtMode" argument= "TouchSetExtMode ON/OFF"/>
+        <command name= "TouchAxis" argument= "TouchAxis axis1, axis2, axis3, ..."/>
+        <command name= "TouchStart" argument= "TouchStart probe1, probe2"/>
+        <command name= "TouchStop" argument= "TouchStop"/>
+        <command name= "TouchWait" argument= "TouchWait timeout, result"/>
+        <command name= "#TouchJoint" argument= "Point #p = #TouchJoint(probe_index, count_index)"/>
+        <command name= "TouchTrans" argument= "Point p = TouchTrans(probe_index, count_index)"/>
+        <command name= "TouchDataCount" argument= "count = TouchDataCount(axis_index, probe_index)"/>
+
+        <command name= "Ulimit" argument= "Ulimit Joint(value1, value2 , ...)"/>
+        <command name= "Llimit" argument= "Llimit Joint(value1, value2 , ...)"/>
+        <command name= "TPWrite" argument= "TPWrite icon, &quot;message&quot;, [arg1], [arg2], ... , [arg10]"/>
+
+        <command name= "UCMove" argument= "UCMove #ptarget"/>
+        <command name= "UCMasterArm" argument= "UCMasterArm arm1, [arm2], [arm3], [arm4]"/>
+        <command name= "UCHint" argument= "UCHint $hint_name, command"/>
+        <command name= "IncJ" argument= "IncJ delta_joint1, delta_joint2, ..."/>
+        <command name= "IncL" argument= "IncL delta_x, delta_y, ..."/>
+        <command name= "IncT" argument= "IncT delta_tx, delta_ty, ..."/>
+
+        <command name= "TkSetSig" argument= "TkSetSig cvid, trigger_signal" />
+        <command name= "TkObjWait" argument= "TkObjWait cvid, timeout, result" />
+        <command name= "TkObjShift" argument= "TkObjShift cvid, tx, ty, [trot=0], [tz=0], [objtype]" />
+        <command name= "TkObjGet" argument= "TkObjGet cvid, tx, ty, trot" />
+        <command name= "TkMove" argument= "TkMove cvid, pt"/>
+        <command name= "TkMoveC" argument= "TkMoveC cvid, p1, p2" />
+        <command name= "TkAppro" argument= "TkAppro cvid, dist" />
+        <command name= "TkDepart" argument= "TkDepart cvid, dist" />
+        <command name= "TkStop" argument= "TkStop cvid" />
+        <command name= "TkFilterNullShift" argument= "TkFilterNullShift cvid, TRUE/FALSE" />
+        <command name= "TkObjAdd" argument= "TkObjAdd cvid" />
+        <command name= "TkObjClear" argument= "TkObjClear cvid" />
+        <command name= "TkObjDropCur" argument= "TkObjDropCur cvid" />
+        <command name= "TkObjRemove" argument= "TkObjRemove cvid" />
+        <command name= "TkObjClone" argument= "TkObjClone cvid, [result]" />
+        <command name= "TkObjFilterEnv" argument= "TkObjFilterEnv cvid, enable_flag, check_radious, search_count"/>
+        <command name= "TkObjFilter" argument= "TkObjFilter cvid, TRUE/FALSE" />
+        <command name= "TkObjGet" argument= "TkObjGet cvid, tx, ty, tz, trot" />
+        <command name= "TkTrack" argument= "TkTrack cvid, distance" />
+        <command name= "TkObjCount" argument= "Nobj = TkObjCount(cvid)" />
+
+        <command name= "ChangeUserOPMode" argument= "ChangeUserOPMode uaxis, op mode"/>
+        <command name= "SetUserTorque" argument= "SetUserTorque uaxis, target torque value"/>
+        <command name= "SetUserVelocity" argument= "SetUserVelocity uaxis, target velocity value"/>
+        <command name= "SetUserPosition" argument= "SetUserPosition uaxis, target position value"/>
+        <command name= "SetTorque" argument= "SetTorque axis#, target_torque_value"/>
+        <command name= "SetVelocity" argument= "SetUserVelocity axis#, target_velocity_value"/>
+
+        <command name= "SetTransMapAct" argument= "SetTransMapAct tableidx, subidx, transpoint"/>
+        <command name= "SetTransMapAux" argument= "SetTransMapAux tableidx, aux_value"/>
+        <command name= "SetTransMapCmd" argument= "SetTransMapCmd tableidx, subidx, transpoint, aux_value"/>
+        <command name= "SetTransMapCubic" argument= "SetTransMapCubic tableidx, cubic"/>
+
+        <command name= "GetUserOPMode" argument= "uop = GetUserOPMode(uaxis)"/>
+        <command name= "GetUserTorque" argument= "utorque = GetUserTorque(uaxis)"/>
+        <command name= "GetUserVelocity" argument= "uvelocity = GetUserVelocity(uaxis)"/>
+        <command name= "GetUserPosition" argument= "uposition = GetUserPosition(uaxis)"/>
+
+        <command name= "AccuFine" argument= "AccuFine ON/OFF"/>
+        <command name= "AutoSleep" argument= "AutoSleep ON/OFF"/>
+        <command name= "ChangeOPMode" argument= "ChangeOPMode axis, op_mode"/>
+        <command name= "CP" argument= "CP ON/OFF"/>
+        <command name= "DebugFlag" argument= "DebugFlag 0/1/2"/>
+        <command name= "Decompose" argument= "Decompose n_array[0] = #joint/trans"/>
+        <command name= "DelayTime" argument= "DelayTime time"/>
+        <command name= "UNTIL" argument= "UNTIL condition"/>
+        <command name= "DriveA" argument= "DriveA axis_num, position"/>
+        <command name= "EXECPGM" argument= "EXECPGM task#, program_name(parameter,...)"/>
+        <command name= "EXECUTE" argument= "EXECUTE program_name, cycle_count, start_step"/>
+        <command name= "GOTO" argument= "GOTO label"/>
+
+        <command name= "HSAccel" argument= "HSAccel accel_value [Fixed]"/>
+        <command name= "HSearch" argument= "HSearch axis1#, axis2#, ..."/>
+        <command name= "HSMethod" argument= "HSMethod method_value [Fixed]"/>
+        <command name= "HSSpeed" argument= "HSSpeed speed_value [Fixed]"/>
+        <command name= "HSSpeedFine" argument= "HSSpeedFine speedfine_value [Fixed]"/>
+        <command name= "HSStart" argument= "HSStart axis#"/>
+        <command name= "HSStop" argument= "HSStop axis#"/>
+        <command name= "HSWait" argument= "HSWait"/>
+
+        <command name= "HybMode" argument= "HybMode ON/OFF"/>
+        <command name= "Ignore" argument= "Ignore signal#"/>
+        <command name= "JogKey" argument= "JogKey axis#, TRUE/FALSE"/>
+        <command name= "MPower" argument= "MPower axis#, ON/OFF"/>
+        <command name= "MSpeedLimit" argument= "MSpeedLimit ON/OFF"/>
+        <command name= "Point" argument= "Point #joint/trans_name = #joint/trans"/>
+        <command name= "PrefetchSig" argument= "PrefetchSig ON/OFF"/>
+        <command name= "RaiseError" argument= "RaiseError error_code"/>
+        <command name= "RaiseWarning" argument= "RaiseWarning warning_code"/>
+
+        <command name= "SClose" argument= "SClose sid"/>
+        <command name= "SDORead" argument= "SDORead id, index, subindex, length, value, retvalue"/>
+        <command name= "SDOWrite" argument= "SDOWrite id, index, subindex, length, value, retvalue"/>
+        <command name= "SERVO" argument= "SERVO ON"/>
+
+        <command name= "OverDI" argument= "OverDI ON/OFF"/>
+        <command name= "SetDI" argument= "SetDI input1, input2, ..."/>
+        <command name= "SetJ" argument= "SetJ[/option/option...] #joint_val, j1, j2, j3, j4, ..."/>
+        <command name= "SetP" argument= "SetP[/X/Y...] trans_val, x, y, z, a, b, c"/>
+        <command name= "Smooth" argument= "Smooth TRUE/FALSE, [jerk_time]"/>
+        <command name= "SOpen" argument= "SOpen sid, port_num, baudrate, databit, stopbit, paritybit, ret_flag"/>
+        <command name= "SRead" argument= "SRead sid, $str_read, ret_flag"/>
+        <command name= "SRead2" argument= "SRead sid, $str_value, $startcode, $endcode, [ret_flag], [timeout]"/>
+        <command name= "Stable" argument= "Stable time"/>
+        <command name= "SWITCH" argument= "SWITCH numeric_value"/>
+        <command name= "CASE" argument= "CASE case_value1, case_value2, ... , case_value_n :"/>
+        <command name= "DEFAULT" argument= "DEFAULT :"/>
+        <command name= "SWrite" argument= "SWrite sid, $str_write, ret_flag"/>
+
+        <command name= "TProfile" argument= "TProfile ON/OFF"/>
+        <command name= "TProfileItem" argument= "TProfileItem item_index, time, velocity"/>
+        <command name= "TProfileSize" argument= "TProfileSize size"/>
+
+        <command name= "UHSAccel" argument= "UHSAccel accel_value"/>
+        <command name= "UHSearch" argument= "UHSearch axis1#, axis2#, ..."/>
+        <command name= "UHSParam" argument= "UHSParam method, speed, fine_speed, accel"/>
+        <command name= "UHSSpeed" argument= "UHSSpeed speed_value"/>
+        <command name= "UHSSpeedFine" argument= "UHSSpeedFine speed_fine_value"/>
+        <command name= "UHSStart" argument= "UHSStart axis#"/>
+        <command name= "UHSStop" argument= "UHSStop axis#"/>
+        <command name= "UHSWait" argument= "UHSWait"/>
+        <command name= "UMPower" argument= "UMPower axis#, ON/OFF"/>
+        <command name= "UPAccel" argument= "UPAccel axis#, accel_value"/>
+        <command name= "UPDecel" argument= "UPDecel axis#, decel_value"/>
+        <command name= "UPTorque" argument= "UPTorque axis#, torque_value"/>
+        <command name= "UPVelocity" argument= "UPVelocity axis#, velocity_value"/>
+        <command name= "UServo" argument= "UServo ON/OFF"/>
+
+        <command name= "WHILE" argument= "WHILE condition DO"/>
+        <command name= "WZBox" argument= "WZBox id, operation, p1, p2, [frame]"/>
+        <command name= "WZCheck" argument= "WZCheck ON/OFF"/>
+        <command name= "WZClear" argument= "WZClear id"/>
+        <command name= "WZCyl" argument= "WZCyl id, operation, cp, r, h, [frame]"/>
+        <command name= "WZOff" argument= "WZOff id"/>
+        <command name= "WZOn" argument= "WZOn id"/>
+
+        <command name= "SubAbort" argument= "SubAbort subtask_num"/>
+        <command name= "SubExecPGM" argument= "SubExecPGM subtask_num, program_name(parameters, ...)"/>
+        <command name= "SubExecute" argument= "SubExecute subtask_num, program_name, [cycle], [step]"/>
+
+        <command name= "Base" argument= "Base base_trans"/>
+        <command name= "ChgDest" argument= "ChgDest trans_var"/>
+
+
+
+
+
+
+
+    </commands>
+</command_help>
+
+
+
+
+

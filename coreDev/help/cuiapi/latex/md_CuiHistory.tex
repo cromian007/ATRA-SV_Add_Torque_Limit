@@ -1,0 +1,1059 @@
+\section*{version info \-: branchs major.\-minor.\-hoxfix.\-date (core\-Con), M\-: master, R\-:Release}
+
+\par
+
+
+\subsection*{-\/ 5.\-2.\-0.\-0329}
+
+\paragraph*{기능 추가}
+
+
+\begin{DoxyEnumerate}
+\item crbapi 추가
+\item protocol 기능 추가
+\begin{DoxyItemize}
+\item 공통(core\-Protocol, modbus)
+\begin{DoxyItemize}
+\item variable get, set, save 추가
+\item watchdog flag, enable/disable 기능 추가
+\item user axis control api 추가
+\item home search 관련 기능 추가
+\item login 기능 추가
+\item server port 변경 기능 추가 -\/$>$ corecon setting ui에 추가
+\item remote lock 확인 용 system input 추가 -\/$>$ D\-D\-O\-C\-\_\-\-R\-E\-M\-O\-T\-E\-\_\-\-L\-O\-C\-K\-\_\-\-S\-T\-A\-T\-U\-S
+\item Ether\-C\-A\-T error reset에 al status reset 추가
+\item variables save 추가
+\end{DoxyItemize}
+\item core\-Protocol
+\begin{DoxyItemize}
+\item programs save api 추가
+\item axis count 취득 api 추가
+\item override system input 설정 기능 추가 -\/$>$ get/set\-Override\-System\-Input
+\item servo on mode 설정 기능 추가 -\/$>$ get/set\-Servo\-On\-Mode
+\item user command 추가
+\item timer 설정/확인 기능 추가 -\/$>$ get/setruntimer, get/setholdtimer
+\item system command 설정 기능 추가
+\item speedlimt release 설정/확인 기능 추가
+\item Set\-Repeat\-Cycle\-Sync\-Motion 설정 추가
+\item variables get, set 추가
+\item lock이 없이도 program을 save할 수 있는 Ignore\-Lock 추가
+\item system 명령을 실행 시키는 Execute\-Syscmd 추가
+\item speed limit option 설정 명령 추가 Release\-Speed\-Limit, is\-Speed\-Limit\-Released,
+\item dout/din 128 -\/$>$ 512로 확장된 dout\-\_\-exp, din\-\_\-exp 추가
+\item Ignore\-Lock True로 Remote Screen Touch를 할 수 있도록 추가
+\item uncoin error time 변경 기능 추가
+\end{DoxyItemize}
+\item modbus
+\begin{DoxyItemize}
+\item 현재 step count 취득 기능 추가
+\item modbus protocol program total step count 얻는 것 추가
+\item modbus get/setvariable2 추가
+\end{DoxyItemize}
+\item mcprotocol
+\begin{DoxyItemize}
+\item address map 변경
+\item extension vairblaes 추가
+\begin{DoxyItemize}
+\item 요청 시에만 읽거나 쓴다.
+\item 관련 기능 추가
+\end{DoxyItemize}
+\item remote control signal 추가
+\begin{DoxyItemize}
+\item 1초 주기로 on/off 된다
+\end{DoxyItemize}
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item user axis 기능 추가 (profile mode)
+\begin{DoxyItemize}
+\item 관련 C\-L 추가
+\item 관련 option 추가
+\item 관련 ui 추가
+\item velociy, torque, position, home mode 지원
+\end{DoxyItemize}
+\item jog page에 jog speed \% 추가
+\item 기구학
+\begin{DoxyItemize}
+\item wrist offset type3 추가
+\item wtscara\-\_\-nova 추가
+\item multi\-\_\-axis 추가
+\item wtcart 추가
+\item scara2에 get\-Param 추가
+\item uctoja2() custom robot api 추가
+\item F\-E\-System 추가
+\item takeout 추가
+\end{DoxyItemize}
+\item 협동로봇
+\begin{DoxyItemize}
+\item load parameters 추가
+\item 중력 보상 기능 추가
+\item 직접교시 기능 옵션 추가
+\item setting ui 변경
+\end{DoxyItemize}
+\item Custom P\-D\-O control api 추가
+\item cuiapi
+\begin{DoxyItemize}
+\item system io setting api
+\end{DoxyItemize}
+\item 제어기 전용 home serach 기능 추가
+\item world zone system digital output 추가
+\begin{DoxyItemize}
+\item 어떤 상황에서 출력이 발생하는지 확인
+\end{DoxyItemize}
+\item 제어기 전용 touch probe input1, 2 추가
+\item home sequence 기능 추가
+\item touch screen calibration 기능 추가
+\item watch view tab 리뉴얼 및 io tab 추가
+\item Release speed limit option 추가
+\item Custom command interface 추가
+\item data tab 자동 update 기능 추가
+\item cp\-\_\-mode off option 추가
+\item rotational track axis 기능 추가
+\item checkmode
+\begin{DoxyItemize}
+\item 1cycle run 기능 추가
+\item watch view 기능 추가
+\item brake point 기능 추가
+\end{DoxyItemize}
+\item data에 watch veiw variable (추가/삭제) 버튼 추가
+\item override system input parameters 설정에 추가
+\item alstatus option 추가
+\item speed limit release option 추가
+\item mspeed 기준으로 manual acceleration을 구하는 option 추가 (기본은 R\-P\-M 기준)
+\item repeat cycle sync motion option 추가
+\item tuning chart
+\begin{DoxyItemize}
+\item 시간 표시
+\item linear velocity 추가
+\item zoom mode 변경
+\item export chart 추가
+\end{DoxyItemize}
+\item driver error list viewer 추가
+\item keyboard에 key filter 기능 추가
+\item joint sensor interface 추가
+\item smooth option에 dec추가 하나만 입력할 때는 acc/dec 전부 적용, 각각 입력 시 각각 적용 syntax\-: smooth true, acc, \mbox{[}dec\mbox{]}
+\item reset al state 추가
+\item settings -\/$>$ switch to core\-Conf 추가
+\item core\-Protocol에서 core\-Conf 조작하는 기능 추가
+\item D\-M\-C display reconnection 기능 추가 -\/$>$ mouse off on
+\item settings -\/$>$ protocol -\/$>$ cclink mcprotocol 추가
+\item custom pdo용 encoder reset 추가
+\item settings -\/$>$ log -\/$>$ driver error list tab 추가
+\item Dryrun time constant 기능 추가
+\item system \& op log page에 tool tip 추가
+\item Uncoincidence error time 설정 기능 추가 -\/$>$ settings -\/$>$ robot type -\/$>$ etc2 -\/$>$ uncoin error time
+\item D\-D\-C\-I\-\_\-\-H\-S\-\_\-\-S\-T\-O\-P 추가, 외부 I\-O로 home search를 stop 시킬 수 있는 기능
+\item U\-I Permission 기능 추가, User level에 따라 U\-I button을 비활성 시킬 수 있는 기능
+\item do move command, teach mode에서 motion 동작 시 가감속 설정 시간을 manual acctime을 적용하는 옵션 추가
+\begin{DoxyItemize}
+\item M\-A\-C\-C\-\_\-\-I\-N\-\_\-\-T\-M\-O\-V\-E
+\end{DoxyItemize}
+\item core language 추가
+\begin{DoxyItemize}
+\item instructions
+\begin{DoxyItemize}
+\item 모션 관련
+\begin{DoxyItemize}
+\item Accel2
+\item Accu\-Fine
+\item Change\-O\-P\-Mode
+\item Change\-User\-Op\-Mode
+\item Chg\-Dest
+\item C\-P
+\item Drive\-A
+\item H\-S\-Accel
+\item H\-S\-Method
+\item H\-S\-Speed
+\item H\-S\-Speed\-Fine
+\item H\-S\-Start
+\item H\-S\-Stop
+\item H\-S\-Wait
+\item Hyb\-Mode
+\item M\-Speed\-Limit
+\item Mstep
+\item Servo
+\item Set\-Position
+\item Set\-Torque
+\item T\-Profile
+\item T\-Profile\-Item
+\item T\-Profile\-Size
+\end{DoxyItemize}
+\item 유저축 관련
+\begin{DoxyItemize}
+\item Set\-User\-Position
+\item Set\-User\-Torque
+\item Set\-User\-Velociy
+\item Set\-Velocity
+\item Change\-User\-O\-P\-Mode
+\item U\-H\-S\-Accel
+\item U\-H\-Search
+\item U\-H\-S\-Param
+\item U\-H\-S\-Speed
+\item U\-H\-S\-Speed\-Fine
+\item U\-H\-S\-Start
+\item U\-H\-S\-Stop
+\item U\-H\-S\-Wait
+\item U\-M\-Power
+\item U\-P\-Accel
+\item U\-P\-Decel
+\item U\-P\-Torque
+\item U\-P\-Velocity
+\item U\-Servo
+\end{DoxyItemize}
+\item 제어기 관련
+\begin{DoxyItemize}
+\item Jog\-Key
+\item N\-V\-Save
+\end{DoxyItemize}
+\item 터치프로브 관련
+\begin{DoxyItemize}
+\item Touch\-Set\-Ext\-Mode
+\item Touc\-Read\-S\-D\-O
+\end{DoxyItemize}
+\item 테스트 명령 관련
+\begin{DoxyItemize}
+\item Abort\-On\-User\-Err
+\item E\-X\-E\-C\-P\-G\-M
+\item Sub\-Exec\-P\-G\-M
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item functions
+\begin{DoxyItemize}
+\item 드라이버 상태관련
+\begin{DoxyItemize}
+\item Get\-Driver\-Input
+\item Get\-O\-P\-Mode
+\item Get\-Position
+\item Get\-Torque
+\item Get\-User\-O\-P\-Mode
+\item Get\-User\-Position
+\item Get\-User\-Torque
+\item Get\-User\-Velocity
+\item Get\-Velocity
+\end{DoxyItemize}
+\item T\-P 상태 관련
+\begin{DoxyItemize}
+\item Is\-E\-M\-Stop
+\item Is\-Error
+\item Is\-Hold
+\item Is\-Locked
+\item Is\-Moving
+\item Is\-Repeat
+\item Is\-Servo\-On
+\item Is\-Teach
+\end{DoxyItemize}
+\item 데이터 핸들링 관련
+\begin{DoxyItemize}
+\item \#\-Eval, \$\-Eval, Eval, Eval\-Trans
+\end{DoxyItemize}
+\item 컨베이어 관련
+\begin{DoxyItemize}
+\item Tk\-Obj\-Count
+\end{DoxyItemize}
+\item 테스크 관련
+\begin{DoxyItemize}
+\item Sub\-Task\-Stat
+\item Task\-Stat
+\end{DoxyItemize}
+\end{DoxyItemize}
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\paragraph*{기능 변경}
+
+
+\begin{DoxyEnumerate}
+\item conveyor ui 구조 변경
+\item crbapi get target torque 변경
+\item Protocol
+\begin{DoxyItemize}
+\item 공통
+\begin{DoxyItemize}
+\item error reset 방법을 ui의 error reset과 동일한 방법으로 변경
+\item home search done flag 조건 변경 -\/$>$ home search가 끝나도 계속 상태를 유지도록 변경
+\end{DoxyItemize}
+\item core\-Protocol
+\begin{DoxyItemize}
+\item jog key setting 값 변경
+\item core\-Protocol 사용 중 core\-V\-N\-C 연결 시 operation 막던 기능, core\-V\-N\-C가 lock이 아닐 경우 막지 않도록 수정
+\item program 수정 방법 변경
+\begin{DoxyItemize}
+\item lock status를 갖고 있을 때 program 수정할 수 있도록 변경
+\item Ignore\-Lock command를 보내면 program lock이 없이도 수정 가능하도록 변경
+\item run tab에 있는 program을 수정 시 run tab이 갱신 되도록 변경
+\end{DoxyItemize}
+\item execue command 명령 중 error 발생 시 -\/1만 리턴 되던 것을 원인에 맞게 error code가 리던 되도록 변경
+\end{DoxyItemize}
+\item modbus
+\begin{DoxyItemize}
+\item modbus plc address 변경
+\item get\-Joint 변경
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item tuning chart
+\begin{DoxyItemize}
+\item torque 범위 변경
+\item 시간 표시
+\item linear 정보 표시
+\end{DoxyItemize}
+\item data tab 라벨이 robot type etc2 라벨 설정에 따라 바뀌도록 변경
+\item default Ether\-C\-A\-T print level 7 -\/$>$ 1로 변경
+\item core\-V\-N\-C 캡쳐 중에 remote key 동작이 되는 기능 변경, core\-V\-N\-C 캡쳐 중에도 lock이 아니면 remote 기능을 막지 않도록 변경
+\item io key jog repeat mode에서도 사용할 수 있도록 변경
+\item robot type unint 표시 및 cparam edit할 수 있도록 변경
+\item robot type device ui 변경
+\item zeroing 방식 변경 -\/$>$ calc zeoring 후 apply 시 zeroing 적용되도록 변경
+\item track option 사용 시 inching mode 적용 되도록 수정
+\item Acc/\-Dec 설정 500\% 까지 상향
+\item Release Speed limit option 설정 시 speed limit 해제
+\item User Coordinate 삭제
+\item Set\-Timer size 32개로 변경
+\item dtp10 switch led on/off 변경
+\item settings -\/$>$ parameters -\/$>$ hex data 수정 시 hex keypad 나오도록 변경
+\item core\-Con settings cparam unit 제거
+\item defined 변경 일반 변수를 입력하던 것을 문자 혹은 문자 변수를 입력하도록 수정
+\item cloader swupgrade 삭제
+\item program tab Move -\/$>$ Move\-J Move\-L로 분리
+\item data tab trans에 있는 라벨이 robot config 라벨 설정에 따라 바뀌도록 변경
+\item settings -\/$>$ robot type 배치 변경
+\item accel명령 사용 시 첫 번째 parameter만 설정하면 acc/dec 동시 설정, 두 번째 까지 설정 시 첫 번째는 acc 두 번째는 dec로 각각 설정 되도록 변경
+\item user level에서는 script가 보이지 않도록 변경
+\item ethercat monitor page 삭제
+\item screen saver 변경
+\item ui style 변경
+\item settings -\/$>$ robot type -\/$>$ motion -\/$>$ Max R.\-Speed(max world rotation speed) 적용되지 않으므로 삭제
+\item file name 변경 -\/ Info\-\_\-\-List.\-html -\/$>$ info\-\_\-list.\-html, Error\-\_\-\-List.\-html -\/$>$ error\-\_\-list.\-html
+\item settings -\/$>$ robot type -\/$>$ etc2-\/$>$ Dynamic Acc Chnage 삭제
+\item settings -\/$>$ robot type -\/$>$ cofactor view 설정 하지 않아도 되는 축은 비활성 되도록 수정
+\item teach mode의 world motion speed limit 기준을 255에서 250으로 변경.
+\end{DoxyEnumerate}
+
+\paragraph*{에러 수정}
+
+
+\begin{DoxyEnumerate}
+\item checkmode 실행 관련 버그 수정
+\item tpclear 동작되지 않는 버그 수정
+\item home bound 설정이 되지 않던 현상 수정
+\item checkmode exit 되지 않던 버그 수정
+\item checkmode에서 error 발생 시 빠져나오지 않던 버그 수정
+\item splitstr 명령에 array 입력 시 죽는 현상 수정
+\item decompose 함수에 array \mbox{[}1\mbox{]} 이상으로 리턴 시 죽는 현상 수정
+\item prefetch signal config 설정이 되지 않던 버그 수정
+\item track axis와 virtual axis 함께 사용 시, axis count가 virtual axis count보다 많을 때 user limit error 수정.
+\item robot type unit 표시 버그 수정
+\item .Local 선언 시 개수 29개 싸지 선언될 수 있도록 수정
+\item Robot\-Motion step 실행시 서브루틴 마지막 스텝 건너띄는 문제 수정
+\item T\-C\-P socket을 hold,pause,interrupt로 빠져나올 때 close 되지 않던 문제 수정
+\item model file 마지막에 enter가 없을 때 dc가 설정되지 않던 문제 수정
+\item 조작 후 robot type 들어가면 설정 변경되어있는 버그 수정
+\item trans joint data 및 trans joint label을 설정한 상태에서, track option을 설정했을 때 watch view 및 data tab에 track 값이 나오지 않는 것 수정
+\item Protocol
+\begin{DoxyItemize}
+\item core\-Protocol
+\begin{DoxyItemize}
+\item core\-Protocol save 시 죽는현상 수정
+\end{DoxyItemize}
+\item modbus
+\begin{DoxyItemize}
+\item modbus protocol etc op, status 버그 수정
+\item modbus size 초과 시 문제 되는 것 수정
+\item Setdo 버그 수정
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item defined error 수정 유효하지 않은 변수가 유효한 것으로 확인 되는 것 수정
+\item core\-V\-C\-N 접속시 core\-Con 꺼지는 현상 수정
+\item 배열변수 teach 되지 않는 문제 수정
+\item program tab modpos 배열 변수 갱신되지 않던 문제 수정
+\item 설정된 device가 없을때 죽는 현상 수정할
+\item tunint chart 갱신 중 axis 선택 변경 시 멈추는 현상 수정
+\item program tab move button 동작 안되는 것 수정
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 5.\-1.\-0.\-0107}
+
+\paragraph*{기능 추가 및 변경}
+
+
+\begin{DoxyEnumerate}
+\item Run page에 속도 변경 버튼 추가
+\item Settings menu에 core\-Conf 실행 버튼 추가
+\item Modbus T\-C\-P Protocol에 추가 것
+\begin{DoxyItemize}
+\item P\-L\-C 전용 address
+\item error reset 기능
+\item internal sig setting Opration
+\item position moving Opration
+\item digital output setting Opration
+\item E\-T\-C Opration
+\end{DoxyItemize}
+\item ftsensor 관련 기능 추가
+\begin{DoxyItemize}
+\item monitor
+\item setting U\-I
+\end{DoxyItemize}
+\item 2aixs delta robot kinematics 추가
+\item servo error code description 추가 및 확인 기능
+\item crbapi 관련 기능 추가
+\begin{DoxyItemize}
+\item control mode api
+\item target position setting api
+\item custom pdo interface
+\end{DoxyItemize}
+\item rt speed change config setting ui 추가
+\item collision function setting ui 추가
+\item custom kinematic parallel link 추가
+\item 협업로봇 기능 및 U\-I 추가
+\item wrist offset robot kinematics 추가
+\item Bezier curve rt speed change 추가
+\item low speed collision detect 기능 및 setting U\-I 추가
+\item custom pdo interface 추가
+\item modbus jog move, 주소 변경 101 -\/$>$ 201
+\item screen saver 기능 수정
+\begin{DoxyItemize}
+\item 업체 로그 삽입 기능
+\end{DoxyItemize}
+\item Ether\-C\-A\-T following error 기능 비활성화
+\end{DoxyEnumerate}
+
+\paragraph*{에러 수정}
+
+
+\begin{DoxyEnumerate}
+\item 기본 Smooth profile algorithm 모션 버그 수정
+\item dmc+dtp7d key bug 수정
+\item checkmode 수정
+\begin{DoxyItemize}
+\item form\-Edit에서 program 명칭 바뀌는 현상
+\item checkmode 중 repeat 전환 시 run program에 checkmode program loading 되는 현상
+\item message box가 중첩으로 loading 되는 현상 수정
+\item reset 명령에서 sempost 증가되는 문제 수정
+\item reset 명령 시 semclear 되도록 수정
+\item pause 명령 시 flag 설정하여 checkmode에서 post 할 수 있도록 수정
+\item checkmode 종료 시 rerun flag 초기화
+\item checkmode 에서 exit가 아닌 Repeat로 checkmode exit 시 버그 해결
+\item checkmode에서 enable/disable 반복 시 checkmode를 빠져나오지만 checkmode 상태는 가지고 있는 버그 해결
+\item checkmode에서 exit 되지 않던 현상 수정
+\item enable disable 시 죽는 현상 수정
+\item thread 생성 후 종료되지 않던 현상 수정
+\item checkmode 후에 repeat로 빠져나올 시 key 동작이 되지 않던 현상 수정
+\end{DoxyItemize}
+\item local variable error 수정
+\item T\-C\-P\-S\-Stop, close 시 유효하지 않는 socket은 무시하도록 수정
+\item checkmode 수정, Move\-X 동작되지 않던 현상 수정
+\item continue 수정
+\begin{DoxyItemize}
+\item continue 전에 hold control bit flag가 on 되어있을 시 continue 되지 않는 경우가 있음, control bit flag 초기화 삽입
+\end{DoxyItemize}
+\item outsignal 수정
+\begin{DoxyItemize}
+\item ui에서 setdo 시 lock을 하지 않고 직접 do를 수정하는 문제가 있어 수정
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 5.\-0.\-2.\-0813}
+
+
+\begin{DoxyEnumerate}
+\item checkmode 에서 exit가 아닌 Repeat로 checkmode exit 시 checkmode 상태가 남아있던 버그 수정
+\item checkmode에서 enable/disable 반복 시 checkmode에서 빠져나오지 못하고 U\-I가 꺼지던 버그 수정(crash의 원인)
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 5.\-0.\-1.\-0813}
+
+
+\begin{DoxyEnumerate}
+\item checkmode 동작에 의해 run program이 motor power on 없이 실행되던 현상 수정
+\item base track inching 수정 중, base inching track inching 동작 시 동작하지 않는 현상 수정
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 5.\-0.\-0722}
+
+\paragraph*{기능 추가 및 변경}
+
+
+\begin{DoxyEnumerate}
+\item E\-P\-S 기능 지원 종료, 확장된 external repeat mode를 사용할 것.
+\item Program 및 Data page에 있는 Move 기능을 Move\-J, Move\-L로 분류
+\item modpos 좌표 수정 기능 개선
+\begin{DoxyItemize}
+\item Move\-L Trans(0), Move\-L Joint(0), Move\-L \#p1, Move\-L t1
+\item Move\-J Joint(0), Move\-J Trans(0), Move\-J \#p1, Move\-J t1
+\item Move\-C Trans(0), Trans(0), Move\-C Joint(0), Joint(0), Move\-C Trans(0), t2, Move\-C t1, Trans(0), Move\-C t1, t2, Move\-C \#p1, \#p2, ...
+\end{DoxyItemize}
+\item 설정 파일 및 text 파일, P\-N\-G 파일을 열어볼수 있는 기능 추가
+\begin{DoxyItemize}
+\item Settings -\/$>$ File Browzer
+\end{DoxyItemize}
+\item core\-Sim A\-P\-I등 상위에서 축별 home search할수 있는 기능
+\item C\-U\-I\-A\-P\-I 축별 home search 기능 추가
+\item core\-Sim A\-P\-I에 external home search 기능 추가
+\item dec states(Ether\-C\-A\-T 통신 정보)를 확인할수 있는 기능
+\begin{DoxyItemize}
+\item Settings-\/$>$Ether\-C\-A\-T-\/$>$Diagnositc-\/$>$Dec\-Stats 에 위치함
+\end{DoxyItemize}
+\item core\-Sim A\-P\-I에서 main task, sub task의 step count 정보를 확인할수 있는 프로토콜 추가
+\item system backup 및 upgrade시 cloader 프로그램도 함께 처리
+\item 마지막 backup 혹은 upgrade 시간 로그에 기록
+\item Trans\-Map 명령 및 설정 U\-I 추가(옵션사양)
+\begin{DoxyItemize}
+\item Data tab -\/$>$ Base tab -\/$>$ Map tab에서 설정.
+\item 2\-D/3\-D/하중 등 보정데이터를 적용하여 data를 계산한다.
+\item /mnt/mtd5/transmap folder가 추가 되었다.
+\end{DoxyItemize}
+\item tool/base를 Jog page에서 설정할 수 있도록 추가
+\item zeroing page에서 userlimit을 무시하여 jogging가능하게 하는 기능 추가
+\item Tool page에 align을 보정하여 계산하는 align tab 추가
+\item track option을 적용하여 base 설정시 base에 track 정보도 포함되어 base를 설정하는 기능 추가
+\item Jog page -\/$>$ Utility menu -\/$>$ Align button 시 Align 동작 되도록 기능 추가.
+\item Run page에서 프로그램 페이지 up/down 기능 추가
+\item 드라이버 배터리 알람 기능 추가, ecatalarm.\-conf file에 기능 작성하여 사용
+\item 협동로봇 U\-I 개선
+\begin{DoxyItemize}
+\item L\-T\-P 구동가운데 program 수정을 할수 있도록 구성
+\item L\-T\-P 과정에서 load 가 추가될 경우에 대한 인터페이스 제작
+\item Collision Detect 상황에서 프로그램 정지할지 다시 구동할지 선택가능한 팝업 생성
+\end{DoxyItemize}
+\item S\-C\-A\-L\-L명령어 추가, string call instruction string 값에 해당하는 program을 호출한다.
+\item tool/base에 id index 추가, 0$\sim$255 까지 index 사용 가능
+\item Dynamic Acc Change 기능 추가
+\begin{DoxyItemize}
+\item 옵션기능으로 기구의 위치에 따른 Torque 값을 계산하여 가감속을 제어합니다.
+\end{DoxyItemize}
+\item 5차 Motion Profile 추가
+\begin{DoxyItemize}
+\item Trapezoide와 Bezier Cubic Spline을 이용하여 5차 모션 프로파일 생성
+\item Jerk 값은 시간으로 입력되며, 최대 가속도를 기준으로 했을 때 지로 적용됨
+\end{DoxyItemize}
+\item 옵션기능으로 Real Time change 기능을 적용시 속도 변경발생 시 즉시 속도가 변경되도록 옵션 추가
+\item Frame Loss Tolerance 기능 추가
+\item Dry Run 구동시 모든 축이 0위치에서 시작되도록 변경
+\item io graph 변경, 32접점에서 512 접점 까지 지원되도록 변경
+\item Motion 명령어 입력시 자동으로 생성되는 변수명 정리
+\begin{DoxyItemize}
+\item Joint \#p로 시작, Trans t로 시작하도록 변경됨
+\end{DoxyItemize}
+\item Teach Mode에서 System I\-O Hold Signal에 관계없이 구동되도록 변경
+\item run page에서 프로그램 및 tab font 사이즈 변경
+\item ;?만 있을 때는 Edit 시에도 주석으로 처리되도록 변경
+\item 사용중인 프로그램 편집이 발생시, 프로그램 reset을 하게 변경.
+\item system io ui font 및 배치 변경
+\item world acctime, 기존 Axis Acctime을 사용하다가 World acctime 사용으로 변경.
+\item world zone영역을 planning 단계에서 check 하도록 기능 변경
+\item 64bit pdo 통신이 가능하도록 변경
+\end{DoxyEnumerate}
+
+\paragraph*{에러 수정}
+
+
+\begin{DoxyEnumerate}
+\item settings checksum error 수정, setting 후 save 시 checksum error 현상 수정
+\item progressbar bug 수정, progressbar 표시 이벤트 문제로 동작 중 중간에 이벤트 처리 명령 삽입
+\item robot type 수정, axis\-Count 변경 시 devices 설정 변경이 필요하므로 안내 메시지 추가
+\item rcmd getstring 수정, getstring 시 array에 대응되지 않아 수정
+\item Program Page Move 수정, Move\-L 및 Move\-J 동작 시 Joint나 Trans로 직접 입력한 데이터는 move되지 않던 현상 수정
+\item 캡쳐 동작 수정, usb, sdcard가 없을 경우 캡쳐가 되지 않던 문제 수정
+\item run tab 버튼 수정, run tab에 step over 및 back step 추가 시 아이콘 동작 및 화살표 문제 수정
+\item key delay time 수정, remote program으로 key 입력 시 연속적으로 입력되던 것을 1sec delay 먹은 이후에 연속적으로 입력 되도록 수정
+\item 원격접속시 허용시\-T\-P Key이벤트를　비활성화　함，\-R\-E\-M\-O\-T\-E\-\_\-\-C\-O\-N\-\_\-\-S\-H\-A\-R\-E\-D\-\_\-\-O\-N옵션　설정시　\-T\-P+원격　\-Key조작　가능
+\item U\-S\-B/\-S\-D\-Card로 Program/data import/export시 crash 현상 수정
+\item base0, tool0이 설정되었을때 Display이상 현상 수정
+\item file -\/$>$ new 수정, 기존 있는 프로그램을 new 했을 때 step number만 나오고 내용은 안나오던 현상 수정
+\item dio font 수정, dio font 짤리는 문제가 있어 size 수정
+\item simulator code 수정, 초기 app 실행 시 coregl이 없을 경우 무한 connecting 동작이 되는 현상 수정,디버깅 메시지 출력 및 정상 적인 동작이 되도록 수정.
+\item rcmd 수정, program 저장시 무한 running 상태 되는 현상 수정
+\item core\-Sim 에서 Edit 시 crash 되는 현상 수정
+\item Trans 변수 복사 시 7축 및 주행축 값 복사되지 않는 문제 수정
+\item check mode step display error 수정
+\item 프로그램 생성 후 .P\-A\-R\-A\-M num1 step 생성시 num1 변수가 사라지는 현상 수정
+\item track option 사용시 program tab에있는 trans move 기능이 되지 않던 문제 수정
+\item local variable error 수정, radian degree 변환 오류 수정.
+\item System io reset 기능 수정, 프로그램 동작 중 reset 시 오동작이 발생하여 프로그램 동작 중에는 reset이 먹지 않도록 수정
+\item checkmod 수정\-: checkmode에서 pause 명령 이후에 check forward 동작이 되지 않던 문제 수정
+\item T\-C\-P\-S\-Accept 수정, T\-C\-P\-S\-Accept 중 인터럽트나 hold 같은 명령으로 빠져나올 때 socket resource 누수 문제 수정
+\item sub task 실행 시 죽는 현상 수정, task id check하는 부분 수정, 포인터 null 체크하는 부분 추가, task start 상태 받아오는 api 수정
+\item checkmode 모션 정지 후 재개시 스텝 이동되는 문제 해결
+\item teach mode에서 move\-To\-Position 시 script speed로 적용되던 문제 수정
+\item 동일 위치에 Move 동작 시 딜레이 발생하던 현상 수정.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 4.\-1.\-1017}
+
+
+\begin{DoxyEnumerate}
+\item check mode 시퀀스 수정
+\item motor power와 관계없이 check mode 유지
+\item Set P\-C 기능 수정 \-: Enable Switch release상태에서 가능하도록 수정
+\item device 선택을　combobox -\/$>$ dialog로　변경
+\item Local 변수보기　페이지에서　프로그램　선택을　combobox -\/$>$ dialog로　변경
+\item 기본　기구학 설정을　\-Serial6, ur6, scara, delta, cartesian, custom으로　변경
+\item remote lock 기능 변경
+\item Ether\-C\-A\-T master alc kernel version cnrk
+\item shared remote control 추가
+\item program status 표기 방법 변경
+\item robot setting sysio, syskey, axis 선택 및 표시 방법 변경
+\item log number 터치 시 해당 정보 다이얼로그로 표시
+\item system io 표시 방법 변경
+\item F/\-T Sensor Device 추가
+\item D\-I/\-O2 추가
+\item modbus protocol 추가
+\item R\-T Speed Change option 추가
+\item Unit 표시 추가
+\item remote screen 4300 추가
+\item custom profile option 추가
+\item collaborative ui 추가
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 4.\-0.\-821}
+
+
+\begin{DoxyEnumerate}
+\item V\-A\-\_\-\-M\-A\-C\-C\-T\-I\-M\-E 추가, 만약 설정이 되지 않을 경우 V\-A\-\_\-\-A\-C\-C\-T\-I\-M\-E의 값이 적용된다.
+\item check mode 수정.
+\item s-\/curve 수정
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 4.\-0.\-610}
+
+
+\begin{DoxyEnumerate}
+\item system io 병렬 동작 추가
+\item Move\-P 추가
+\item Modbus Protocol 추가
+\item 485통신 Master 추가
+\item 한글 주석 및 키보드 추가
+\item Motor 튜닝 기능 추가
+\item I\-O Key jog 추가
+\item D\-T\-P7\-H, D\-T\-P10용 I\-Con U\-I System 추가 및 수정
+\item dynamic acc/dec 추가
+\item screensaver 수정
+\item user Lavel 수정
+\item update 기능 수정
+\item veriabl/program import, export 수정
+\item local variable view 추가.
+\item ext\-Repeat(remote)기능 추가.
+\item Safey Zone, Line 영역으로 Motion 전 check 하는 기능.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-0510}
+
+
+\begin{DoxyEnumerate}
+\item 부가축 조깅 문제 해결
+\item data tab에서 trans teach시 부가축 값 들어가지 않던 문제 해결
+\item jog tab에서 base coordnate 부가축 값 표시 문제 해
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-410}
+
+
+\begin{DoxyEnumerate}
+\item track option 버그 수정, Here, Decompose, Toushtrans 명칭 변경
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-308}
+
+
+\begin{DoxyEnumerate}
+\item 프로그램 에디터에서 한글 주석을 달 수 있는 기능 추가
+\item User Level 기능 활성, User Level을 설정하지 않았을 경우 초기 Settings -\/$>$ User Level 버튼 누름 후 number dialog popup 시 ok를 누르면 접속된다.
+\item memory 기록 버그 수정
+\item variable import 기능 추가.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-0222}
+
+
+\begin{DoxyEnumerate}
+\item trans 변수 문제 해결
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-0219}
+
+
+\begin{DoxyEnumerate}
+\item settings tab, monitor 기능과 tuning 기능 merge
+\item data tab, variable import 추가 되었으며 data 및 program tab에서 export 됨, format \-: .vdf(variable data file)
+\item config error 시 safe mode에 접속되도록 변경, safe mode는 dryrun mode
+\item jog tab에 home move 기능 추가
+\item variable string value save 문제 해결
+\item 사용자 등급 추가
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-0131}
+
+
+\begin{DoxyEnumerate}
+\item 모든 Release Branch를 master로 merge
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-6.\-0117}
+
+
+\begin{DoxyEnumerate}
+\item 모든 저장 code에 sync 추가
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-5.\-1219}
+
+
+\begin{DoxyEnumerate}
+\item print dequeue api가 개선되었으므로 dequeue print backtrace 정보 확인할 수 있는 code 제거.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-5.\-1207}
+
+
+\begin{DoxyEnumerate}
+\item memory debugging test code 삽입, M\-E\-M\-L\-O\-G\-\_\-\-F\-L\-A\-G = 1 설정 시 1분마다 memory 상태 logging.
+\item print dequeue bug (get\-T\-P\-Write bug)수정.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-1203}
+
+
+\begin{DoxyEnumerate}
+\item memory cheching 추가 10분 마다 process memory 기록, corecon.\-conf에 작성 ex) M\-E\-M\-L\-O\-G\-\_\-\-F\-L\-A\-G = 1 설정 시 1분 마다 memory 상태 기록.
+\item servo motor off wait time option 추가, robot config에 작성 ex) M\-O\-T\-O\-R\-\_\-\-O\-F\-F\-\_\-\-W\-A\-I\-T\-\_\-\-T\-I\-M\-E = 0.\-1 설정 시 0.\-1초 후 off
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-1116}
+
+
+\begin{DoxyEnumerate}
+\item memory checking 추가 1day P\-M12\-:00에 기록
+\item memory 95\% 초과 시 log 기록
+\item get\-Stream\-Out\-Data\-Ptr\-: device로 출력할 data pointer 취득
+\item get\-Stream\-In\-Data\-Ptr\-: device로부터 입력 받은 data pointer 취득
+\item slave type 추가\-: C\-N\-R\-\_\-\-S\-L\-A\-V\-E\-\_\-\-T\-Y\-P\-E\-\_\-\-S\-T\-R\-E\-A\-M
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-1106}
+
+1.\-dequeue print backtrace 정보 확인할 수 있는 code 삽입
+
+\subsection*{-\/ 3.\-3.\-1105}
+
+
+\begin{DoxyEnumerate}
+\item gain tuning command position, current position 취득 추가.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-1102}
+
+
+\begin{DoxyEnumerate}
+\item get\-P\-D\-O\-R\-\_\-\-Target\-Position\-: 지령 위치 값 취득, axis ppr
+\item get\-P\-D\-O\-T\-\_\-\-Actual\-Position\-: 현재 위치 값 취득, axis ppr
+\item following error\-: cmd pos -\/ cur pos
+\item cmd delta\-: cmd pos -\/ prev cmd pos
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-1024}
+
+
+\begin{DoxyEnumerate}
+\item plugin 실패 원인 메시지 출력
+\item variable zero data checksum confirm 메시지 출력.
+\item physical ram memory info 5\% 이하로 남았을 때 logging
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-919}
+
+
+\begin{DoxyEnumerate}
+\item Tuning 시 safety io가 앞에 설치 되었을 때 number가 밀리는 현상 수정.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-911}
+
+
+\begin{DoxyEnumerate}
+\item dryrun 중에는 중복실행이 가능하고 리얼타임 모드에서는 중복실행 불가.
+\item remote제어시 커서 enable, mouse\-Move Event 추가
+\item motion 중 타켓포인트 수정 명령 추가 $>$$>$ Prefetch\-Sig \mbox{[}O\-N/\-O\-F\-F\mbox{]} Chg\-Dest \mbox{[}var\mbox{]}
+\item E\-R\-R\-O\-R C\-O\-D\-E \-: -\/14 발생 시 이전 모션의 정보도 log에 추
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-3.\-820}
+
+
+\begin{DoxyEnumerate}
+\item corecon 중복실행 방지 기능 추가.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-2.\-816}
+
+
+\begin{DoxyEnumerate}
+\item 프로그램 execute 시 task status가 1로 바꼈다가 2로 바뀌는 현상 수정
+\item program start 시 status 시작 준비가 되지 않을 경우 max 10sec 동안 동작 조건이 되지 않아 동작되지 않을 경우 error 발
+\item load\-Cur\-Program 추가, 기능\-: set\-Cur\-Program은 사용 시 task status가 hold 상태이지만 load\-Run\-Program은 thread만 생성하고 task status는 no use 이다.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-1.\-809}
+
+
+\begin{DoxyEnumerate}
+\item Ether\-C\-A\-T Master Link Error 옵션 'corecon.\-conf' file에 추가 -\/ info로만 출력, error로 출력, 조건부 출력
+\begin{DoxyItemize}
+\item M\-A\-S\-T\-E\-R\-\_\-\-L\-I\-N\-K\-\_\-\-E\-R\-R\-O\-R\-\_\-\-S\-T\-O\-P, F\-A\-L\-S\-E 시 log와 message만 출력, T\-R\-U\-E 시 error 처리
+\item M\-A\-S\-T\-E\-R\-\_\-\-L\-I\-N\-K\-\_\-\-E\-R\-R\-O\-R\-\_\-\-D\-E\-L\-A\-Y, 단위 sec, default 0.\-2sec
+\end{DoxyItemize}
+\item cuiapi execute error 시 log 출력되도록 추가.
+\item Driver Error number 0x0 문제 수정
+\item Data file .bak, .2 등 Recover 전에 Conform 메시지 출력
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 3.\-0.\-621}
+
+
+\begin{DoxyEnumerate}
+\item set\-Enable\-Dedicated\-Signal -\/$>$ set\-Dedicated\-Signal 로 명칭 변경.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-518}
+
+
+\begin{DoxyEnumerate}
+\item set\-D\-P\-T\-Buzzer\-On2, on, off interval time를 각각 설정할 수 있다. 단위는 10msec
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-515}
+
+
+\begin{DoxyEnumerate}
+\item Joint, String 변수 길이를 19자로 설정하여 저장 시 저장 알고리즘에 문제가 발생했던 현상 수
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-514}
+
+
+\begin{DoxyEnumerate}
+\item set\-Hold\-Run 삭제 -\/ 기능이 동작되도록 구현되어있지 않으며 hold\-Program과 기능이 겹치므로 삭제.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-511}
+
+
+\begin{DoxyEnumerate}
+\item set\-D\-T\-P\-Buzzer\-Off, set\-D\-T\-P\-Buzzer\-On 명칭 수정.
+\item R\-C-\/3.\-0 version
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-424}
+
+
+\begin{DoxyEnumerate}
+\item reset\-All\-Error, axis error 발생 시 axis reset 하는 부분 다시 추가.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-423}
+
+
+\begin{DoxyEnumerate}
+\item Command pos. has suddenly changed error 발생 시 error 정보 추가, error 발생 시 info가 우선적으로 출력되고 error 발생.
+\begin{DoxyItemize}
+\item Max R\-P\-M 정보
+\item Cur R\-P\-M 정보
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-419}
+
+
+\begin{DoxyEnumerate}
+\item \hyperlink{classCUIApp_a248c0a953c6af72b5419d7b001b5dd39}{C\-U\-I\-App\-::set\-Cur\-Program()} 사용 시 설정한 macro Program이 자동으로 loading 되던 것을 수정,
+\begin{DoxyItemize}
+\item Auto\-Loading\-Flag를 추가하여 자동 loading on/off 되도록 변경. 기본은 자동 loading
+\end{DoxyItemize}
+\item 자동 loading할 프로그램을 따로 설정할 수 있도록 \hyperlink{classCUIApp_a400be7d1d827f7a7db158f84a50b65ff}{C\-U\-I\-App\-::save\-Run\-Program()} 추가.
+\item corecon.\-conf에 \char`\"{}\-T\-A\-S\-K\-\_\-\-A\-U\-T\-O\-\_\-\-L\-O\-A\-D\-I\-N\-G\char`\"{} option 추가로 자동 loading 기능을 enable, diable할 수 있도록 추가.
+\begin{DoxyItemize}
+\item 용도 \-: 디버깅, task별로 loading할 프로그램이 설정 된 상태에서 자동 loading할지 하지 않을지를 결정할 수 \par
+ 있다, 기존 방식대로 자동 loading을 하지 않기 위해서는 ini file에 있는 내용을 삭제해야하지만 자동 로딩\par
+ enable/disable이 있으면 삭제하지 않아도 된다.
+\end{DoxyItemize}
+\item C\-U\-I\-App\-::reset\-Al\-Status 동작 시 servo off, on 되던 현상 수정.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-413}
+
+
+\begin{DoxyEnumerate}
+\item Command pos. has suddenly changed error 발생 시 error 정보 기록.
+\begin{DoxyItemize}
+\item Motion 정보
+\item Interpolation param
+\item joint old postion
+\item joint new position
+\item encoder limit value
+\end{DoxyItemize}
+\item max 명령 encoder 값을 취득하는 \hyperlink{classCUIApp_a2d46b9b2b22bb7246d3792cf4bad2f44}{C\-U\-I\-App\-::get\-Max\-Command\-Enc} A\-P\-I 추가
+\item Error Reset 시 D\-O\-U\-T Off/\-On 현상 개선.
+\item S\-D\-O Error 발생 시 통신속도 지연되던 현상 개선.
+\item S\-D\-O Error 발생 시 메일박스가 Full이 되었을 때 Clear 되지 않던 현상 개선.
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-330}
+
+
+\begin{DoxyEnumerate}
+\item O\-S Timer값을 return하는 명령어 추가\par
+ usec 단위로 return하기 때문에, 하나의 숫자로 읽을 수 없어, 세단위로 나누어 읽어야 한다.\par
+ 즉, day -\/ sec -\/ usec 으로 나누어 읽어야 하며, 사용법은\par
+
+
+usec = Sys\-Timer( 1, 1 ) \-: 1번 타이머의 usec 부분\par
+ sec = Sys\-Timer( 1, 2 ) \-: 2번 타이머의 sec 부분\par
+ day = Sys\-Timer(1, 3) \-: 3번 타이머의 day 부분\par
+
+
+지나간 시간을 재고 싶으면,\par
+ Set\-Sys\-Timer 1 로 하면 1번 timer가 내부에 latch되고,\par
+ Sys\-Timer(1)로 읽으면, 차이 값이 return된다.\par
+
+
+ex)\par
+ Set\-Sys\-Timer 1\par
+ Wait\-Time 0.\-1\par
+ usec = Sys\-Timer(1, 1)\par
+ T\-P\-Write 2, \char`\"{}elapsed = \%d us\char`\"{}, usec\par
+
+
+set\-Timer와 같이 1$\sim$9 까지 사용 가능하다.
+\item 초기 loading 시 현재 version을 log file에 기록
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-315}
+
+
+\begin{DoxyEnumerate}
+\item 사용하지 않는 함수 삭제 get\-Recv\-Data\-Sync\-Flag(); get\-Send\-Data\-Sync\-Flag(); get\-Recv\-Data\-Error\-Count(); get\-Send\-Data\-Error\-Count();
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-312}
+
+
+\begin{DoxyEnumerate}
+\item 시뮬레이터에서 locking 시 T\-P를 제어할 수 있으며 corecon의 경우 T\-P 에서 제어권이 사라질 때 까지 U\-I를 조작할 수 없게된다.\par
+ 또한 T\-P에서 다른 기능을 조작할 수 없지만 Release하여 시뮬레이터 locking을 해제할 수 있다.\par
+ custom ui의 경우는 아래 추가한 A\-P\-I를 사용하여 corecon과 동일하게 구현할 수 있다. 
+\begin{DoxyItemize}
+\item \hyperlink{classCUIApp_af7ae494817cae7f75cc8c6ebe6734b06}{C\-U\-I\-App\-::get\-Sim\-Remote\-Locking\-State()} 추가
+\begin{DoxyItemize}
+\item 시뮬레이터가 제어권을 갖고 있는지 상태 확인
+\end{DoxyItemize}
+\item \hyperlink{classCUIApp_ad71f35d03ef250c61d8ce09ca8d7711d}{C\-U\-I\-App\-::unlock\-Sim\-Remote\-Control()} 추가
+\begin{DoxyItemize}
+\item 시뮬레이터의 제어권을 해제할 수 있는 명령어
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item R\-E\-M\-O\-T\-E\-\_\-\-S\-C\-R\-E\-E\-N 옵션 추가, corecon.\-conf에 R\-E\-M\-O\-T\-E\-\_\-\-S\-C\-R\-E\-E\-N = T\-R\-U\-E 사용 시 시뮬레이터 screen제어를 목적으로 사용하며 \par
+ 시뮬레이터에서 T\-P에 locking 하여도 corecon에는 release할 수 있는 dialog가 팝업되지 않는다.\par
+ R\-E\-M\-O\-T\-E\-\_\-\-S\-C\-R\-E\-E\-N = F\-A\-L\-S\-E 일 경우 remote dialog가 팝업된다. 
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-309}
+
+
+\begin{DoxyEnumerate}
+\item corecon ethercat 수정
+\begin{DoxyItemize}
+\item working count monitoring system 구현.
+\item 1000 cycle 동안 측정된 wc 수 logging
+\item Error 기준을 넘을 시 error 발생과 함께 몇 사이클 연속 wc가 발생했는지 logging
+\end{DoxyItemize}
+\item 시계 진단 \-: master, slave 들이 reference slave 시계와 얼마나 정확히 일치하고 있는 지 확인하는 것입니다. 
+\item Sequence timing 진단 \-: 전송된 데이터가 충분한 여유를 가지고, 각 slave에 전달되어 slave동작이 원활이 작동되는 것을 확인하는 것입니다.
+\begin{DoxyItemize}
+\item 나머지, frame의 lost count나, Realtime task의 주기의 변화정도등을 확인할 수 있고, 기타의 E\-S\-C의 register값을 확인할 수 있습니다.
+\item (단, 이더켓 마스터는 2018.\-03.\-09 이후의 버전이어야 합니다.) 
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-308}
+
+
+\begin{DoxyEnumerate}
+\item \hyperlink{classCUIApp_a6c61ac6cf4cf719bad5459bbefc37659}{C\-U\-I\-App\-::get\-Version()} 함수 수정
+\begin{DoxyItemize}
+\item master version 취득 수정.
+\end{DoxyItemize}
+\end{DoxyEnumerate}
+
+\subsection*{-\/ 2.\-5.\-306}
+
+
+\begin{DoxyEnumerate}
+\item \hyperlink{classCUIApp_a6c61ac6cf4cf719bad5459bbefc37659}{C\-U\-I\-App\-::get\-Version()} 함수 추가
+\begin{DoxyItemize}
+\item corecon, master, kernel version 정보 취득 -\/ master 취득에 bug 있어서 수정 예.
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat}{C\-U\-I\-Ecat} 관련 함수에 대한 설명 추가
+\item corecon에 master backup, upgrade 추가, sdcard backup, upgrade 추가
+\begin{DoxyItemize}
+\item 경로 \-: corecon -\/$>$ settings -\/$>$ S\-W Upgrade
+\item usb와 sdcard가 동시에 삽입 되었을 때에는 usb만 인식하도록 동작.
+\end{DoxyItemize}
+\item R\-T\-O\-S 정주기성 check용 A\-P\-I
+\begin{DoxyItemize}
+\item \hyperlink{classCUIEcat_a49fba779055b9959e804b3d6587f9799}{C\-U\-I\-Ecat\-::get\-End\-Event\-Error\-Count()}
+\begin{DoxyItemize}
+\item app 과 master의 cycle time err 발생 시 count up
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_ab62988589c529181b1b9716910d6e66a}{C\-U\-I\-Ecat\-::get\-Rt\-Cycletime\-Avg()}
+\begin{DoxyItemize}
+\item Master의 정주기성 평균 cycle time
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_aee10d1bfa0042f7f7eed3fb799353643}{C\-U\-I\-Ecat\-::get\-Rt\-Cycletime\-Min()}
+\begin{DoxyItemize}
+\item Master의 정주기성 최소 cycle time
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_af6d43ab5430d66093cec76234055baa7}{C\-U\-I\-Ecat\-::get\-Rt\-Cycletime\-Max()}
+\begin{DoxyItemize}
+\item Master의 정주기성 최대 cycle time
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_adeb5b823fd182c274bcac03a9cfae560}{C\-U\-I\-Ecat\-::get\-Rt\-Task\-Runtime\-Avg()}
+\begin{DoxyItemize}
+\item Master의 수행시간 평균 cycle time 중 master에서 사용하는 시간
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_a563eabb48053cfa9ec88213b96914179}{C\-U\-I\-Ecat\-::get\-Rt\-Rask\-Runtime\-Min()}
+\begin{DoxyItemize}
+\item Master의 수행시간 최소 cycle time 중 master에서 사용하는 시간
+\end{DoxyItemize}
+\item \hyperlink{classCUIEcat_a49de2bbe30a82bd57c5c3ce86234fece}{C\-U\-I\-Ecat\-::get\-Rt\-Task\-Runtime\-Max()}
+\begin{DoxyItemize}
+\item Master의 수행시간 최대 cycle time 중 master에서 사용하는 시간
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item Ether\-C\-A\-T Master Sync 확인
+\begin{DoxyItemize}
+\item \hyperlink{classCUIEcat_aa3925bea5f3005eb3148258af76bbb56}{C\-U\-I\-Ecat\-::get\-D\-C\-Time\-Diag\-Table()}
+\begin{DoxyItemize}
+\item master와 slave 간의 D\-C sync 시간
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item file 비교 tools
+\begin{DoxyItemize}
+\item linux cmp, diff
+\begin{DoxyItemize}
+\item cmp dmcvar.\-dat dmcvar.\-dat.\-2를 사용 시 파일이 같으면 message가 출력되지 않고 파일이 다르면
+\item dmcvar.\-dat dmcvar.\-dat2 differ\-: char 1, line 1
+\item 위와 같은 message가 출력되는 char 1, line 1은 첫 행에 char 1 부터 data가 다르다는 표시이다.
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item 초기단계 O\-P 상태 check -\/ slave config check
+\begin{DoxyItemize}
+\item slave num, slave O\-P state
+\item corecon 시작시 master와 slave 초기화 단계에서 slave 수 또는 slave 상태가 O\-P상태로 변경되지 않을 때
+\item -\/1511 slave config error를 발생시킴
+\end{DoxyItemize}
+\item open error logging, dual file 저장(data mirroring 기능)
+\begin{DoxyItemize}
+\item 변수 저장 시 dmcvar.\-dat, dmcvar.\-dat.\-2에 함께 변수를 저장
+\item zeroing data 저장 시 dmcoff.\-dat, dmcoff.\-dat.\-2에 함께 data 저장
+\item 초기 open할 때 2개의 file을 전부 checksum 하여 정상적으로 checksum 되는 data를 사용.
+\item 정상적으로 checksum이 되지 않을 때에는 error 발생.
+\end{DoxyItemize}
+\item core\-Dev에 master 추가. 
+\end{DoxyEnumerate}

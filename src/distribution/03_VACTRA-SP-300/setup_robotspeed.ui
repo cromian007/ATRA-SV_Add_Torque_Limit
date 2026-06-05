@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>setup_robotspeed</class>
+ <widget class="QWidget" name="setup_robotspeed">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>787</width>
+    <height>387</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="Line" name="line_3">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>205</y>
+     <width>577</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="updown_high">
+   <property name="geometry">
+    <rect>
+     <x>473</x>
+     <y>233</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_maintitle">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>30</y>
+     <width>129</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED SETUP</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>330</y>
+     <width>577</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="home_high">
+   <property name="geometry">
+    <rect>
+     <x>473</x>
+     <y>297</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="nonwafer_mid">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>110</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>113</y>
+     <width>180</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>None Wafer Speed</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line_2">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>267</y>
+     <width>577</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_reset">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>231</y>
+     <width>126</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Reset</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="onwafer_mid">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>171</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="onwafer_low">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>171</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="home_mid">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>297</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="onwafer_high">
+   <property name="geometry">
+    <rect>
+     <x>473</x>
+     <y>171</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="updown_low">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>233</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>298</y>
+     <width>180</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Home Speed</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line_4">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>142</y>
+     <width>577</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="home_low">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>297</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="nonwafer_high">
+   <property name="geometry">
+    <rect>
+     <x>473</x>
+     <y>110</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="nonwafer_low">
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>110</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_save">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>168</y>
+     <width>126</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Save</string>
+   </property>
+  </widget>
+  <widget class="Line" name="line_5">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>80</y>
+     <width>577</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>237</y>
+     <width>180</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Up/Down Speed</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="updown_mid">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>233</y>
+     <width>149</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>176</y>
+     <width>180</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>On Wafer Speed</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

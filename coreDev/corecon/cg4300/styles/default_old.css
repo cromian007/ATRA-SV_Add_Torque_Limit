@@ -1,0 +1,187 @@
+* {
+    background-color: white;
+}
+#stackedWidget{
+    border: none;
+}
+
+/* default button style */
+CxButton {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 114, 197);
+    border-style: none;
+    font: bold 20px;
+    padding: 0px;
+}
+
+CxButton:pressed {
+    background-color: rgb(0, 192, 192);
+}
+
+CxButton[selected="true"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 57, 123);
+}
+
+CxButton::checked{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 57, 123);
+}
+
+CxButton::disabled{
+    color: rgb(255, 255, 255);
+    background-color: rgb(200, 200, 200);
+}
+
+/* OK style */
+CxButton[buttonStyle="1"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(92, 184, 92);
+}
+
+/* Cancel style */
+CxButton[buttonStyle="2"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(217, 83, 79);
+}
+
+/* Image button style : transparent borderd*/
+CxButton[buttonStyle="3"]{
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 0px;
+    border-color: rgb(192, 192, 192);
+    font: 8px;
+    padding: 0px;
+}
+
+/* Image button style : transparent noborder*/
+CxButton[buttonStyle="4"]{
+    color: rgb(0, 0, 0);
+    background-color: transparent;
+    border-color: transparent;
+    font: 20px;
+    padding: 0px;
+}
+
+CxMenu {
+    font: bold 20px;
+    width: 160px;
+    color:white;
+    top: 10px;
+    bottom: 10px;
+    left: 20px;
+    background-color:qlineargradient(x1:0, y1:0, x2:0, y2:1, stop: 0 #cccccc, stop: 1 #333333);
+}
+
+
+CxMenu::item {
+    padding: 10px 20px 10px 20px;
+    border: 1px solid transparent; /* reserve space for selection border */
+    width: 160px;
+}
+
+CxMenu::item:pressed {
+    background-color:qlineargradient(x1:0, y1:1, x2:0, y2:1, stop: 0 #cccccc, stop: 1 #ffffff);
+}
+
+
+QScrollBar:vertical {
+         border-color: #eeeeee;
+         border-width: 3px;
+         border-style: solid;
+
+         width: 34px;
+         margin: 24px 0px 24px 0px;
+}
+
+QScrollBar:horizontal {
+         border-color: #eeeeee;
+         border-width: 3px;
+         border-style: solid;
+
+         height: 34px;
+         margin: 0px 24px 0px 24px;
+}
+
+QScrollBar::handle:vertical {
+     min-height: 34px;
+     background: #dddddd;
+}
+
+QScrollBar::handle:horizontal {
+     min-width: 34px;
+     background: #dddddd;
+}
+
+QScrollBar::add-line:vertical {
+ border: 2px grey;
+ background: #eeeeee;
+ height: 24px;
+ subcontrol-position: bottom;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::add-line:horizontal {
+ border: 2px grey;
+ background: #eeeeee;
+ width: 24px;
+ subcontrol-position: right;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:vertical {
+ border: 2px grey;
+ background: #eeeeee;
+ height: 24px;
+ subcontrol-position: top;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:horizontal {
+ border: 2px grey;
+ background: #eeeeee;
+ width: 24px;
+ subcontrol-position: left;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:vertical {
+ image: url(:/icon/up_arrow.png);
+ width: 32px;
+ height: 32px;
+ background: #eeeeee;
+}
+
+QScrollBar::down-arrow:vertical {
+ image: url(:/icon/down_arrow.png);
+ width: 32px;
+ height: 32px;
+ background: #eeeeee;
+}
+
+QScrollBar::right-arrow:horizontal {
+ image: url(:/icon/right_arrow.png);
+ width: 32px;
+ height: 32px;
+ background: #eeeeee;
+}
+
+QScrollBar::left-arrow:horizontal {
+ image: url(:/icon/left_arrow.png);
+ width: 32px;
+ height: 32px;
+ background: #eeeeee;
+}
+
+/* tab style */
+QTabBar::tab {
+    height: 40px;
+}
+
+QPushButton:pressed {
+    background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 0,
+                                      stop: 0 #dadbde, stop: 1 #f6f7fa);
+}

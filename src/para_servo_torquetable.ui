@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>para_servo_torquetable</class>
+ <widget class="QWidget" name="para_servo_torquetable">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>787</width>
+    <height>387</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QFrame" name="frame_axislabel">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>50</y>
+     <width>76</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_2">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>50</y>
+     <width>179</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_axislabel_percent_2">
+   <property name="geometry">
+    <rect>
+     <x>537</x>
+     <y>50</y>
+     <width>38</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_btn_2">
+   <property name="geometry">
+    <rect>
+     <x>576</x>
+     <y>50</y>
+     <width>51</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_3">
+   <property name="geometry">
+    <rect>
+     <x>652</x>
+     <y>12</y>
+     <width>115</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PushButton</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_previous">
+   <property name="geometry">
+    <rect>
+     <x>652</x>
+     <y>262</y>
+     <width>51</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>&lt;&lt;</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_next">
+   <property name="geometry">
+    <rect>
+     <x>716</x>
+     <y>262</y>
+     <width>51</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>&gt;&gt;</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_6">
+   <property name="geometry">
+    <rect>
+     <x>652</x>
+     <y>137</y>
+     <width>115</width>
+     <height>112</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PushButton</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_speed">
+   <property name="geometry">
+    <rect>
+     <x>76</x>
+     <y>12</y>
+     <width>179</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED : 10%</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_speed_2">
+   <property name="geometry">
+    <rect>
+     <x>358</x>
+     <y>12</y>
+     <width>179</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED : 20%</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_1">
+   <property name="geometry">
+    <rect>
+     <x>76</x>
+     <y>50</y>
+     <width>179</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_btn_1">
+   <property name="geometry">
+    <rect>
+     <x>294</x>
+     <y>50</y>
+     <width>51</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_axislabel_percent_1">
+   <property name="geometry">
+    <rect>
+     <x>256</x>
+     <y>50</y>
+     <width>38</width>
+     <height>325</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

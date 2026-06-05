@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>comm_host_tcpip</class>
+ <widget class="QWidget" name="comm_host_tcpip">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>350</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLineEdit" name="lineEdit_ip_2">
+   <property name="geometry">
+    <rect>
+     <x>286</x>
+     <y>30</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_ip_3">
+   <property name="geometry">
+    <rect>
+     <x>388</x>
+     <y>30</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboBox">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>210</y>
+     <width>400</width>
+     <height>43</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_watchdog">
+   <property name="geometry">
+    <rect>
+     <x>26</x>
+     <y>290</y>
+     <width>154</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>WATCHDOG :</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_ip">
+   <property name="geometry">
+    <rect>
+     <x>26</x>
+     <y>30</y>
+     <width>140</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TCP IP :</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_port">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>150</y>
+     <width>400</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_ip_4">
+   <property name="geometry">
+    <rect>
+     <x>490</x>
+     <y>30</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_type">
+   <property name="geometry">
+    <rect>
+     <x>26</x>
+     <y>220</y>
+     <width>154</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>COMM TYPE :</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_ip">
+   <property name="geometry">
+    <rect>
+     <x>183</x>
+     <y>30</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_port">
+   <property name="geometry">
+    <rect>
+     <x>26</x>
+     <y>155</y>
+     <width>154</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PORT NO :</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_watchdog">
+   <property name="geometry">
+    <rect>
+     <x>180</x>
+     <y>280</y>
+     <width>400</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_save">
+   <property name="geometry">
+    <rect>
+     <x>620</x>
+     <y>30</y>
+     <width>150</width>
+     <height>290</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SAVE</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_mask_2">
+   <property name="geometry">
+    <rect>
+     <x>286</x>
+     <y>90</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_mask_3">
+   <property name="geometry">
+    <rect>
+     <x>388</x>
+     <y>90</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_mask">
+   <property name="geometry">
+    <rect>
+     <x>183</x>
+     <y>90</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_mask_4">
+   <property name="geometry">
+    <rect>
+     <x>490</x>
+     <y>90</y>
+     <width>83</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_ip_2">
+   <property name="geometry">
+    <rect>
+     <x>26</x>
+     <y>90</y>
+     <width>140</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SUBNET MASK :</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

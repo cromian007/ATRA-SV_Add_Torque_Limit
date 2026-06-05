@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form_main</class>
+ <widget class="QWidget" name="Form_main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QFrame" name="frame_main_jointstatus_title">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>230</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_main_jointstatus_title">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>230</width>
+      <height>37</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string>POSITION STATUS</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_main_iostatus_title">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>0</y>
+     <width>563</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_main_iostatus_title">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>563</width>
+      <height>37</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Box</enum>
+    </property>
+    <property name="text">
+     <string>  I/O STATUS</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_main_status_title">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>325</y>
+     <width>540</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_main_status_title">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>1</y>
+      <width>217</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>  STATUS</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_ioInput">
+   <property name="geometry">
+    <rect>
+     <x>204</x>
+     <y>537</y>
+     <width>243</width>
+     <height>237</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QScrollBar" name="scroll_in">
+    <property name="geometry">
+     <rect>
+      <x>204</x>
+      <y>0</y>
+      <width>38</width>
+      <height>237</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Vertical</enum>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_ioOutput">
+   <property name="geometry">
+    <rect>
+     <x>448</x>
+     <y>537</y>
+     <width>243</width>
+     <height>237</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QScrollBar" name="scroll_out">
+    <property name="geometry">
+     <rect>
+      <x>204</x>
+      <y>0</y>
+      <width>38</width>
+      <height>237</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Vertical</enum>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_main_iostatus_title_2">
+   <property name="geometry">
+    <rect>
+     <x>204</x>
+     <y>512</y>
+     <width>243</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="text">
+    <string>INPUT</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_main_iostatus_title_3">
+   <property name="geometry">
+    <rect>
+     <x>448</x>
+     <y>512</y>
+     <width>243</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="text">
+    <string>OUTPUT</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_main_iostatus_in">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>37</y>
+     <width>563</width>
+     <height>287</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Plain</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_main_overrideSpeed">
+   <property name="geometry">
+    <rect>
+     <x>665</x>
+     <y>362</y>
+     <width>128</width>
+     <height>137</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QPushButton" name="btn_mainspeed">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>87</y>
+      <width>102</width>
+      <height>37</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lab_speed">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>128</width>
+      <height>87</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Ubuntu Mono</family>
+      <pointsize>16</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>0 %</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_main_mainspeed_title">
+   <property name="geometry">
+    <rect>
+     <x>665</x>
+     <y>325</y>
+     <width>128</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_main_status_title_2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>128</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>SPEED</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>37</y>
+     <width>230</width>
+     <height>287</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QListWidget" name="listWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>362</y>
+     <width>540</width>
+     <height>138</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_main_overrideSpeed_2">
+   <property name="geometry">
+    <rect>
+     <x>540</x>
+     <y>362</y>
+     <width>128</width>
+     <height>137</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_masterArm">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>128</width>
+      <height>87</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Ubuntu Mono</family>
+      <pointsize>16</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_armshift">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>87</y>
+      <width>102</width>
+      <height>37</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>SHIFT</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_main_masterarm_title">
+   <property name="geometry">
+    <rect>
+     <x>540</x>
+     <y>325</y>
+     <width>128</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Box</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_main_status_title_3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>128</width>
+      <height>36</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Master Arm</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <zorder>frame_main_jointstatus_title</zorder>
+  <zorder>frame_main_status_title</zorder>
+  <zorder>frame_ioInput</zorder>
+  <zorder>frame_ioOutput</zorder>
+  <zorder>label_main_iostatus_title_2</zorder>
+  <zorder>label_main_iostatus_title_3</zorder>
+  <zorder>frame_main_overrideSpeed</zorder>
+  <zorder>frame_main_iostatus_title</zorder>
+  <zorder>frame_main_iostatus_in</zorder>
+  <zorder>frame_main_mainspeed_title</zorder>
+  <zorder>frame</zorder>
+  <zorder>listWidget</zorder>
+  <zorder>frame_main_overrideSpeed_2</zorder>
+  <zorder>frame_main_masterarm_title</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

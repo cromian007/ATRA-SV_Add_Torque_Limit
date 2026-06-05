@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>setup_sysio_manager</class>
+ <widget class="QWidget" name="setup_sysio_manager">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>381</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>12</y>
+     <width>768</width>
+     <height>300</height>
+    </rect>
+   </property>
+   <property name="selectionBehavior">
+    <enum>QAbstractItemView::SelectRows</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_save">
+   <property name="geometry">
+    <rect>
+     <x>627</x>
+     <y>325</y>
+     <width>153</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Setting Save</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_init">
+   <property name="geometry">
+    <rect>
+     <x>294</x>
+     <y>325</y>
+     <width>153</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Initializtion</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_edit">
+   <property name="geometry">
+    <rect>
+     <x>460</x>
+     <y>325</y>
+     <width>153</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>EDIT</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

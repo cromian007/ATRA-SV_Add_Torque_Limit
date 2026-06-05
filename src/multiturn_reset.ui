@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>multiturn_reset</class>
+ <widget class="QWidget" name="multiturn_reset">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>393</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QFrame" name="frame_btn">
+   <property name="geometry">
+    <rect>
+     <x>38</x>
+     <y>37</y>
+     <width>537</width>
+     <height>318</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_all_reset">
+   <property name="geometry">
+    <rect>
+     <x>614</x>
+     <y>37</y>
+     <width>153</width>
+     <height>318</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>All Reset</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_name">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>500</y>
+     <width>51</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_resol">
+   <property name="geometry">
+    <rect>
+     <x>89</x>
+     <y>500</y>
+     <width>192</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

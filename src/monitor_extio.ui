@@ -1,0 +1,1137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Monitor_extio</class>
+ <widget class="QWidget" name="Monitor_extio">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>794</width>
+    <height>401</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QTabWidget" name="tabWidget">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>12</y>
+     <width>769</width>
+     <height>376</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="monitor_extio_INPUT">
+    <attribute name="title">
+     <string>INPUT</string>
+    </attribute>
+    <widget class="QLabel" name="label_monitor_extio_ext6">
+     <property name="geometry">
+      <rect>
+       <x>259</x>
+       <y>100</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 6</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext6_lamp">
+     <property name="geometry">
+      <rect>
+       <x>204</x>
+       <y>100</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext13">
+     <property name="geometry">
+      <rect>
+       <x>64</x>
+       <y>250</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 13</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext9_lamp">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>175</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext9">
+     <property name="geometry">
+      <rect>
+       <x>64</x>
+       <y>175</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 9</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext2_lamp">
+     <property name="geometry">
+      <rect>
+       <x>206</x>
+       <y>26</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext5">
+     <property name="geometry">
+      <rect>
+       <x>64</x>
+       <y>100</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 5</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext10">
+     <property name="geometry">
+      <rect>
+       <x>259</x>
+       <y>175</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 10</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext1_lamp">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>26</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext10_lamp">
+     <property name="geometry">
+      <rect>
+       <x>204</x>
+       <y>175</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext14_lamp">
+     <property name="geometry">
+      <rect>
+       <x>204</x>
+       <y>250</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext2">
+     <property name="geometry">
+      <rect>
+       <x>261</x>
+       <y>26</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 2</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext13_lamp">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>250</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext1">
+     <property name="geometry">
+      <rect>
+       <x>65</x>
+       <y>26</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 1</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext14">
+     <property name="geometry">
+      <rect>
+       <x>259</x>
+       <y>250</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 14</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext5_lamp">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>100</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext15">
+     <property name="geometry">
+      <rect>
+       <x>456</x>
+       <y>250</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 15</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext12_lamp">
+     <property name="geometry">
+      <rect>
+       <x>597</x>
+       <y>175</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext12">
+     <property name="geometry">
+      <rect>
+       <x>652</x>
+       <y>175</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 12</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext7">
+     <property name="geometry">
+      <rect>
+       <x>456</x>
+       <y>100</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 7</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext4_lamp">
+     <property name="geometry">
+      <rect>
+       <x>599</x>
+       <y>26</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext16">
+     <property name="geometry">
+      <rect>
+       <x>652</x>
+       <y>250</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 16</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext4">
+     <property name="geometry">
+      <rect>
+       <x>654</x>
+       <y>26</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 4</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext11_lamp">
+     <property name="geometry">
+      <rect>
+       <x>401</x>
+       <y>175</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext8">
+     <property name="geometry">
+      <rect>
+       <x>652</x>
+       <y>100</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 8</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext8_lamp">
+     <property name="geometry">
+      <rect>
+       <x>597</x>
+       <y>100</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext11">
+     <property name="geometry">
+      <rect>
+       <x>456</x>
+       <y>175</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 11</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext7_lamp">
+     <property name="geometry">
+      <rect>
+       <x>401</x>
+       <y>100</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext3_lamp">
+     <property name="geometry">
+      <rect>
+       <x>403</x>
+       <y>26</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext16_lamp">
+     <property name="geometry">
+      <rect>
+       <x>597</x>
+       <y>250</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext15_lamp">
+     <property name="geometry">
+      <rect>
+       <x>401</x>
+       <y>250</y>
+       <width>47</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="resource.qrc">:/icon/resource/unable.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_ext3">
+     <property name="geometry">
+      <rect>
+       <x>458</x>
+       <y>26</y>
+       <width>129</width>
+       <height>36</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>IN EXT 3</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="monitor_extio_OUTPUT">
+    <attribute name="title">
+     <string>OUTPUT</string>
+    </attribute>
+    <widget class="QLabel" name="label_monitor_extio_out_ext1">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>13</y>
+       <width>117</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 1</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext1">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>37</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext2">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>13</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 2</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext2">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>37</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext5">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>88</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 5</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext5">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>112</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext11">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>187</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext11">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>163</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 11</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext7">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>112</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext7">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>88</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 7</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext16">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>238</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 16</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext16">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>262</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext4">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>37</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext4">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>13</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 4</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext12">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>187</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext12">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>163</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 12</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext8">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>112</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext8">
+     <property name="geometry">
+      <rect>
+       <x>590</x>
+       <y>88</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 8</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext9">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>163</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 9</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext9">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>187</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext13">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>238</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 13</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext13">
+     <property name="geometry">
+      <rect>
+       <x>52</x>
+       <y>262</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext14">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>238</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 14</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext14">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>262</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext10">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>187</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext10">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>163</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 10</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext6">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>88</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 6</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext6">
+     <property name="geometry">
+      <rect>
+       <x>231</x>
+       <y>112</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext15">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>262</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext15">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>238</y>
+       <width>126</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 15</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_monitor_extio_out_ext3">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>13</y>
+       <width>115</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>OUT EXT 3</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton_monitor_extio_ext3">
+     <property name="geometry">
+      <rect>
+       <x>410</x>
+       <y>37</y>
+       <width>108</width>
+       <height>50</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>OFF</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="resource.qrc"/>
+ </resources>
+ <connections/>
+</ui>

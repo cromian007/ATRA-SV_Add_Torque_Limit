@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>job_teach_jointcoordi</class>
+ <widget class="QWidget" name="job_teach_jointcoordi">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>798</width>
+    <height>387</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_high">
+   <property name="geometry">
+    <rect>
+     <x>665</x>
+     <y>312</y>
+     <width>102</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_mid">
+   <property name="geometry">
+    <rect>
+     <x>550</x>
+     <y>312</y>
+     <width>102</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_low">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>312</y>
+     <width>102</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_errorReset">
+   <property name="geometry">
+    <rect>
+     <x>153</x>
+     <y>462</y>
+     <width>102</width>
+     <height>75</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>error reset</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_axislab_joint">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>12</y>
+     <width>20</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_joint">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>12</y>
+     <width>120</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>268</x>
+     <y>575</y>
+     <width>126</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Inch</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>275</y>
+     <width>179</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lab_unit_joint">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>12</y>
+     <width>40</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>183</y>
+     <width>142</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>COORDI</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>614</x>
+     <y>183</y>
+     <width>142</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HINT</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lin_inchjoint">
+   <property name="geometry">
+    <rect>
+     <x>537</x>
+     <y>20</y>
+     <width>102</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_inching_linear">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>704</x>
+     <y>70</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Edit</string>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_coordinate">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>220</y>
+     <width>167</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>coordi</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_jointcoordi_inch_jog_mode">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>20</y>
+     <width>89</width>
+     <height>87</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ON</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_inching_edit_angle">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>704</x>
+     <y>20</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Edit</string>
+   </property>
+   <property name="autoDefault">
+    <bool>false</bool>
+   </property>
+   <property name="default">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lin_inchtrans">
+   <property name="geometry">
+    <rect>
+     <x>537</x>
+     <y>70</y>
+     <width>102</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="focusPolicy">
+    <enum>Qt::NoFocus</enum>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_job_jointcoordi_inchjog_mm_2">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>70</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>mm</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_job_jointcoordi_inchjog_mm">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>20</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>deg</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>435</x>
+     <y>120</y>
+     <width>192</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MASTER ARM :</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_hint">
+   <property name="geometry">
+    <rect>
+     <x>614</x>
+     <y>220</y>
+     <width>166</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>PushButton</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_masterarm">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>120</y>
+     <width>128</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOWER</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lcd_trans">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>10</y>
+     <width>120</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_axislab_trans">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>10</y>
+     <width>20</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_lab_unit_trans">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>10</y>
+     <width>40</width>
+     <height>362</height>
+    </rect>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::NoFrame</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+  <zorder>pushButton_job_jointcoordi_high</zorder>
+  <zorder>pushButton_job_jointcoordi_mid</zorder>
+  <zorder>pushButton_job_jointcoordi_low</zorder>
+  <zorder>pushButton_job_jointcoordi_errorReset</zorder>
+  <zorder>frame_lcd_joint</zorder>
+  <zorder>frame_axislab_joint</zorder>
+  <zorder>pushButton</zorder>
+  <zorder>label_2</zorder>
+  <zorder>frame_lab_unit_joint</zorder>
+  <zorder>label</zorder>
+  <zorder>label_3</zorder>
+  <zorder>lin_inchjoint</zorder>
+  <zorder>btn_inching_linear</zorder>
+  <zorder>pushButton_job_jointcoordi_coordinate</zorder>
+  <zorder>pushButton_job_jointcoordi_inch_jog_mode</zorder>
+  <zorder>btn_inching_edit_angle</zorder>
+  <zorder>lin_inchtrans</zorder>
+  <zorder>label_job_jointcoordi_inchjog_mm_2</zorder>
+  <zorder>label_job_jointcoordi_inchjog_mm</zorder>
+  <zorder>label_4</zorder>
+  <zorder>btn_hint</zorder>
+  <zorder>label_masterarm</zorder>
+  <zorder>frame_lcd_trans</zorder>
+  <zorder>frame_axislab_trans</zorder>
+  <zorder>frame_lab_unit_trans</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

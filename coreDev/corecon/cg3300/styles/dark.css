@@ -1,0 +1,198 @@
+* {
+    background-color: rgb(16,76,92);
+    color : white;
+    border-style: none;
+}
+
+QPushButton {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 155, 197);
+    border-style: solid;
+    border-color: rgb(192, 192, 192); 
+    border-width: 2px;
+    border-radius: 10px;
+    font: bold 20px;
+    padding: 0px;
+}
+
+
+/* default button style */
+CxButton {
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 114, 197);
+    border-style: solid;
+    border-color: rgb(0, 192, 192); 
+    border-width: 2px;
+    border-radius: 10px;
+    font: bold 20px;
+    padding: 0px;
+}
+
+CxButton:pressed {
+    background-color: rgb(0, 192, 192);
+}
+
+CxButton[selected="true"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 57, 123);
+}
+
+CxButton::checked{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 57, 123);
+}
+
+/*
+CxButton[selected!="true"][buttonStyle="0"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 114, 197);
+    border-style: none;
+    font: bold 20px;
+    padding: 0px;
+}
+*/
+
+/* OK style */
+CxButton[buttonStyle="1"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(92, 184, 92);
+}
+
+/* Cancel style */
+CxButton[buttonStyle="2"]{
+    color: rgb(255, 255, 255);
+    background-color: rgb(217, 83, 79);
+}
+
+/* Image button style : transparent */
+CxButton[buttonStyle="3"]{
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    border-style: solid;
+    border-width: 1px;
+    border-color: white;
+    font: 8px;
+    padding: 0px;
+}
+
+CxMenu {
+    font: bold 20px;
+    width: 160px;
+    color:white;
+    top: 10px;
+    bottom: 10px;
+    left: 20px;
+    background-color:qlineargradient(x1:0, y1:0, x2:0, y2:1, stop: 0 #cccccc, stop: 1 #333333);
+}
+
+
+CxMenu::item {
+    padding: 10px 20px 10px 20px;
+    border: 1px solid transparent; /* reserve space for selection border */
+}
+QScrollBar:vertical {
+         border-color: #eeeeee;
+         border-width: 3px;
+         border-style: solid;
+
+         width: 34px;
+         margin: 24px 0px 24px 0px;
+}
+
+QScrollBar::handle:vertical {
+     min-height: 34px;
+     background: #dddddd;
+}
+
+QScrollBar::add-line:vertical {
+ border: 2px grey;
+ background: #eeeeee;
+ height: 24px;
+ subcontrol-position: bottom;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::sub-line:vertical {
+ border: 2px grey;
+ background: #eeeeee;
+ height: 24px;
+ subcontrol-position: top;
+ subcontrol-origin: margin;
+}
+
+QScrollBar::up-arrow:vertical {
+ image: url(:/icon/up_arrow.png);
+ width: 24px;
+ height: 24px;
+ background: #eeeeee;
+}
+
+QScrollBar::down-arrow:vertical {
+ image: url(:/icon/down_arrow.png);
+ width: 24px;
+ height: 24px;
+ background: #eeeeee;
+}
+
+/* tab style 
+QTabBar::tab {
+    background-color: rgb(102, 140, 150);
+    border-color: white;
+}
+*/
+
+QTabWidget::tab-bar {
+    left: 5px; /* move to the right by 5px */
+}
+    
+/* Style the tab using the tab sub-control. Note that
+   it reads QTabBar _not_ QTabWidget */
+QTabBar::tab {
+   background: rgb(0, 132, 154);
+   border: 2px solid rgb(102, 140, 150);
+   border-bottom-color: rgb(0, 132, 154); /* same as the pane color */
+   border-top-left-radius: 10px;
+   border-top-right-radius: 10px;
+   min-width: 8ex;
+   padding: 5px;
+}
+
+QTabBar::tab:selected, QTabBar::tab:hover {
+    background: rgb(102, 140, 150);
+}
+QTabBar::tab:selected {
+  border-color: #9B9B9B;
+  border-bottom-color: rgb(0, 132, 154); /* same as pane color */
+}
+QTabBar::tab:!selected {
+   margin-top: 2px; /* make non-selected tabs look smaller */
+}
+
+/* table style*/
+QHeaderView {
+    color: black;
+}
+
+QTableView, QTableWidget {
+    background: rgb(128, 83, 150);
+    background-color: rgb(128, 83, 150);
+    alternate-background-color: rgb(0, 83, 104);
+}
+
+QTableView::pane{
+    background-color: rgb(128, 83, 150);
+}
+
+QTableView::header {
+    color: black;
+}
+QTableView::item {
+    background: rgb(0, 83, 104);
+}
+QTableView::item:alternate {
+    background: rgb(0, 157, 175);
+}
+
+QTextEdit {
+    background-color: rgb(0, 157, 175);
+}

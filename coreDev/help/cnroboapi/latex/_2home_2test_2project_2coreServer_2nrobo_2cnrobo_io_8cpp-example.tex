@@ -1,0 +1,10 @@
+\hypertarget{_2home_2test_2project_2coreServer_2nrobo_2cnrobo_io_8cpp-example}{\section{/home/test/project/core\-Server/nrobo/cnrobo\-\_\-io.\-cpp}
+}
+Q\-Vector$<$\-C\-N\-R\-\_\-\-S\-L\-A\-V\-E\-\_\-\-T\-Y\-P\-E$>$ v\-Slv\-Type; get\-Slave\-Type(v\-Slv\-Type); //통신 연결 후 최초 1회만 취득 int n\-Slave = 0; get\-Slave\-Count(n\-Slave); //통신 연결 후 최초 1회만 취득
+
+bool slaves\-\_\-op\-\_\-ok = true; int al\-\_\-status\mbox{[}64\mbox{]}; int link\-\_\-status\mbox{[}64\mbox{]}; int ret = get\-Slave\-Status(al\-\_\-status, link\-\_\-status, n\-Slave); if(ret == 0) \{ for(int i = 0; i $<$ n\-Slave; i++) \{ if(v\-Slv\-Type\mbox{[}i\mbox{]} == C\-N\-R\-\_\-\-S\-L\-A\-V\-E\-\_\-\-D\-R\-I\-V\-E\-R) \{ if(al\-\_\-status\mbox{[}i\mbox{]} != 8 $\vert$$\vert$ link\-\_\-status\mbox{[}i\mbox{]} != 1) \{ slaves\-\_\-op\-\_\-ok = false; \} \} \} \}
+
+
+\begin{DoxyCodeInclude}
+\end{DoxyCodeInclude}
+ 

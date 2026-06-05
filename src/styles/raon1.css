@@ -1,0 +1,800 @@
+*
+{
+    background-color: rgb(217, 217, 217);
+    color: white;
+}
+
+/* default button style */
+QPushButton{
+    color : white;
+    background-color: rgb(128, 128, 128);
+    border-style: solid;
+    outline:none;
+    font : bold 15px;
+}
+
+QPushButton::checked{
+    background-color: rgb(255, 163, 26);
+    color : black;
+}
+
+QPushButton::pressed{
+    background-color: rgb(255, 163, 26);
+    color : black;
+}
+
+QPushButton::disabled{
+    background-color: rgb(128, 128, 128);
+    color: rgb(150, 150, 150);
+}
+
+
+QScrollBar::vertical{
+    width : 40px;
+    color : black;
+    margin : 30px 0px 30px 0px;
+}
+
+QScrollBar::add-line:vertical {
+     height: 30px;
+     subcontrol-position: bottom;
+     subcontrol-origin: margin;
+ }
+
+ QScrollBar::sub-line:vertical {
+     height: 30px;
+     subcontrol-position: top;
+     subcontrol-origin: margin;
+ }
+
+
+QScrollBar::horizontal{
+    height : 40px;
+    color : black;
+    margin : 0px 30px 0px 30px
+}
+
+QScrollBar::add-line:horizontal {
+     width: 30px;
+     subcontrol-position: right;
+     subcontrol-origin: margin;
+ }
+
+QScrollBar::sub-line:horizontal {
+     width: 30px;
+     subcontrol-position: left;
+     subcontrol-origin: margin;
+ }
+
+QTabBar::tab{
+    background-color:  rgb(128, 128, 128);
+    font: bold 13px;
+
+    width: 83px;
+    height: 30px;
+
+    border-style: solid;
+    border-top: 2px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-color: black;
+    color : white;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+QTabBar::tab:selected{
+    background-color: rgb(255, 163, 26);
+    color : black;
+}
+
+QTabBar::scroller{
+    width: 40px;
+}
+
+QTabWidget::pane{
+    border: 2px solid black;
+}
+
+
+QCheckBox::indicator {
+    width: 30px;
+    height: 30px;
+}
+
+QLineEdit{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    color : black;
+}
+
+QFrame{
+    font : 15px;
+}
+
+QLCDNumber{
+    color : rgb(0, 43, 128);
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+}
+
+QListWidget{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+    font: 18px;
+}
+
+QPlainTextEdit{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+    font: 18px;
+}
+
+QMessageBox{
+	font: 23px;
+}
+
+QMessageBox QPushButton{
+	font: bold 20px;
+        padding:15px;
+}
+
+.QTableWidget{
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    background-color: rgb(128, 128, 128);
+    font : 18px;
+}
+
+.QComboBox{
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    background-color: rgb(128, 128, 128);
+    font : 18px;
+    color : white;
+}
+
+.QTableWidget::header{
+    color : white;
+}
+
+.QTableView{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+    font : 14px;
+}
+
+.QTableView::header{
+    color : white;
+}
+
+QTextEdit{
+    color : black;
+}
+
+QTextBrowser#textBrowser_pwInfor,
+QTextBrowser#textBrowser_status
+{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+    font: 18px;
+}
+
+QHeaderView::section
+{
+    border-color: black;
+    border-style: solid;
+
+    background-color: rgb(0, 43, 128);
+}
+
+QLabel{
+    color : black;
+    background-color: transparent;
+    font: 18px;
+}
+
+ClickableLabel{
+    color : white;
+    background-color: transparent;
+}
+
+ClickableLineEdit{
+        border-color : rgb(0, 0, 128);
+}
+
+ClickableLCDNumber{
+        border-color : rgb(0, 0, 128);
+}
+
+
+/* MainWindow @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+/* top, side, bottom color */
+/*----------------------------------------------------*/
+
+#frame_mainwin_top,
+#frame_mainwin_bottom,
+#frame_mainwin_right,
+#frame_mainwin_MainMenu
+{
+    background-color: rgb(0, 43, 128);
+    border: 1px solid white;
+}
+
+#frame_mainwin_top .QLabel,
+#frame_mainwin_right .QLabel
+{
+    color : white;
+}
+
+#frame_main_overrideSpeed{
+    border: 1px solid white;
+}
+
+#lab_speed
+{
+    font : bold 30px;
+}
+
+#menuFrame{
+    background-color: rgb(0, 43, 128);
+    border: 1px solid white;
+}
+
+#textEdit_run_monitor{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+}
+
+#progNoWidget{
+    border : 1px solid white;
+}
+
+#frame_mainwin_bottom .ViewFrame{
+    background-color: rgb(0, 43, 128);
+    border: 1px solid white;
+}
+
+#frame_mainwin_bottom .QLabel{
+    font : bold 10px;
+    color : orange;
+}
+
+#frame_mainwin_right .QLabel{
+    border-image:url(:/icon/resource/arrow_11.png);
+	font : bold 14px;
+    color : black;
+}
+
+/* -------------------------------------------------------*/
+
+#pushButton_mainwin_infom,
+#pushButton_mainwin_help,
+MainWindow QPushButton#btn_login
+{
+    background-color: rgb(0, 43, 128);
+    border: 1px solid white;
+}
+
+#pushButton_mainwin_infom::pressed,
+#pushButton_mainwin_help::pressed,
+MainWindow QPushButton#btn_login::pressed
+{
+    background-color: rgb(255, 163, 26);
+}
+
+/* Form_main @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_main QLabel
+{
+    font : bold 15px;
+    color : white;
+}
+
+Form_main
+QFrame#frame_main_jointstatus_title,
+QFrame#frame_main_iostatus_title,
+QFrame#frame_main_status_title,
+#frame_main_mainspeed_title,
+#frame_main_masterarm_title,
+#frame_main_waferstatus_title
+{
+    background-color: rgb(89, 89, 89);
+    border: 1px solid white;
+    /*border-image:url(:/image/resource/back_ground/metal_back_bronze_1.PNG);
+*/}
+
+Form_main
+QFrame#frame_main_jointstatus_title .QLabel,
+QFrame#frame_main_iostatus_title .QLabel,
+QFrame#frame_main_status_title .QLabel,
+#frame_main_mainspeed_title .QLabel,
+#frame_main_waferstatus_title .QLabel
+{
+    color : white;
+}
+
+
+/* Form_monitor %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+
+
+/* monitor_log_error ---------------------------------------------*/
+
+monitor_log_error QPushButton
+{
+    font : bold 23px;
+}
+
+/* monitor_log_system ---------------------------------------------*/
+
+monitor_log_system QPushButton
+{
+    font : bold 23px;
+}
+
+/* monitor_axis_torque ---------------------------------------------*/
+
+monitor_axis_torque QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 23px;
+}
+
+monitor_axis_torque QLabel
+{
+    font : bold 16px;
+}
+
+AxisMonitor QLineEdit{
+        color : rgb(0, 43, 128);
+	font : 23px;
+}
+
+AxisMonitor QLabel{
+	font : bold 16px;
+}
+
+/* monitor_axis_speed ---------------------------------------------*/
+
+monitor_axis_speed QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 23px;
+}
+
+monitor_axis_speed QLabel
+{
+    font : bold 16px;
+}
+
+
+/* Form_job %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+
+
+/* job_teach_jointcoordi ---------------------------------------------*/
+
+job_teach_jointcoordi QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 23px;
+}
+
+job_teach_jointcoordi QLabel
+{
+    font : bold 20px;
+}
+
+job_teach_jointcoordi QPushButton
+{
+    font : bold 14px;
+}
+
+/* job_test_station ---------------------------------------------*/
+
+job_test_station QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 20px;
+}
+
+job_test_station QLabel
+{
+    font : bold 14px;
+}
+
+job_test_station QPushButton
+{
+    font : bold 14px;
+}
+
+/* job_teach_program ---------------------------------------------*/
+
+job_teach_program QLabel
+{
+    font : bold 18px;
+}
+
+job_teach_program QPushButton
+{
+    font : bold 14px;
+}
+
+/* job_teach_data ---------------------------------------------*/
+
+
+/* job_test_motion ---------------------------------------------*/
+
+job_test_motion QLabel
+{
+    font : bold 18px;
+}
+
+job_test_motion QPushButton
+{
+    font : bold 18px;
+}
+
+/* job_test_ptop ---------------------------------------------*/
+
+job_test_ptop QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 17px;
+}
+
+job_test_ptop QLineEdit#lin_exec,
+job_test_ptop QLineEdit#lin_delay
+{
+    color : rgb(0, 43, 128);
+    font : 24px;
+}
+
+job_test_ptop QLineEdit#lin_cycle
+{
+    color : rgb(0, 43, 128);
+    font : 18px;
+}
+
+job_test_ptop QLabel
+{
+    font : bold 16px;
+}
+
+job_test_ptop QPushButton
+{
+    font : bold 14px;
+}
+
+/* goto_point ---------------------------------------------*/
+
+goto_point QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 20px;
+}
+
+
+/* job_test_run ---------------------------------------------*/
+
+job_test_run QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 15px;
+}
+
+job_test_run QLabel
+{
+    font : bold 15px;
+}
+
+job_test_run QPushButton
+{
+    font : bold 14px;
+}
+
+/* Form_parameter %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+/* para_robotpara ---------------------------------------------*/
+
+para_robotpara QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 14px;
+}
+
+para_robotpara QLabel
+{
+    font : bold 12px;
+}
+
+para_robotpara QPushButton
+{
+    font : bold 14px;
+}
+
+/* Form_setup %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+/* setup_device_client ---------------------------------------------*/
+
+setup_device_client QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : bold 23px;
+}
+
+setup_device_client QLabel
+{
+    font : bold 20px;
+}
+
+setup_device_client QPushButton
+{
+    font : bold 18px;
+}
+
+setup_device_client QCheckBox
+{
+    font : bold 15px;
+    color : black;
+}
+
+setup_device_client QTabBar::tab
+{
+    background-color:  rgb(128, 128, 128);
+    font: bold 13px;
+
+    width: 120px;
+    height: 30px;
+
+    border-style: solid;
+    border-top: 2px solid black;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-color: black;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+setup_device_client QTabBar::tab:selected
+{
+    background-color: rgb(255, 163, 26);
+    color : black;
+}
+
+setup_device_client QTabWidget::pane{
+    border: 2px solid black;
+}
+
+
+
+/* setup_device_time ---------------------------------------------*/
+
+setup_device_time QLabel
+{
+    font : bold 20px;
+}
+
+setup_device_time QPushButton
+{
+    font : bold 14px;
+}
+
+/* SetupIOManager ---------------------------------------------*/
+
+SetupIOManager QLabel
+{
+    font : bold 18px;
+}
+
+SetupIOManager QPushButton
+{
+    font : bold 14px;
+}
+
+
+/* multiturn_reset ---------------------------------------------*/
+
+multiturn_reset QLineEdit
+{
+    color : rgb(0, 43, 128);
+    font : 23px;
+}
+
+multiturn_reset QLabel
+{
+    font : bold 16px;
+}
+
+multiturn_reset QPushButton
+{
+    font : bold 14px;
+}
+
+/* setup_interlock ---------------------------------------------*/
+
+setup_interlock QLabel
+{
+    font : bold 18px;
+}
+
+setup_interlock QPushButton
+{
+    font : bold 18px;
+}
+
+/* setup_host -----------------------------------------------*/
+
+comm_host_tcpip QLineEdit{
+	font : 23px;
+}
+
+/* dialog %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+/* dlg_keyboard ---------------------------------------------*/
+
+dlg_keyboard QLabel
+{
+    font : bold 18px;
+}
+
+dlg_keyboard QPushButton
+{
+    font : bold 14px;
+}
+
+/* dlg_login ---------------------------------------------*/
+
+dlg_login QLabel
+{
+    font : bold 12px;
+}
+
+dlg_login QLabel#label_info
+{
+    font : bold 22px;
+}
+
+dlg_login QPushButton
+{
+    font : bold 15px;
+}
+
+/* dlg_number ---------------------------------------------*/
+
+dlg_number QLabel
+{
+    font : bold 18px;
+}
+
+dlg_number QPushButton
+{
+    font : bold 14px;
+}
+
+/* PasswordEdit ---------------------------------------------*/
+
+PasswordEdit QLabel
+{
+    font : bold 14px;
+}
+
+PasswordEdit QPushButton
+{
+    font : bold 15px;
+}
+
+/* dlg_program ---------------------------------------------*/
+
+dlg_program QLabel
+{
+    font : bold 16px;
+}
+
+dlg_program QPushButton
+{
+    font : bold 16px;
+}
+
+/* DlgInfomation ---------------------------------------------*/
+
+DlgInfomation QLabel
+{
+    font : bold 15px;
+}
+
+DlgInfomation QPushButton
+{
+    font : bold 16px;
+}
+
+/* dlg_messagebox ---------------------------------------------*/
+
+dlg_messagebox QLabel
+{
+    font : bold 20px;
+}
+
+dlg_messagebox QPushButton
+{
+    font : bold 20px;
+}
+
+/* dlg_motionSet ---------------------------------------------*/
+
+dlg_motionSet QRadioButton
+{
+    color : rgb(0, 0, 0);
+    font : bold 20px;
+}
+
+dlg_motionSet QRadioButton::indicator
+{
+    width : 13px;
+    height : 13px;
+}
+
+dlg_motionSet QGroupBox
+{
+    color : rgb(0, 0, 0);
+    font : bold 15px;
+}
+
+#btn_refresh{
+	font : bold 10px;
+}
+
+job_test_generalmotion QListWidget
+{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(128, 128, 128);
+    font: 12px;
+}
+
+
+/*2024_08_20_shha*/
+dlg_motionSet QLineEdit /*#lineEdit_WfrHandlingCnt*/
+{
+    font : bold 20px;
+}
+
+/*2024-12-03 psh*/
+AlignComboBox{
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    background-color: rgb(128, 128, 128);
+    font : 18px;
+    color : white;
+}
+
+AlignComboBox QAbstractItemView
+{
+    background: rgb(128, 128, 128);
+    color: white;
+}
+
+AlignComboBox QAbstractItemView::item
+{
+    height: 30px;
+    width: 1000px;
+}

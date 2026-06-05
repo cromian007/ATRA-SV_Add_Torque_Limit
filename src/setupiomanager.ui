@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SetupIOManager</class>
+ <widget class="QWidget" name="SetupIOManager">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>793</width>
+    <height>393</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>575</y>
+     <width>115</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Port No :</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>563</x>
+     <y>525</y>
+     <width>140</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Main Name</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lied_mainLabel">
+   <property name="geometry">
+    <rect>
+     <x>563</x>
+     <y>575</y>
+     <width>140</width>
+     <height>37</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>12</y>
+     <width>179</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>I/O List</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_input">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>525</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>IN</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_output">
+   <property name="geometry">
+    <rect>
+     <x>217</x>
+     <y>525</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>OUT</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_Bcon">
+   <property name="geometry">
+    <rect>
+     <x>486</x>
+     <y>525</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>B</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_Acon">
+   <property name="geometry">
+    <rect>
+     <x>409</x>
+     <y>525</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>A</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>525</y>
+     <width>115</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>IN /OUT :</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_6">
+   <property name="geometry">
+    <rect>
+     <x>294</x>
+     <y>525</y>
+     <width>115</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Contact :</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_add">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>330</y>
+     <width>384</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ADD / EDIT</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_delete">
+   <property name="geometry">
+    <rect>
+     <x>409</x>
+     <y>330</y>
+     <width>371</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>DELETE</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_edit_port">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>575</y>
+     <width>51</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>EDIT</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_edit_mainLabel">
+   <property name="geometry">
+    <rect>
+     <x>716</x>
+     <y>575</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>EDIT</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>50</y>
+     <width>768</width>
+     <height>268</height>
+    </rect>
+   </property>
+   <property name="selectionBehavior">
+    <enum>QAbstractItemView::SelectRows</enum>
+   </property>
+   <property name="gridStyle">
+    <enum>Qt::SolidLine</enum>
+   </property>
+   <attribute name="horizontalHeaderDefaultSectionSize">
+    <number>100</number>
+   </attribute>
+   <attribute name="verticalHeaderDefaultSectionSize">
+    <number>30</number>
+   </attribute>
+  </widget>
+  <widget class="QLineEdit" name="lied_label">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>625</y>
+     <width>89</width>
+     <height>37</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_edit_label">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>625</y>
+     <width>51</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>EDIT</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_7">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>625</y>
+     <width>115</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Name :</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_veiwTogl">
+   <property name="geometry">
+    <rect>
+     <x>716</x>
+     <y>525</y>
+     <width>64</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>OFF</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_robot">
+   <property name="geometry">
+    <rect>
+     <x>294</x>
+     <y>600</y>
+     <width>76</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ROBOT</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_system">
+   <property name="geometry">
+    <rect>
+     <x>384</x>
+     <y>600</y>
+     <width>76</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SYSTEM</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_ext">
+   <property name="geometry">
+    <rect>
+     <x>473</x>
+     <y>600</y>
+     <width>76</width>
+     <height>62</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>EXT</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lied_port">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>575</y>
+     <width>89</width>
+     <height>37</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_9">
+   <property name="geometry">
+    <rect>
+     <x>294</x>
+     <y>562</y>
+     <width>115</width>
+     <height>37</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Category :</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>dlg_arm_select</class>
+ <widget class="QDialog" name="dlg_arm_select">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>559</width>
+    <height>375</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QGroupBox" name="groupBox_master_arm_select">
+   <property name="geometry">
+    <rect>
+     <x>25</x>
+     <y>12</y>
+     <width>167</width>
+     <height>301</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color : black;</string>
+   </property>
+   <property name="title">
+    <string>Master Arm Select</string>
+   </property>
+   <property name="flat">
+    <bool>true</bool>
+   </property>
+   <widget class="QRadioButton" name="radioButton_lowarm">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>37</y>
+      <width>149</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">colot: black;</string>
+    </property>
+    <property name="text">
+     <string>LOWER ARM</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <property name="checked">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioButton_upperarm">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>87</y>
+      <width>149</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:black;</string>
+    </property>
+    <property name="text">
+     <string>UPPER ARM</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_hint_selclet">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>243</x>
+     <y>12</y>
+     <width>282</width>
+     <height>301</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color :black;</string>
+   </property>
+   <property name="title">
+    <string>Hint Select</string>
+   </property>
+   <property name="flat">
+    <bool>true</bool>
+   </property>
+   <widget class="QRadioButton" name="radioButton_hint2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>131</y>
+      <width>207</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: black; </string>
+    </property>
+    <property name="text">
+     <string>Maintain X position</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioButton_hint0">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>37</y>
+      <width>163</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: black; </string>
+    </property>
+    <property name="text">
+     <string>Fixed Pre joint</string>
+    </property>
+    <property name="checkable">
+     <bool>true</bool>
+    </property>
+    <property name="checked">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioButton_hint1">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>83</y>
+      <width>185</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: black; </string>
+    </property>
+    <property name="text">
+     <string>Maintain relative</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioButton_hint3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>177</y>
+      <width>206</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: black; </string>
+    </property>
+    <property name="text">
+     <string>Maintain Y position</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioButton_hint4">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>225</y>
+      <width>270</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: black; </string>
+    </property>
+    <property name="text">
+     <string>Maintain Previous position</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>204</x>
+     <y>25</y>
+     <width>25</width>
+     <height>276</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Vertical</enum>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_done">
+   <property name="geometry">
+    <rect>
+     <x>268</x>
+     <y>312</y>
+     <width>126</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>DONE</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_cancle">
+   <property name="geometry">
+    <rect>
+     <x>422</x>
+     <y>312</y>
+     <width>126</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>CANCLE</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

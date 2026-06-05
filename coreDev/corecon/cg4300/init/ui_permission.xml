@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="utf-8"?>
+<uipermission>
+	<user>
+		<Version>1</Version>
+		<tab name="jog" enable="true">
+			<menu name="Move To\nHome" enable="true">
+				<item name="HOME1" enable="true"/>
+				<item name="HOME2" enable="true"/>
+			</menu>
+			<menu name="Home\nSearch" enable="true"/>
+			<menu name="Inching" enable="true"/>
+			<menu name="Arm" enable="true"/>
+			<menu name="Hint" enable="true"/>
+			<menu name="Joint" enable="true"/>
+			<menu name="Custom\nView" enable="true"/>
+			<menu name="Utility" enable="true">
+				<item name="Align" enable="true"/>
+				<item name="Clear\nOutput" enable="true"/>
+				<item name="Record" enable="false"/>
+				<item name="Enc Reset" enable="false"/>
+				<item name="Rst\nChecksum" enable="false"/>
+				<item name="Clear\nNVRAM" enable="false"/>
+				<item name="Soft\nKey" enable="true"/>
+			</menu>
+			<menu name="LTP" enable="false">
+				<item name="LTP\nMode" enable="true"/>
+				<item name="LTP\nServo" enable="true"/>
+			</menu>
+			<menu name="Memv\nTest" enable="false">
+				<item name="Set Mem" enable="true"/>
+				<item name="Reset Mem" enable="true"/>
+			</menu>
+			<menu name="Ext\nRepeat" enable="false"/>
+			<menu name="3D" enable="true">
+				<item name="View" enable="true"/>
+				<item name="Ortho" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="program" enable="false">
+			<menu name="File" enable="true">
+				<item name="New" enable="true"/>
+				<item name="Open" enable="true"/>
+				<item name="Save" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Export" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Edit" enable="true"/>
+				<item name="Insert Mode" enable="true"/>
+				<item name="Command" enable="true"/>
+				<item name="enable DDCK" enable="true"/>
+				<item name="G.Variable" enable="true"/>
+				<item name="L.Variable" enable="true"/>
+			</menu>
+			<menu name="Insert" enable="true"/>
+			<menu name="Move\nModPos" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+				<item name="Mod\nPos1" enable="true"/>
+				<item name="Mod\nPos2" enable="true"/>
+			</menu>
+			<menu name="Debug\nTools" enable="true">
+				<item name="Callee" enable="true"/>
+				<item name="Caller" enable="true"/>
+				<item name="Toggle\nBPoint" enable="true"/>
+				<item name="Clear\nBPoint" enable="true"/>
+				<item name="Watch\nView" enable="true"/>
+			</menu>
+			<menu name="Exit\nCheck" enable="true"/>
+		</tab>
+		<tab name="data" enable="true">
+			<menu name="Data" enable="false">
+				<item name="Variable" enable="true"/>
+				<item name="Coordinate" enable="true"/>
+				<item name="Program\nStatus" enable="true"/>
+			</menu>
+			<menu name="File" enable="false">
+				<item name="Export" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Save" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="false">
+				<item name="Add" enable="true"/>
+				<item name="Teach" enable="true"/>
+				<item name="Edit" enable="true"/>
+			</menu>
+			<menu name="Watch" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Delete" enable="true"/>
+			</menu>
+			<menu name="Move" enable="false">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="io" enable="true">
+			<menu name="System" enable="true"/>
+			<menu name="DO" enable="true"/>
+			<menu name="DI" enable="true"/>
+			<menu name="AO" enable="true"/>
+			<menu name="AI" enable="true"/>
+			<menu name="Edit" enable="false"/>
+		</tab>
+		<tab name="run" enable="true">
+			<menu name="Load" enable="true"/>
+			<menu name="Unload" enable="true"/>
+			<menu name="Set PC" enable="true"/>
+			<menu name="Reset" enable="true"/>
+			<menu name="Run\nStop" enable="true"/>
+			<menu name="Robot\nStep" enable="true"/>
+			<menu name="Step" enable="true"/>
+			<menu name="Watch\nView" enable="true"/>
+			<menu name="Page\nUp" enable="true"/>
+			<menu name="Page\nDown" enable="true"/>
+		</tab>
+		<tab name="settings" enable="true">
+			<menu name="Control\nPanel" enable="true">	
+				<sitem name="User Level" enable="true"/>
+				<sitem name="About CoreCon" enable="true"/>
+				<sitem name="Zeroing" enable="false"/>
+				<sitem name="Conveyor" enable="false"/>
+				<sitem name="IP Setting" enable="false"/>
+				<sitem name="Log Mask" enable="false"/>
+				<sitem name="IO Mapping" enable="false"/>
+				<sitem name="Home" enable="false"/>
+				<sitem name="User Limit" enable="false"/>
+				<sitem name="Jog Speed" enable="false"/>
+				<sitem name="Date/Time" enable="false"/>
+				<sitem name="System Info" enable="true"/>
+				<sitem name="SW Upgrade" enable="false"/>
+				<sitem name="License" enable="false"/>
+				<sitem name="Screen Saver" enable="false"/>
+				<sitem name="CoreCon" enable="false"/>
+				<sitem name="Robot Type" enable="false"/>
+				<sitem name="Parameters" enable="false"/>
+				<sitem name="Subtask Auto Run" enable="false"/>
+				<sitem name="Collistion Detect" enable="false"/>
+				<sitem name="Touch Screen Calibration" enable="false"/>
+				<sitem name="Collaborative" enable="false"/>
+				<sitem name="Brake Release" enable="false"/>
+				<sitem name="Dynamics" enable="false"/>
+				<sitem name="Protocol Settings" enable="false"/>
+				<sitem name="File Browser" enable="false"/>
+				<sitem name="Switch coreConf" enable="false"/>
+				<sitem name="Reboot" enable="true"/>
+			</menu>
+			<menu name="Log" enable="true"/>
+			<menu name="Monitor" enable="true"/>
+			<menu name="Ether\nCAT" enable="true">
+				<item name="Axis" enable="true"/>
+				<item name="IO" enable="true"/>
+				<item name="Graph" enable="true"/>
+				<item name="SDO" enable="true"/>
+				<item name="Home" enable="true"/>
+				<item name="Diagnostic" enable="true"/>
+				<item name="PDOSet" enable="true"/>
+				<item name="EthernetIP" enable="true"/>
+				<item name="DC" enable="true"/>
+			</menu>
+			<menu name="Tuning" enable="true"/>
+		</tab>
+	</user>
+	<manager>
+		<Version>1</Version>
+		<tab name="jog" enable="true">
+			<menu name="Move To\nHome" enable="true">
+				<item name="HOME1" enable="false"/>
+				<item name="HOME2" enable="false"/>
+			</menu>
+			<menu name="Home\nSearch" enable="true"/>
+			<menu name="Inching" enable="true"/>
+			<menu name="Arm" enable="true"/>
+			<menu name="Hint" enable="true"/>
+			<menu name="Joint" enable="true"/>
+			<menu name="Custom\nView" enable="true"/>
+			<menu name="Utility" enable="true">
+				<item name="Align" enable="true"/>
+				<item name="Clear\nOutput" enable="true"/>
+				<item name="Record" enable="true"/>
+				<item name="Enc Reset" enable="true"/>
+				<item name="Rst\nChecksum" enable="true"/>
+				<item name="Clear\nNVRAM" enable="true"/>
+				<item name="Soft\nKey" enable="false"/>
+			</menu>
+			<menu name="LTP" enable="true">
+				<item name="LTP\nMode" enable="true"/>
+				<item name="LTP\nServo" enable="true"/>
+			</menu>
+			<menu name="Memv\nTest" enable="true">
+				<item name="Set Mem" enable="true"/>
+				<item name="Reset Mem" enable="true"/>
+			</menu>
+			<menu name="Ext\nRepeat" enable="true"/>
+			<menu name="3D" enable="true">
+				<item name="View" enable="true"/>
+				<item name="Ortho" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="program" enable="true">
+			<menu name="File" enable="true">
+				<item name="New" enable="true"/>
+				<item name="Open" enable="true"/>
+				<item name="Save" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Export" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Edit" enable="true"/>
+				<item name="Insert Mode" enable="true"/>
+				<item name="Command" enable="true"/>
+				<item name="enable DDCK" enable="true"/>
+				<item name="G.Variable" enable="true"/>
+				<item name="L.Variable" enable="true"/>
+			</menu>
+			<menu name="Insert" enable="true"/>
+			<menu name="Move\nModPos" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+				<item name="Mod\nPos1" enable="true"/>
+				<item name="Mod\nPos2" enable="true"/>
+			</menu>
+			<menu name="Debug\nTools" enable="true">
+				<item name="Callee" enable="true"/>
+				<item name="Caller" enable="true"/>
+				<item name="Toggle\nBPoint" enable="true"/>
+				<item name="Clear\nBPoint" enable="true"/>
+				<item name="Watch\nView" enable="true"/>
+			</menu>
+			<menu name="Exit\nCheck" enable="true"/>
+		</tab>
+		<tab name="data" enable="true">
+			<menu name="Data" enable="true">
+				<item name="Variable" enable="true"/>
+				<item name="Coordinate" enable="true"/>
+				<item name="Program\nStatus" enable="true"/>
+			</menu>
+			<menu name="File" enable="true">
+				<item name="Export" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Save" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Teach" enable="true"/>
+				<item name="Edit" enable="true"/>
+			</menu>
+			<menu name="Watch" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Delete" enable="true"/>
+			</menu>
+			<menu name="Move" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="io" enable="true">
+			<menu name="System" enable="true"/>
+			<menu name="DO" enable="true"/>
+			<menu name="DI" enable="true"/>
+			<menu name="AO" enable="true"/>
+			<menu name="AI" enable="true"/>
+			<menu name="Edit" enable="true"/>
+		</tab>
+		<tab name="run" enable="true">
+			<menu name="Load" enable="true"/>
+			<menu name="Unload" enable="true"/>
+			<menu name="Set PC" enable="true"/>
+			<menu name="Reset" enable="true"/>
+			<menu name="Run\nStop" enable="true"/>
+			<menu name="Robot\nStep" enable="true"/>
+			<menu name="Step" enable="true"/>
+			<menu name="Watch\nView" enable="true"/>
+			<menu name="Page\nUp" enable="true"/>
+			<menu name="Page\nDown" enable="true"/>
+		</tab>
+		<tab name="settings" enable="true">
+			<menu name="Control\nPanel" enable="true">	
+				<sitem name="User Level" enable="true"/>
+				<sitem name="About CoreCon" enable="true"/>
+				<sitem name="Zeroing" enable="true"/>
+				<sitem name="Conveyor" enable="true"/>
+				<sitem name="IP Setting" enable="true"/>
+				<sitem name="Log Mask" enable="true"/>
+				<sitem name="IO Mapping" enable="true"/>
+				<sitem name="Home" enable="true"/>
+				<sitem name="User Limit" enable="true"/>
+				<sitem name="Jog Speed" enable="true"/>
+				<sitem name="Date/Time" enable="true"/>
+				<sitem name="System Info" enable="true"/>
+				<sitem name="SW Upgrade" enable="true"/>
+				<sitem name="License" enable="true"/>
+				<sitem name="Screen Saver" enable="true"/>
+				<sitem name="CoreCon" enable="true"/>
+				<sitem name="Robot Type" enable="true"/>
+				<sitem name="Parameters" enable="true"/>
+				<sitem name="Subtask Auto Run" enable="true"/>
+				<sitem name="Collistion Detect" enable="true"/>
+				<sitem name="Touch Screen Calibration" enable="true"/>
+				<sitem name="Collaborative" enable="true"/>
+				<sitem name="Brake Release" enable="true"/>
+				<sitem name="Dynamics" enable="true"/>
+				<sitem name="Protocol Settings" enable="true"/>
+				<sitem name="File Browser" enable="true"/>
+				<sitem name="Switch coreConf" enable="true"/>
+				<sitem name="Reboot" enable="true"/>
+			</menu>
+			<menu name="Log" enable="true"/>
+			<menu name="Monitor" enable="true"/>
+			<menu name="Ether\nCAT" enable="true">
+				<item name="Axis" enable="true"/>
+				<item name="IO" enable="true"/>
+				<item name="Graph" enable="true"/>
+				<item name="SDO" enable="true"/>
+				<item name="Home" enable="true"/>
+				<item name="Diagnostic" enable="true"/>
+				<item name="PDOSet" enable="true"/>
+				<item name="EthernetIP" enable="true"/>
+				<item name="DC" enable="true"/>
+			</menu>
+			<menu name="Tuning" enable="true"/>
+		</tab>
+	</manager>
+	<vender>
+		<Version>1</Version>
+		<tab name="jog" enable="true">
+			<menu name="Move To\nHome" enable="true">
+				<item name="HOME1" enable="false"/>
+				<item name="HOME2" enable="false"/>
+			</menu>
+			<menu name="Home\nSearch" enable="true"/>
+			<menu name="Inching" enable="true"/>
+			<menu name="Arm" enable="true"/>
+			<menu name="Hint" enable="true"/>
+			<menu name="Joint" enable="true"/>
+			<menu name="Custom\nView" enable="true"/>
+			<menu name="Utility" enable="true">
+				<item name="Align" enable="true"/>
+				<item name="Clear\nOutput" enable="true"/>
+				<item name="Record" enable="true"/>
+				<item name="Enc Reset" enable="true"/>
+				<item name="Rst\nChecksum" enable="true"/>
+				<item name="Clear\nNVRAM" enable="true"/>
+				<item name="Soft\nKey" enable="false"/>
+			</menu>
+			<menu name="LTP" enable="true">
+				<item name="LTP\nMode" enable="true"/>
+				<item name="LTP\nServo" enable="true"/>
+			</menu>
+			<menu name="Memv\nTest" enable="true">
+				<item name="Set Mem" enable="true"/>
+				<item name="Reset Mem" enable="true"/>
+			</menu>
+			<menu name="Ext\nRepeat" enable="true"/>
+			<menu name="3D" enable="true">
+				<item name="View" enable="true"/>
+				<item name="Ortho" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="program" enable="true">
+			<menu name="File" enable="true">
+				<item name="New" enable="true"/>
+				<item name="Open" enable="true"/>
+				<item name="Save" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Export" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Edit" enable="true"/>
+				<item name="Insert Mode" enable="true"/>
+				<item name="Command" enable="true"/>
+				<item name="enable DDCK" enable="true"/>
+				<item name="G.Variable" enable="true"/>
+				<item name="L.Variable" enable="true"/>
+			</menu>
+			<menu name="Insert" enable="true"/>
+			<menu name="Move\nModPos" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+				<item name="Mod\nPos1" enable="true"/>
+				<item name="Mod\nPos2" enable="true"/>
+			</menu>
+			<menu name="Debug\nTools" enable="true">
+				<item name="Callee" enable="true"/>
+				<item name="Caller" enable="true"/>
+				<item name="Toggle\nBPoint" enable="true"/>
+				<item name="Clear\nBPoint" enable="true"/>
+				<item name="Watch\nView" enable="true"/>
+			</menu>
+			<menu name="Exit\nCheck" enable="true"/>
+		</tab>
+		<tab name="data" enable="true">
+			<menu name="Data" enable="true">
+				<item name="Variable" enable="true"/>
+				<item name="Coordinate" enable="true"/>
+				<item name="Program\nStatus" enable="true"/>
+			</menu>
+			<menu name="File" enable="true">
+				<item name="Export" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Save" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Teach" enable="true"/>
+				<item name="Edit" enable="true"/>
+			</menu>
+			<menu name="Watch" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Delete" enable="true"/>
+			</menu>
+			<menu name="Move" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="io" enable="true">
+			<menu name="System" enable="true"/>
+			<menu name="DO" enable="true"/>
+			<menu name="DI" enable="true"/>
+			<menu name="AO" enable="true"/>
+			<menu name="AI" enable="true"/>
+			<menu name="Edit" enable="true"/>
+		</tab>
+		<tab name="run" enable="true">
+			<menu name="Load" enable="true"/>
+			<menu name="Unload" enable="true"/>
+			<menu name="Set PC" enable="true"/>
+			<menu name="Reset" enable="true"/>
+			<menu name="Run\nStop" enable="true"/>
+			<menu name="Robot\nStep" enable="true"/>
+			<menu name="Step" enable="true"/>
+			<menu name="Watch\nView" enable="true"/>
+			<menu name="Page\nUp" enable="true"/>
+			<menu name="Page\nDown" enable="true"/>
+		</tab>
+		<tab name="settings" enable="true">
+			<menu name="Control\nPanel" enable="true">	
+				<sitem name="User Level" enable="true"/>
+				<sitem name="About CoreCon" enable="true"/>
+				<sitem name="Zeroing" enable="true"/>
+				<sitem name="Conveyor" enable="true"/>
+				<sitem name="IP Setting" enable="true"/>
+				<sitem name="Log Mask" enable="true"/>
+				<sitem name="IO Mapping" enable="true"/>
+				<sitem name="Home" enable="true"/>
+				<sitem name="User Limit" enable="true"/>
+				<sitem name="Jog Speed" enable="true"/>
+				<sitem name="Date/Time" enable="true"/>
+				<sitem name="System Info" enable="true"/>
+				<sitem name="SW Upgrade" enable="true"/>
+				<sitem name="License" enable="true"/>
+				<sitem name="Screen Saver" enable="true"/>
+				<sitem name="CoreCon" enable="true"/>
+				<sitem name="Robot Type" enable="true"/>
+				<sitem name="Parameters" enable="true"/>
+				<sitem name="Subtask Auto Run" enable="true"/>
+				<sitem name="Collistion Detect" enable="true"/>
+				<sitem name="Touch Screen Calibration" enable="true"/>
+				<sitem name="Collaborative" enable="true"/>
+				<sitem name="Brake Release" enable="true"/>
+				<sitem name="Dynamics" enable="true"/>
+				<sitem name="Protocol Settings" enable="true"/>
+				<sitem name="File Browser" enable="true"/>
+				<sitem name="Switch coreConf" enable="true"/>
+				<sitem name="Reboot" enable="true"/>
+			</menu>
+			<menu name="Log" enable="true"/>
+			<menu name="Monitor" enable="true"/>
+			<menu name="Ether\nCAT" enable="true">
+				<item name="Axis" enable="true"/>
+				<item name="IO" enable="true"/>
+				<item name="Graph" enable="true"/>
+				<item name="SDO" enable="true"/>
+				<item name="Home" enable="true"/>
+				<item name="Diagnostic" enable="true"/>
+				<item name="PDOSet" enable="true"/>
+				<item name="EthernetIP" enable="true"/>
+				<item name="DC" enable="true"/>
+			</menu>
+			<menu name="Tuning" enable="true"/>
+		</tab>
+	</vender>
+	<developer>
+		<Version>1</Version>
+		<tab name="jog" enable="true">
+			<menu name="Move To\nHome" enable="true">
+				<item name="HOME1" enable="false"/>
+				<item name="HOME2" enable="false"/>
+			</menu>
+			<menu name="Home\nSearch" enable="true"/>
+			<menu name="Inching" enable="true"/>
+			<menu name="Arm" enable="true"/>
+			<menu name="Hint" enable="true"/>
+			<menu name="Joint" enable="true"/>
+			<menu name="Custom\nView" enable="true"/>
+			<menu name="Utility" enable="true">
+				<item name="Align" enable="true"/>
+				<item name="Clear\nOutput" enable="true"/>
+				<item name="Record" enable="true"/>
+				<item name="Enc Reset" enable="true"/>
+				<item name="Rst\nChecksum" enable="true"/>
+				<item name="Clear\nNVRAM" enable="true"/>
+				<item name="Soft\nKey" enable="false"/>
+			</menu>
+			<menu name="LTP" enable="true">
+				<item name="LTP\nMode" enable="true"/>
+				<item name="LTP\nServo" enable="true"/>
+			</menu>
+			<menu name="Memv\nTest" enable="true">
+				<item name="Set Mem" enable="true"/>
+				<item name="Reset Mem" enable="true"/>
+			</menu>
+			<menu name="Ext\nRepeat" enable="true"/>
+			<menu name="3D" enable="true">
+				<item name="View" enable="true"/>
+				<item name="Ortho" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="program" enable="true">
+			<menu name="File" enable="true">
+				<item name="New" enable="true"/>
+				<item name="Open" enable="true"/>
+				<item name="Save" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Export" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Edit" enable="true"/>
+				<item name="Insert Mode" enable="true"/>
+				<item name="Command" enable="true"/>
+				<item name="enable DDCK" enable="true"/>
+				<item name="G.Variable" enable="true"/>
+				<item name="L.Variable" enable="true"/>
+			</menu>
+			<menu name="Insert" enable="true"/>
+			<menu name="Move\nModPos" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+				<item name="Mod\nPos1" enable="true"/>
+				<item name="Mod\nPos2" enable="true"/>
+			</menu>
+			<menu name="Debug\nTools" enable="true">
+				<item name="Callee" enable="true"/>
+				<item name="Caller" enable="true"/>
+				<item name="Toggle\nBPoint" enable="true"/>
+				<item name="Clear\nBPoint" enable="true"/>
+				<item name="Watch\nView" enable="true"/>
+			</menu>
+			<menu name="Exit\nCheck" enable="true"/>
+		</tab>
+		<tab name="data" enable="true">
+			<menu name="Data" enable="true">
+				<item name="Variable" enable="true"/>
+				<item name="Coordinate" enable="true"/>
+				<item name="Program\nStatus" enable="true"/>
+			</menu>
+			<menu name="File" enable="true">
+				<item name="Export" enable="true"/>
+				<item name="Import" enable="true"/>
+				<item name="Save" enable="true"/>
+			</menu>
+			<menu name="Edit" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Teach" enable="true"/>
+				<item name="Edit" enable="true"/>
+			</menu>
+			<menu name="Watch" enable="true">
+				<item name="Add" enable="true"/>
+				<item name="Delete" enable="true"/>
+			</menu>
+			<menu name="Move" enable="true">
+				<item name="Move\nJoint" enable="true"/>
+				<item name="Move\nLinear" enable="true"/>
+			</menu>
+		</tab>
+		<tab name="io" enable="true">
+			<menu name="System" enable="true"/>
+			<menu name="DO" enable="true"/>
+			<menu name="DI" enable="true"/>
+			<menu name="AO" enable="true"/>
+			<menu name="AI" enable="true"/>
+			<menu name="Edit" enable="true"/>
+		</tab>
+		<tab name="run" enable="true">
+			<menu name="Load" enable="true"/>
+			<menu name="Unload" enable="true"/>
+			<menu name="Set PC" enable="true"/>
+			<menu name="Reset" enable="true"/>
+			<menu name="Run\nStop" enable="true"/>
+			<menu name="Robot\nStep" enable="true"/>
+			<menu name="Step" enable="true"/>
+			<menu name="Watch\nView" enable="true"/>
+			<menu name="Page\nUp" enable="true"/>
+			<menu name="Page\nDown" enable="true"/>
+		</tab>
+		<tab name="settings" enable="true">
+			<menu name="Control\nPanel" enable="true">	
+				<sitem name="User Level" enable="true"/>
+				<sitem name="About CoreCon" enable="true"/>
+				<sitem name="Zeroing" enable="true"/>
+				<sitem name="Conveyor" enable="true"/>
+				<sitem name="IP Setting" enable="true"/>
+				<sitem name="Log Mask" enable="true"/>
+				<sitem name="IO Mapping" enable="true"/>
+				<sitem name="Home" enable="true"/>
+				<sitem name="User Limit" enable="true"/>
+				<sitem name="Jog Speed" enable="true"/>
+				<sitem name="Date/Time" enable="true"/>
+				<sitem name="System Info" enable="true"/>
+				<sitem name="SW Upgrade" enable="true"/>
+				<sitem name="License" enable="true"/>
+				<sitem name="Screen Saver" enable="true"/>
+				<sitem name="CoreCon" enable="true"/>
+				<sitem name="Robot Type" enable="true"/>
+				<sitem name="Parameters" enable="true"/>
+				<sitem name="Subtask Auto Run" enable="true"/>
+				<sitem name="Collistion Detect" enable="true"/>
+				<sitem name="Touch Screen Calibration" enable="true"/>
+				<sitem name="Collaborative" enable="true"/>
+				<sitem name="Brake Release" enable="true"/>
+				<sitem name="Dynamics" enable="true"/>
+				<sitem name="Protocol Settings" enable="true"/>
+				<sitem name="File Browser" enable="true"/>
+				<sitem name="Switch coreConf" enable="true"/>
+				<sitem name="Reboot" enable="true"/>
+			</menu>
+			<menu name="Log" enable="true"/>
+			<menu name="Monitor" enable="true"/>
+			<menu name="Ether\nCAT" enable="true">
+				<item name="Axis" enable="true"/>
+				<item name="IO" enable="true"/>
+				<item name="Graph" enable="true"/>
+				<item name="SDO" enable="true"/>
+				<item name="Home" enable="true"/>
+				<item name="Diagnostic" enable="true"/>
+				<item name="PDOSet" enable="true"/>
+				<item name="EthernetIP" enable="true"/>
+				<item name="DC" enable="true"/>
+			</menu>
+			<menu name="Tuning" enable="true"/>
+		</tab>
+	</developer>
+</uipermission>
+

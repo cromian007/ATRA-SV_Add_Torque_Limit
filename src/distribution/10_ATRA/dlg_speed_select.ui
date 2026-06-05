@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>dlg_speed_select</class>
+ <widget class="QDialog" name="dlg_speed_select">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>512</width>
+    <height>236</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QPushButton" name="pb_low_speed">
+   <property name="geometry">
+    <rect>
+     <x>27</x>
+     <y>90</y>
+     <width>126</width>
+     <height>63</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LOW SPEED</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_mid_speed">
+   <property name="geometry">
+    <rect>
+     <x>194</x>
+     <y>90</y>
+     <width>126</width>
+     <height>63</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MID SPEED</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_high_speed">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>90</y>
+     <width>126</width>
+     <height>63</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HIGH SPEED</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_speed_done">
+   <property name="geometry">
+    <rect>
+     <x>268</x>
+     <y>187</y>
+     <width>103</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>DONE</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pb_speed_cancle">
+   <property name="geometry">
+    <rect>
+     <x>384</x>
+     <y>187</y>
+     <width>103</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>CANCLE</string>
+   </property>
+  </widget>
+  <widget class="QLCDNumber" name="lcdSpeed">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>10</y>
+     <width>171</width>
+     <height>71</height>
+    </rect>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

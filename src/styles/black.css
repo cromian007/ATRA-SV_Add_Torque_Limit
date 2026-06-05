@@ -1,0 +1,1200 @@
+
+*
+{
+    background-color: rgb(51, 197, 255);
+        color: white;
+}
+
+/* default button style */
+QPushButton
+{
+    background-color: rgb(56, 137, 224);
+    border-style: solid;
+    outline:none;
+        font : bold;
+}
+
+QPushButton::checked
+{
+    background-color: rgb(199, 31, 48);
+}
+
+QPushButton::pressed
+{
+    background-color: rgb(199, 31, 48);
+}
+
+QPushButton::disabled
+{
+    background-color: rgb(56, 137, 224);
+    color: rgb(150, 150, 150);
+}
+
+QScrollBar::vertical
+{
+    width: 30px;
+    color : black;
+}
+
+QScrollBar::horizontal
+{
+        height : 30px;
+    color : black;
+}
+
+QTabBar::tab
+{
+        background-color:  rgb(56, 137, 224);
+        font: bold 15px;
+
+        width: 120px;
+        height: 30px;
+
+        border-style: solid;
+        border-top: 2px solid white;
+        border-left: 2px solid white;
+        border-right: 2px solid white;
+
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+}
+
+QTabBar::tab:selected
+{
+        background-color: rgb(199, 31, 48);
+}
+
+QTabWidget::pane{
+    border: 2px solid white;
+}
+
+QCheckBox::indicator {
+    width: 30px;
+    height: 30px;
+}
+
+QLineEdit
+{
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+}
+
+QLCDNumber{
+        color : rgb(0, 34, 102);
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+}
+
+QListWidget
+{
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(56, 137, 224);
+}
+
+QPlainTextEdit
+{
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(56, 137, 224);
+}
+
+.QTableWidget{
+        border-color: white;
+    border-style: solid;
+        border-width: 1px;
+    background-color: rgb(56, 137, 224);
+}
+
+.QTableView{
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(56, 137, 224);
+}
+
+QTextBrowser#textBrowser_pwInfor,
+QTextBrowser#textBrowser_status
+{
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    background-color: rgb(56, 137, 224);
+}
+
+QHeaderView::section
+{
+        border-color: black;
+        border-style: solid;
+
+        background-color: rgb(0, 34, 102);
+}
+
+QLabel{
+        background-color: transparent;
+}
+
+/* MainWindow @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+/* top, side, bottom color */
+/*----------------------------------------------------*/
+
+#frame_mainwin_top,
+#frame_mainwin_bottom,
+#frame_mainwin_right,
+#frame_mainwin_MainMenu{
+        background-color: rgb(0, 34, 102);
+        border: 1px solid white;
+}
+
+#frame_mainwin_bottom .ViewFrame{
+        background-color: rgb(0, 34, 102);
+        border: 1px solid white;
+}
+
+#frame_mainwin_bottom .QLabel{
+        font : bold 10px;
+        color : orange;
+}
+
+#frame_mainwin_right .QLabel{
+        border-image:url(:/icon/resource/arrow_4.png);
+        font : bold 14px;
+}
+
+/* -------------------------------------------------------*/
+
+#pushButton_mainwin_infom,
+#pushButton_mainwin_help,
+MainWindow QPushButton#btn_login
+{
+    background-color: rgb(0, 34, 102);
+        border: 1px solid white;
+}
+
+#pushButton_mainwin_infom::pressed,
+#pushButton_mainwin_help::pressed,
+MainWindow QPushButton#btn_login::pressed
+{
+        background-color: rgb(199, 31, 48);
+}
+
+/* Form_main @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_main QLabel
+{
+        font : bold 15px;
+}
+
+Form_main
+QFrame#frame_main_powerbtn
+{
+    background-color: rgb(0, 34, 102);
+}
+
+Form_main
+QFrame#frame_main_jointstatus_title,
+QFrame#frame_main_iostatus_title,
+QFrame#frame_main_status_title
+{
+    background-color: rgb(19, 119, 179);
+    /*border-image:url(:/image/resource/back_ground/metal_back_bronze_1.PNG);
+*/}
+
+
+/* Form_monitor @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_monitor
+QFrame#frame_monitor_topmenu
+{
+    background-color: rgb(0, 34, 102);
+    border-radius: 1px;
+    padding: 1px;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO,
+QPushButton#pushButton_monitor_LOG,
+QPushButton#pushButton_monitor_AWC,
+QPushButton#pushButton_monitor_AXIS
+{
+    font : bold 28px;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO::pressed,
+QPushButton#pushButton_monitor_LOG::pressed,
+QPushButton#pushButton_monitor_AWC::pressed,
+QPushButton#pushButton_monitor_AXIS::pressed
+{
+    font : bold 28px;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO::checked,
+QPushButton#pushButton_monitor_LOG::checked,
+QPushButton#pushButton_monitor_AWC::checked,
+QPushButton#pushButton_monitor_AXIS::checked
+{
+    font : bold 28px;
+}
+
+/* monitor_IO @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_monitor
+QFrame#frame_monitor_io
+{
+    background-color: rgb(0, 34, 102);
+    border-radius: 1px;
+    padding: 1px;
+}
+
+
+/*job_teach*/
+
+
+job_teach
+QLabel
+{
+    font : bold 20px;
+    /*color : white;*/
+}
+
+job_teach
+QPushButton
+{
+    font : bold 17px;
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi,
+QPushButton#pushButton_job_teach_program,
+QPushButton#pushButton_job_teach_data,
+QPushButton#pushButton_job_teach_4
+{
+    font : bold 20px;
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi::pressed,
+QPushButton#pushButton_job_teach_program::pressed,
+QPushButton#pushButton_job_teach_data::pressed,
+QPushButton#pushButton_job_teach_4::pressed
+{
+    font : bold 20px;
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi::checked,
+QPushButton#pushButton_job_teach_program::checked,
+QPushButton#pushButton_job_teach_data::checked,
+QPushButton#pushButton_job_teach_4::checked
+{
+    font : bold 20px;
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode
+{
+    font : bold 22px;
+}
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode::pressed
+{
+    font : bold 22px;
+/*
+    border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode::checked
+{
+    font : bold 22px;
+/*
+    border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+/*Form_job ====================================================*/
+
+Form_job QFrame#frame_job_topmenu,
+job_teach QFrame#frame_top,
+Form_setup QFrame#frame_setup_top
+{
+    background-color: rgb(0, 34, 102);
+}
+
+
+/*dlg_number*/
+
+dlg_number
+QLabel
+{
+    color : black;
+}
+
+dlg_number
+QPushButton
+{
+    font : bold 30px;
+}
+
+/*dlg_keyboard*/
+
+dlg_keyboard
+QPushButton
+{
+        color : white;
+    font : bold 20px;
+}
+
+/* job_test */
+
+job_test
+QLabel
+{
+    font : bold 14px;
+}
+
+/* job_test_ptop =========================================*/
+
+job_test_ptop
+QLabel
+{
+    font : bold 18px;
+}
+
+
+/* job_test_motion ===========================================*/
+
+job_test_motion
+QLabel
+{
+    font : bold 20px;
+}
+
+job_test_motion
+QPushButton
+{
+    font : bold 18px;
+}
+
+Form_setup QFrame#menuFrame{
+    background-color: rgb(51, 197, 255);
+}
+
+PasswordEdit QPushButton
+{
+    font : bold 30px;
+}
+
+PasswordEdit QLineEditor
+{
+    font : bold 40px;
+}
+
+PasswordEdit QLabel{
+    font : bold 15px;
+}
+
+#menuFrame{
+        background-color: rgb(0, 34, 102);
+        border-color: white;
+}
+
+#textEdit_run_monitor{
+        border-color: white;
+        border-style: solid;
+        border-width: 2px;
+        background-color: rgb(56, 137, 224);
+}
+
+#progNoWidget{
+        border : 1px solid white;
+}
+
+
+/*
+
+
+
+*
+{
+    background-color: rgb(242, 242, 242);
+    /*background-color: rgb(235, 235, 235);
+    font: 16px;
+}
+
+
+
+
+/* =============================================================================*/
+
+
+/* default button style */
+QPushButton
+{
+    background-color: rgb(179, 179, 179);/*rgb(179, 179, 179);*/
+    font: bold 12px;
+    color: black;
+
+    border-style: solid;
+
+    outline:none;
+
+
+/*
+    border-image:url(:/image/resource/back_ground/metal_back_1.PNG);
+    color: black;
+    background-color: rgb(38, 38, 38);
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(217, 217, 217);
+    border-radius: 13px;
+    font: bold 12px;
+    padding: 0px;
+
+    outline:none;*/
+}
+
+QPushButton::checked
+{
+    color: white;
+    background-color: rgb(199, 31, 48);
+
+
+/*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/}
+
+QPushButton::pressed
+{
+    color: white;
+    background-color: rgb(199, 31, 48);
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/}
+
+QPushButton::disabled
+{
+    /*border-image:url(:/image/resource/back_ground/metal_back_1.PNG);
+*/
+    background-color: rgb(179, 179, 179);
+    font: bold 17px;
+    color: rgb(150, 150, 150);
+
+    border-style: solid;
+}
+
+QScrollBar::vertical
+{
+    width: 30px;
+    color : black;
+}
+
+QScrollBar::horizontal
+{
+    width : 30px;
+    color : black;
+}
+
+
+QTabBar::tab
+{
+    background-color: rgb(34, 124, 221);
+    font: bold 15px;
+    color: black;
+
+    border-style: solid;
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_1.PNG);
+*/}
+
+QTabBar::tab:selected
+{
+    background-color: rgb(199, 31, 48);
+    font: bold 15px;
+    color: black;
+
+    border-style: solid;
+
+ /*   border-image:url(:/image/resource/back_ground/metal_back_red.PNG);*/
+}
+
+QLabel
+{
+    color : black;
+}
+
+QFrame
+{
+    color : black;
+}
+
+QLineEdit
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+}
+
+QGroupBox
+{
+    color : black;
+}
+
+QLCDNumber
+{
+        color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+}
+
+QListWidget
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+
+    background-color: rgb(179, 179, 179);
+}
+
+
+QPlainTextEdit
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+
+    background-color: rgb(179, 179, 179);
+}
+
+QTableWidget
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+
+    background-color: rgb(179, 179, 179);
+}
+
+QHeaderView::section
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+
+    background-color: rgb(38, 38, 38);
+}
+
+QTableView
+{
+    color : black;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+
+    background-color: rgb(179, 179, 179);
+}
+
+/* MainWindow @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+MainWindow
+QLabel
+{
+    background-color: transparent;
+}
+
+MainWindow
+QPushButton
+{
+    font : bold 16px;
+}
+
+MainWindow
+QPushButton#pushButton_mainwin_mainmenu,
+QPushButton#pushButton_mainwin_monitor,
+QPushButton#pushButton_mainwin_job,
+QPushButton#pushButton_mainwin_parameter,
+QPushButton#pushButton_mainwin_setup
+{
+    background-color: rgb(69, 26, 193);
+    /*border: 1px solid black;*/
+}
+
+MainWindow
+QPushButton#pushButton_mainwin_mainmenu::checked,
+QPushButton#pushButton_mainwin_monitor::checked,
+QPushButton#pushButton_mainwin_job::checked,
+QPushButton#pushButton_mainwin_parameter::checked,
+QPushButton#pushButton_mainwin_setup::checked
+{
+    background-color: rgb(199, 31, 48);
+    /*border: 1px solid black;*/
+}
+
+MainWindow
+QPushButton#pushButton_mainwin_mainmenu::pressed,
+QPushButton#pushButton_mainwin_monitor::pressed,
+QPushButton#pushButton_mainwin_job::pressed,
+QPushButton#pushButton_mainwin_parameter::pressed,
+QPushButton#pushButton_mainwin_setup::pressed
+{
+    background-color: rgb(199, 31, 48);
+    /*border: 1px solid black;*/
+}
+
+
+
+/* top, side, bottom color */
+/*----------------------------------------------------*/
+
+MainWindow
+QFrame#frame_mainwin_top
+{
+   background-color: rgb(38, 38, 38);
+}
+
+MainWindow
+QFrame#frame_mainwin_servoONON,
+QFrame#frame_mainwin_coordinate,
+QFrame#frame_mainwin_error,
+QFrame#frame_mainwin_home,
+QFrame#frame_mainwin_ready,
+QFrame#frame_mainwin_emergency,
+QFrame#frame_mainwin_ready_2,
+QFrame#frame_mainwin_ready_3,
+QFrame#frame_mainwin_ready_4,
+QFrame#frame_mainwin_run,
+QFrame#frame_mainwin_server,
+QFrame#frame_mainwin_bottom
+{    
+    background-color: rgb(38, 38, 38);
+
+/*border: 1px solid black;
+    border-radius: 1px;
+    padding: 1px;*/
+}
+
+
+MainWindow
+QFrame#frame_mainwin_right,
+QFrame#frame_mainwin_MainMenu
+{
+    background-color: rgb(38, 38, 38);
+    /*border: 1px solid black;*/
+    border-radius: 1px;
+    padding: 1px;    
+}
+
+
+Form_menu QFrame#frame_sub_top,
+monitor_IO QFrame#frame_monitor_io,
+monitor_log QFrame#frame_log,
+job_teach QFrame#frame_teach,
+job_test QFrame#frame_test
+{
+    background-color: rgb(38, 38, 38);
+}
+
+
+MainWindow
+QLabel#label_mainwin_robotmodel,
+QLabel#label_mainwin_mode,
+QLabel#label_mainwin_cudate,
+QLabel#label_mainwin_cutime,
+QFrame#frame_mainwin_helporinfom
+{
+    background-color: transparent;
+    color: white;
+}
+
+MainWindow
+QLabel#label_mainwin_Zaxis,
+QLabel#label_mainwin_Taxis,
+QLabel#label_mainwin_Xaxis,
+QLabel#label_mainwin_URaxis,
+QLabel#label_mainwin_LRaxis
+{
+    border-image:url(:/icon/resource/arrow_4.png);
+    color: white;
+    background-color: transparent;
+    font : bold 14px;
+    border-radius: 15px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(217, 217, 217);
+}
+
+MainWindow
+QLabel#label_mainwin_servoONON_text,
+QLabel#label_mainwin_run_text,
+QLabel#label_mainwin_home_text,
+QLabel#label_mainwin_ready_text,
+QLabel#label_mainwin_connect_text,
+QLabel#label_mainwin_error_text,
+QLabel#label_mainwin_intlock_text,
+QLabel#label_mainwin_emergency_text
+{
+    font : bold 11px;
+    color : orange;
+    border: 0px;
+}
+
+MainWindow
+QLabel#label_mainwin_Coordi_text_2,
+QLabel#label_mainwin_error_code
+{
+    font : bold 13px;
+    color : white;
+    border: 0px;
+}
+
+/* -------------------------------------------------------*/
+
+
+
+
+MainWindow
+QPushButton#pushButton_mainwin_infom
+{
+    /*border-image:url(:/image/resource/back_ground/metal_back_blue_1.PNG);*/
+    background-color: rgb(38, 38, 38);
+    /*border: 1px solid black;*/
+
+}
+MainWindow
+QPushButton#pushButton_mainwin_help
+{
+    background-color: rgb(38, 38, 38);
+    /*border: 1px solid black;*/
+}
+
+MainWindow
+QPushButton#pushButton_mainwin_infom::pressed,
+QPushButton#pushButton_mainwin_help::pressed
+{
+    border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+    background-color: rgb(38, 38, 38);
+    border: 1px solid white;
+
+}
+
+MainWindow
+QPushButton#pushButton_mainwin_parameter
+{
+    font : bold 12px;
+}
+
+
+MainWindow
+QPushButton#pushButton_mainwin_server
+{
+   font : bold 13px;
+}
+
+
+
+
+
+/* Form_main @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_main
+QPushButton#pushButton_main_servon_btn,
+QPushButton#pushButton_main_home_btn
+{
+    font : bold 14px;
+    color : white;
+    background-color : rgb(38, 38, 38);
+}
+
+Form_main QLabel
+{
+    font : bold 17px;
+    /*color : black*/
+}
+
+Form_main
+QFrame#frame_main_powerbtn
+{
+    background-color: rgb(38, 38, 38);
+    color : white;
+}
+
+
+Form_main
+QFrame#frame_main_jointstatus_title,
+QFrame#frame_main_iostatus_title,
+QFrame#frame_main_status_title
+{
+    background-color: rgb(89, 89, 89);
+    /*border-image:url(:/image/resource/back_ground/metal_back_bronze_1.PNG);
+*/}
+
+
+Form_main
+QLabel#label_main_servon,
+QLabel#label_main_home
+{
+    font : bold 14px;
+    color : white;
+}
+
+
+
+/* Form_monitor @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+
+Form_monitor
+QFrame#frame_monitor_topmenu
+{
+    background-color: rgb(38, 38, 38);
+    border-radius: 1px;
+    padding: 1px;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO,
+QPushButton#pushButton_monitor_LOG,
+QPushButton#pushButton_monitor_AWC,
+QPushButton#pushButton_monitor_AXIS
+{
+    font : bold 28px;
+    color : black;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO::pressed,
+QPushButton#pushButton_monitor_LOG::pressed,
+QPushButton#pushButton_monitor_AWC::pressed,
+QPushButton#pushButton_monitor_AXIS::pressed
+{
+    font : bold 28px;
+    color : black;
+}
+
+Form_monitor
+QPushButton#pushButton_monitor_IO::checked,
+QPushButton#pushButton_monitor_LOG::checked,
+QPushButton#pushButton_monitor_AWC::checked,
+QPushButton#pushButton_monitor_AXIS::checked
+{
+    font : bold 28px;
+    color : black;
+}
+
+/* monitor_IO @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*/
+
+Form_monitor
+QFrame#frame_monitor_io
+{
+    background-color: rgb(38, 38, 38);
+    border-radius: 1px;
+    padding: 1px;
+}
+
+
+/*job_teach*/
+
+
+job_teach
+QLabel
+{
+    font : bold 20px;
+    /*color : black;*/
+}
+
+job_teach
+QPushButton
+{
+    color : black;
+    font : bold 17px;
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi,
+QPushButton#pushButton_job_teach_program,
+QPushButton#pushButton_job_teach_data,
+QPushButton#pushButton_job_teach_4
+{    
+    color : black;
+    font : bold 20px;
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi::pressed,
+QPushButton#pushButton_job_teach_program::pressed,
+QPushButton#pushButton_job_teach_data::pressed,
+QPushButton#pushButton_job_teach_4::pressed
+{
+    color : black;
+    font : bold 20px;
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+job_teach
+QPushButton#pushButton_job_teach_jointcoordi::checked,
+QPushButton#pushButton_job_teach_program::checked,
+QPushButton#pushButton_job_teach_data::checked,
+QPushButton#pushButton_job_teach_4::checked
+{
+    color : black;
+    font : bold 20px;
+
+    /*border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+
+
+
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode
+{
+    color : black;
+    font : bold 22px;
+}
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode::pressed
+{
+    color : black;
+    font : bold 22px;
+/*
+    border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+job_teach
+QPushButton#pushButton_job_jointcoordi_inch_jog_mode::checked
+{
+    color : black;
+    font : bold 22px;
+/*
+    border-image:url(:/image/resource/back_ground/metal_back_red.PNG);
+*/
+}
+
+/*Form_job ====================================================*/
+
+Form_job QFrame#frame_job_topmenu,
+job_teach QFram#frame_top
+{
+    background-color: rgb(38, 38, 38);
+}
+
+
+/*dlg_number*/
+
+
+dlg_number
+QLabel
+{
+    color : black;
+}
+
+dlg_number
+QPushButton
+{
+    color : black;
+    font : bold 30px;
+}
+
+/*dlg_keyboard*/
+
+dlg_keyboard
+QPushButton
+{
+        color : black;
+    font : bold 20px;
+}
+
+dlg_keyboard
+QLineEdit
+{
+    color : black;
+}
+
+
+/* job_test */
+
+job_test
+QLabel
+{
+    font : bold 14px;
+    color : black;
+}
+
+/* job_test_ptop =========================================*/
+
+job_test_ptop
+QLabel
+{
+    font : bold 18px;
+    color : black;
+}
+
+
+/* job_test_motion ===========================================*/
+
+job_test_motion
+QLabel
+{
+    font : bold 20px;
+    color : black;
+}
+
+job_test_motion
+QPushButton
+{
+    font : bold 18px;
+    color : black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+
+
+QLabel#label_servon
+{
+    icon-size: 110px;
+    background-color: transparent;
+    border-color: transparent;
+    font: 20px;
+    padding: 0px;
+}
+
+
+
+
+/*
+FormRun QLineEdit
+{
+    height: 50;
+}
+
+FormRun QPushButton
+{
+    width: 100;
+    height: 60;
+}
+
+FormProgram QPushButton
+{
+    width: 100;
+    height: 60;
+}
+
+
+DlgProgram QPushButton
+{
+    height: 60;
+}
+
+
+FormJog QPushButton
+{
+    background-color: rgb(128, 128, 128);
+    border-width: 5px;
+    border-radius: 25px;
+    border-color: rgb(250, 128, 114);
+
+}
+
+FormJog QPushButton::pressed
+{
+    background-color: rgb(250, 128, 114);
+    border-width: 5px;
+    border-radius: 25px;
+    border-color: rgb(250, 128, 114);
+}
+*/
+/*
+
+QPushButton#btnHoldRun,QPushButton#btnEnable,QPushButton#btnInching,
+QPushButton#btnTRmode,QPushButton#btnCoordinate,QPushButton#btnTeachSpeed,
+QPushButton#btnResetError{
+    background-color: rgb(255,255,255);
+    color: rgb(0,0,0);
+    border-radius: 10px;
+    border-width:3px;
+    border-color: rgb(150,150,150);
+}
+
+QPushButton#btnHoldRun::pressed,QPushButton#btnEnable::pressed,QPushButton#btnInching::pressed,
+QPushButton#btnTRmode::pressed,QPushButton#btnCoordinate::pressed,QPushButton#btnTeachSpeed::pressed,
+QPushButton#btnResetError::pressed{
+    background-color: rgb(255,255,255);
+    color: rgb(0,0,0);
+    border-radius: 10px;
+    border-width:3px;
+    border-color: rgb(0,0,0);
+}
+
+
+
+QListWidget::item{
+
+    height: 40px;
+}
+
+QListWidget::item::selected{
+    background-color: transparent;
+    }
+
+QListWidget#programList::item{
+
+    width: 200px;
+}
+
+QTableView::item{
+    margin: 30px;
+    height: 40px;
+}
+
+
+QLabel{
+    color: rgb(0,0,0);
+}
+QLabel#lblLogoText {
+   font: bold italic 32px;
+}
+QCheckBox{
+    color: rgb(0,0,0);
+}
+QLineEdit{
+    color: rgb(0,0,0);
+}
+
+*/

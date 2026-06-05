@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>job_test_run</class>
+ <widget class="QWidget" name="job_test_run">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>787</width>
+    <height>387</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QTableView" name="tableView_job_test_run">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>50</y>
+     <width>678</width>
+     <height>275</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_run_open">
+   <property name="geometry">
+    <rect>
+     <x>704</x>
+     <y>50</y>
+     <width>76</width>
+     <height>126</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>OPEN</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_run_runNpause">
+   <property name="geometry">
+    <rect>
+     <x>627</x>
+     <y>330</y>
+     <width>153</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_run_speed">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>330</y>
+     <width>115</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_job_test_run_prgname">
+   <property name="geometry">
+    <rect>
+     <x>192</x>
+     <y>8</y>
+     <width>180</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>102</x>
+     <y>13</y>
+     <width>89</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MACRO :</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>384</x>
+     <y>13</y>
+     <width>89</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SPEED:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>563</x>
+     <y>12</y>
+     <width>76</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Cycle :</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_job_test_run_cycle">
+   <property name="geometry">
+    <rect>
+     <x>716</x>
+     <y>8</y>
+     <width>57</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_run_stop">
+   <property name="geometry">
+    <rect>
+     <x>524</x>
+     <y>330</y>
+     <width>89</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_run_cycle">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>330</y>
+     <width>115</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>CYCLE</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_job_test_run_CurCycle">
+   <property name="geometry">
+    <rect>
+     <x>640</x>
+     <y>8</y>
+     <width>57</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>704</x>
+     <y>12</y>
+     <width>12</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>/</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_stepRun">
+   <property name="geometry">
+    <rect>
+     <x>396</x>
+     <y>330</y>
+     <width>115</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="lineEdit_job_test_run_status_speed">
+   <property name="geometry">
+    <rect>
+     <x>472</x>
+     <y>8</y>
+     <width>78</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_job_test_Bsteprun">
+   <property name="geometry">
+    <rect>
+     <x>268</x>
+     <y>330</y>
+     <width>115</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_tasktoggle">
+   <property name="geometry">
+    <rect>
+     <x>12</x>
+     <y>8</y>
+     <width>89</width>
+     <height>33</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>MAIN</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pbtAbort">
+   <property name="geometry">
+    <rect>
+     <x>704</x>
+     <y>200</y>
+     <width>76</width>
+     <height>126</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Abort</string>
+   </property>
+  </widget>
+  <zorder>pushButton_job_test_Bsteprun</zorder>
+  <zorder>tableView_job_test_run</zorder>
+  <zorder>pushButton_job_test_run_open</zorder>
+  <zorder>pushButton_job_test_run_runNpause</zorder>
+  <zorder>pushButton_job_test_run_speed</zorder>
+  <zorder>lineEdit_job_test_run_prgname</zorder>
+  <zorder>label</zorder>
+  <zorder>label_2</zorder>
+  <zorder>label_3</zorder>
+  <zorder>lineEdit_job_test_run_cycle</zorder>
+  <zorder>pushButton_job_test_run_stop</zorder>
+  <zorder>pushButton_job_test_run_cycle</zorder>
+  <zorder>lineEdit_job_test_run_CurCycle</zorder>
+  <zorder>label_4</zorder>
+  <zorder>pushButton_job_test_stepRun</zorder>
+  <zorder>lineEdit_job_test_run_status_speed</zorder>
+  <zorder>btn_tasktoggle</zorder>
+  <zorder>pbtAbort</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
